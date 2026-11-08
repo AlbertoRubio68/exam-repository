@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-7",
+  "title": "Temari Específic — Tema 7",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Pel que fa als ocells utilitzats per a la caça amb falconeria, en època de veda es considera que l’alimentació màxima diària que pot caçar l'ocell és de:",
+      "options": [
+        "Dues preses/dia sense importar el pes de l’ocell de falconeria.",
+        "Tres preses/dia per a ocells de falconeria d’espècies mitjanes o grans (més de 450 grams de pes) o dues preses/dia per a ocells petits (menys de 450 grams de pes).",
+        "Tres preses/dia sense importar el pes de l’ocell de falconeria.",
+        "Dues preses/dia per a ocells de falconeria d’espècies mitjanes o grans (més de 450 grams de pes) o una presa/dia per a ocells petits (menys de 450 grams de pes)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 21"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 295,
+        "label": "Temari específic · Tema 7 · 7.4 Fauna salvatge autòctona i no autòctona",
+        "anchor": "n màxim de dues preses/dia per a ocells de falconeria d’espècies mitjanes o grans (més de 450 gr) o una presa/dia per a ocells petits (menys de 450 gr). Els alliberaments efectuats per a l’ensi- nistrament en la falconeria resten exceptuats de l’obligació de disposa"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Segons el seu estat de conservació, en quines categories es classifiquen les espècies i subespècies incloses en el Catàleg de fauna salvatge autòctona amenaçada i de mesures de protecció i de conservació de la fauna salvatge autòctona protegida aprovat pel Decret 172/2022, de 20 de setembre?",
+      "options": [
+        "Amenaçades, en règim especial i en règim controlat.",
+        "En perill d’extinció, vulnerables i extintes com a reproductores a Catalunya.",
+        "Amenaçades, silvestres i endèmiques.",
+        "De fauna salvatge autòctona i de fauna salvatge no autòctona."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 21"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 262,
+        "label": "Temari específic · Tema 7 · 7.1 Protecció de la fauna salvatge: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "catalogades es classifiquen en les categories de “en perill d’extinció”, “vulnerables” o “extintes com a reproductores a Catalunya”, segons el seu estat de conservació i grau d’amenaça. El Decret 172/2022 també estableix que, a Catalunya, el Llistat d’espècies en règim de protecció es- pecial previs"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, la inclusió d’un tàxon o una població en la categoria “en perill d’extinció” comporta l’adopció d’un pla de recuperació, que inclogui les mesures més adequades per al compliment dels objectius buscats, i, si s’escau, la designació d’àrees crítiques en un termini màxim de:",
+      "options": [
+        "Cinc anys.",
+        "Dos anys.",
+        "Tres anys.",
+        "Quatre anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 26"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 287,
+        "label": "Temari específic · Tema 7 · 7.2 Catàleg espanyol d’espècies amenaçades",
+        "anchor": "es més adequades per al compliment dels objectius buscats, i, si s’escau, la designació d’àrees crítiques. A les àrees crítiques, i a les àrees de potencial reintroducció o expansió d’aquests tàxons o poblacions definides com a tals als plans de recuperació, es fixaran mesur"
+      }
+    }
+  ]
+}

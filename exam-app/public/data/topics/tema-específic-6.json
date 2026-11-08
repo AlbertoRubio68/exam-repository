@@ -1,0 +1,114 @@
+{
+  "examId": "tema-específic-6",
+  "title": "Temari Específic — Tema 6",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la Llei estatal 7/2023, de 28 de març, de protecció dels drets i el benestar dels animals, i en referència al trasllat d'animals vius, els animals (Marca l’afirmació INCORRECTA):",
+      "options": [
+        "De més de vint-i-cinc kg han de disposar d’espais individualitzats, perquè no es puguin fer mal, evitar l’amuntegament i garantir la seva seguretat en el seu transport.",
+        "Han de ser abeurats durant el transport i han de rebre una alimentació apropiada a intervals convenients segons el que s'estableixi per via reglamentària.",
+        "Han de disposar d'un espai suficient que permeti, com a mínim, que puguin aixecar-se i jeure.",
+        "Han de ser carregats i descarregats utilitzant un equip adequat per evitar- los danys o sofriments."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 8"
+      },
+      "explanation": "Pregunta anul·lada per la plantilla oficial de correcció (Model A, convocatòria 01/23): no puntua.",
+      "annulled": true,
+      "studyReference": {
+        "page": 241,
+        "label": "Temari específic · Tema 6 · 6.1 Protecció d’animals: normes generals de protecció dels animals",
+        "anchor": "l’accès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 6 6.1.1.7. Trasllat d’animals • Els animals han de disposar d’un espai suficient que permeti, com a mínim, que puguin aixecar-se i jeure si se’ls trasllada d’un lloc a un altre. • Els mitjans de tran"
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb el Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals, els gossos, els gats i les fures han de ser identificats mitjançant:",
+      "options": [
+        "Marques auriculars amb un mateix i únic codi d'identificació.",
+        "Una identificació electrònica amb la implantació d'un microxip homologat.",
+        "Document d'identificació d'animal de companyia (DIAC) que acompanyarà l'animal a tots els trasllats.",
+        "Per mitjà d'un precinte que es col·loca al dispositiu on van transportats (gàbies, caixes, safates…)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 11"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 243,
+        "label": "Temari específic · Tema 6 · 6.1 Protecció d’animals: normes generals de protecció dels animals",
+        "anchor": "egistre general, cal haver-ne dut a terme la identificació mitjançant la implantació d’un microxip homologat o altres sistemes que es puguin establir per via reglamentària. Els censos municipals i el Registre general s’elaboren seguint criteris de compatibilitat infor"
+      }
+    },
+    {
+      "id": 3,
+      "question": "El règim de protecció i de benestar animal que incorpora la recent Llei 7/2023, de 28 de març, de protecció dels drets i el benestar dels animals, NO és d’aplicació a:",
+      "options": [
+        "Els animals silvestres en captivitat.",
+        "Els gossos pastors.",
+        "Els animals de companyia domèstics.",
+        "Els gossos abandonats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 12"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 237,
+        "label": "Temari específic · Tema 6 · 6.1 Protecció d’animals: normes generals de protecció dels animals",
+        "anchor": "ves reconegudes pel Consell Supe- rior d’Esports, les aus utilitzades per falconeria, els gossos pastors i de guarda del bestiar). • Els animals utilitzats en activitats professionals (dedicats a una activitat o finalitat concreta realitzada conjuntament amb el seu responsa"
+      }
+    },
+    {
+      "id": 4,
+      "question": "D’acord amb el que disposa la Llei 10/1999, de 30 de juliol, sobre la tinença de gossos considerats potencialment perillosos, quina de les següents mesures ha de complir un veí en un bloc de pisos quan transita per l’escala amb dos gossos potencialment perillosos?",
+      "options": [
+        "Els gossos han d’anar lligats amb una cadena o corretja de més de 2 metres.",
+        "El veí que porta els gossos ha de tenir almenys 14 anys.",
+        "No són d’aplicació les mesures de seguretat establertes per aquesta Llei, atès que només són d’aplicació en vies públiques, transport públic i espais públics en general.",
+        "Només es pot portar un gos considerat perillós per persona."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 14"
+      },
+      "explanation": "Pregunta anul·lada per la plantilla oficial de correcció (Model A, convocatòria 01/23): no puntua.",
+      "annulled": true,
+      "studyReference": {
+        "page": 247,
+        "label": "Temari específic · Tema 6 · 6.1 Protecció d’animals: normes generals de protecció dels animals",
+        "anchor": "ministracions competents, en el compliment del que estableix aquest Decret. 6.1.3. Gossos potencialment perillosos Tenen la consideració de gossos potencialment perillosos els que presenten alguna de les circums- tàncies següents: — Gossos que han tingut episodis d’agressions a perso"
+      }
+    },
+    {
+      "id": 5,
+      "question": "D’acord amb el Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals, practicar la caça, la captura en viu, la venda, la tinença, el tràfic, el comerç i l’exhibició pública d’animals o dels ous i les cries d’exemplars d’espècies de la fauna salvatge autòctona i de la no autòctona declarades altament protegides o en perill d’extinció per tractats i convenis internacionals vigents a l’Estat espanyol és una infracció:",
+      "options": [
+        "Molt lleu.",
+        "Lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 23"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 256,
+        "label": "Temari específic · Tema 6 · 6.4 Infraccions",
+        "anchor": "ies d’exemplars d’espècies de la fauna salvatge autòctona i de la no autòctona declarades altament protegides o en perill d’extinció per tractats i convenis internacionals vigents a l’Estat espanyol. j) Practicar la caça, la captura en viu, la venda, la tinença, el tràfic, el co"
+      }
+    }
+  ]
+}

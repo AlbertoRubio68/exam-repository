@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-11",
+  "title": "Temari Específic — Tema 11",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "L’aprovació d’un Pla tècnic de gestió i millora forestal d’una finca de titularitat privada correspon a:",
+      "options": [
+        "Al Consell Rector del Centre de la Propietat Forestal.",
+        "Al gerent del Centre de la Propietat Forestal.",
+        "A la persona titular dels Serveis Territorials del DACC.",
+        "Al tècnic corresponent del Centre de la Propietat Forestal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 8"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 365,
+        "label": "Temari específic · Tema 11 · 11.1 Protecció i gestió de les forests: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "L’aprovació dels IOF individuals que afectin terrenys de titularitat privada correspon al Consell Rector del Centre de la Propietat Forestal (CPF). Pel que fa als IOF agrupats, les resolucions relatives als PFM i als PTGMFc que incloguin forests públi- ques corresponen a la persona titular de la direcció gene"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Una explotació apícola és el conjunt de totes les arnes repartides en un o diversos abellars d’un mateix titular amb independència de la seva finalitat o emplaçament. L’explotació que té menys de 150 i més de 15 arnes s’anomena:",
+      "options": [
+        "Professional.",
+        "Extensiva.",
+        "D’autoconsum.",
+        "No professional."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 12"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 388,
+        "label": "Temari específic · Tema 11 · 11.5 L’activitat apícola a Catalunya",
+        "anchor": "o emplaçament. L’explotació pot ser: a. Professional: aquella que té 150 arnes o més. b. No professional: la que té menys de 150 arnes. c. D’autoconsum: aquella explotació dedicada a l’obtenció de productes apícoles amb des- tinació exclusiva al consum familiar i que no sup"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Les vies pecuàries es denominen, amb caràcter general: canyades, carrerades i viaranys. Els viaranys són les vies que tenen una amplada no superior als:",
+      "options": [
+        "75 metres.",
+        "30 metres",
+        "20 metres.",
+        "37,5 metres."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 20"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 366,
+        "label": "Temari específic · Tema 11 · 11.1 Protecció i gestió de les forests: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "mbargables. Les vies pecuàries es denominen, amb caràcter general: canyades, carrerades i viaranys. a) Les canyades són les vies l’amplada de les quals no excedeix els 75 metres. b) Són carrerades, quan la seva amplada no sobrepassa els 37,5 metres. c) Viaranys són le"
+      }
+    }
+  ]
+}

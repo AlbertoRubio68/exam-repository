@@ -1,0 +1,50 @@
+{
+  "examId": "tema-específic-13",
+  "title": "Temari Específic — Tema 13",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la relació de procediments que fa l’annex VII de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, per a la captura o la mort d’animals NO està prohibit l’ús:",
+      "options": [
+        "De trampa tipus cep.",
+        "D’armes semiautomàtiques o automàtiques el carregador de les quals pugui contenir més de dos cartutxos.",
+        "D’hams per a l’exercici de la caça.",
+        "D’hams per a l’exercici de la pesca."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 14"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 423,
+        "label": "Temari específic · Tema 13 · 13.4 Conservació de la biodiversitat",
+        "anchor": "iments per a la captura o la mort d’animals i mitjans de transport que queden prohibits L’annex VII de la Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, fa una relació dels procediments per a la captura o la mort d’animals i dels"
+      }
+    },
+    {
+      "id": 2,
+      "question": "El territori de la UE està dividit en 9 regions biogeogràfiques. Marca la que NO pertany a la UE:",
+      "options": [
+        "Pannònica.",
+        "Alpina.",
+        "Neàrtica.",
+        "Estepària."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 57 · pàgina 20"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 417,
+        "label": "Temari específic · Tema 13 · 13.2 Catalogació i protecció dels hàbitats de patrimoni natural",
+        "anchor": "regressió de les poblacions. • Que siguin exemples representatius d’una o diverses de les set regions biogeogràfiques en què es troba la UE, és a dir, l’alpina, l’atlàntica, la continental, la macaronèsica, la mediter- rània, la boreal i la pannònica. Els hàbitats d’interès comunitari s",
+        "needsReview": true
+      }
+    }
+  ]
+}

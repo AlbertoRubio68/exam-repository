@@ -1,0 +1,72 @@
+{
+  "examId": "tema-específic-12",
+  "title": "Temari Específic — Tema 12",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Una unitat del Cos d’Agents Rurals de la Conca de Barberà fa el seguiment de la població d’Arabis nova ssp iberica, que es troba a l’annex 2 del Catàleg de flora amenaçada de Catalunya, per tant aquesta espècie és:",
+      "options": [
+        "Amenaçada.",
+        "Vulnerable.",
+        "En perill d’extinció.",
+        "Estrictament protegida a l’EIN de les Muntanyes de Prades."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 7"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 398,
+        "label": "Temari específic · Tema 12 · 12.2 Catàleg de flora amenaçada de Catalunya",
+        "anchor": "i subespècies amenaçades, que es classifiquen en les categories “en perill d’extinció” o “vulnerables” en funció del seu estatus de conservació i grau d’amenaça, i estableix les mesures de conservació de les espècies i subespècies catalogades i el règim d’excepcions de l",
+        "needsReview": true
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb l’Ordre de 5 de novembre de 1984, sobre la protecció de plantes de la flora autòctona amenaçada a Catalunya, NO es pot comercialitzar com a arbre de Nadal:",
+      "options": [
+        "Taxus baccata.",
+        "Abies masjoani.",
+        "Picea abies.",
+        "Abies nobilis."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 8"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 408,
+        "label": "Temari específic · Tema 12 · 12.4 Arbres monumentals i verd nadalenc",
+        "anchor": "plantes de la flora au- tòctona amenaçada a Catalunya, no es pot comercialitzar el teix (Taxus baccata) com a arbre de Nadal. 12.4.6. Normativa de referència • Llei 12/1985, de 13 de juny, d’espais naturals. • Decret 214/1987, de 9 de juny, sobre declaració d’arbres monum"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb la Llei 6/2020, del 18 de juny, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals, quina de les següents oliveres es pot considerar monumental?",
+      "options": [
+        "La que té un perímetre de tronc de 250 cm mesurat a una altura de 130 cm del sòl.",
+        "La que té un perímetre de tronc de 300 cm mesurat a una altura de 130 cm del sòl.",
+        "La que té una edat de 300 anys.",
+        "La que té una edat de 350 anys."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 20"
+      },
+      "explanation": "Pregunta anul·lada per la plantilla oficial de correcció (Model A, convocatòria 01/23): no puntua.",
+      "annulled": true,
+      "studyReference": {
+        "page": 405,
+        "label": "Temari específic · Tema 12 · 12.4 Arbres monumentals i verd nadalenc",
+        "anchor": "cer. b) Oliverar monumental: recinte agrícola d’oliveres que té una densitat mínima de 20 oliveres monumentals per hectàrea. Les oliveres i els oliverars poden ser declarats monumentals d’ofici amb la seva inclusió al Catàleg, Els titulars de les oliveres i els oliverars monument"
+      }
+    }
+  ]
+}

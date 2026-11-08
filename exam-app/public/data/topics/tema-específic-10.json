@@ -1,0 +1,154 @@
+{
+  "examId": "tema-específic-10",
+  "title": "Temari Específic — Tema 10",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Segons el Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals, per a quina de les següents activitats és necessari disposar d’autorització?",
+      "options": [
+        "Fer un foc d’esbarjo de nit en un terreny agrícola a 600 metres de terreny forestal, el dia 2 de juliol, en un municipi d’alt risc d’incendi forestal.",
+        "En un terreny forestal, la tala selectiva de la vegetació en el corredor d’una línia elèctrica d’alta tensió establert en un pla triennal de neteja i manteniment, el dia 2 de juliol, en un municipi no considerat d’alt risc d’incendi forestal.",
+        "La utilització de bufadors o similars en obres realitzades en vies de comunicació que travessin terrenys forestals, el 29 d’octubre, en un municipi d’alt risc d’incendi forestal.",
+        "Fer un aprofitament forestal en municipi d’alt risc d’incendi forestal l’1 d’octubre amb el Pla Alfa 2 activat."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 9"
+      },
+      "explanation": "La plantilla oficial de correcció indica un canvi de resposta: la resposta correcta és la B, no la D.",
+      "studyReference": {
+        "page": 349,
+        "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
+        "anchor": "a 10 10.1.4.4. Plans triennals Els titulars de les línies elèctriques han de presentar un pla triennal, desglossat per comarca i any, d’actuacions en el qual s’especifiquin els treballs necessaris. El pla ha de ser aprovat per la direcció general competent en matèria de p"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Segons el Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestal, les capçades dels aprofitaments forestals:",
+      "options": [
+        "S'hauran de retirar, trossejar o triturar i ser esteses a ran del sòl.",
+        "S’han de deixar dins d'una franja de 10 metres d'amplada a banda i banda dels camins.",
+        "S’han de portar obligatòriament a un gestor de residus.",
+        "Durant el període d’alt risc d’incendi s’han d’eliminar completament de la franja de 50 metres d'amplada a banda i banda dels camins."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 13"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 350,
+        "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
+        "anchor": "forestals, les capçades dels aprofitaments forestals que no siguin retirades s’hauran de trossejar o triturar i ser esteses arran del sòl. En cap cas no es podran deixar dins d’una franja de 20 metres d’amplada a banda i banda dels camins. Aquest mateix Decret estableix a l’anne"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Quina és l'amplada mínima que ha de tenir la zona de protecció d'una autovia o autopista, segons el Decret 130/1998, de 12 de maig, pel qual s’estableixen mesures de prevenció d'incendis forestals en les àrees d’influència de les carreteres?",
+      "options": [
+        "3 metres.",
+        "5 metres.",
+        "1 metre.",
+        "2,5 metres."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 16"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 346,
+        "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
+        "anchor": "e protecció En les autovies i les autopistes, la zona de protecció de la carretera tindrà una amplada mínima de 3 m, i en la resta de les carreteres objecte d’aquest Decret aquesta amplada mínima serà de 2 m. En amb- dós casos, aquesta distància es comptarà a partir de la línia extern"
+      }
+    },
+    {
+      "id": 4,
+      "question": "El dia 15 de juny, activat el nivell 2 del Pla Alfa, una unitat del Cos d’Agents Rurals comprova els mitjans d’extinció d’una màquina recol·lectora que es troba treballant en un cultiu de blat. Haurà de comprovar si disposa de:",
+      "options": [
+        "Un mínim de quatre aparells extintors (extintors d’escuma amb base d’aigua amb un mínim de 6 kg de capacitat i/o motxilles extintores d’una capacitat mínima de 10 litres d’aigua cadascuna) i extintors ABC contra el foc de la màquina.",
+        "Un mínim de dos aparells extintors (extintors d’escuma amb base d’aigua amb un mínim de 6 kg de capacitat i/o motxilles extintores d’una capacitat mínima de 12 litres d’aigua cadascuna) i extintors ABC contra el foc de la màquina.",
+        "Un mínim de quatre aparells extintors (extintors d’escuma amb base d’aigua amb un mínim de 6 kg de capacitat i/o motxilles extintores d’una capacitat mínima de 12 litres d’aigua cadascuna) i extintors ABC contra el foc de la màquina.",
+        "Un mínim de dos aparells extintors (extintors d’escuma amb base d’aigua amb un mínim de 6 kg de capacitat i/o motxilles extintores d’una capacitat mínima de 10 litres d’aigua cadascuna) i extintors ABC contra el foc de la màquina."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 19"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 354,
+        "label": "Temari específic · Tema 10 · 10.3 Mesures preventives per a la lluita contra els incendis forestals relatives a l’activitat agrícola",
+        "anchor": "Segons el tipus de màquina agrícola, caldrà disposar dels equips següents: — un mínim de quatre aparells de les característiques anteriors per a les recol·lectores; — un mínim de dos extintors per a les embaladores; — com a mínim 1 extintor en el conjunt tractor més remolc"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Les mesures de prevenció d’incendis forestals en l’àmbit de les carreteres es troben regulades en el Decret 130/1998, de 12 de maig, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres. Dintre d’aquest marc, es defineix com a zona de protecció:",
+      "options": [
+        "La franja de terreny lliure de vegetació arbustiva, herbàcia seca i de restes vegetals mortes.",
+        "La zona de la via destinada a l’ús dels vehicles, formada per la calçada i els vorals.",
+        "La franja de terrenys formada per una massa arbrada i/o arbustiva aclarida, que evita la continuïtat vertical i horitzontal entre els estrats arbustiu i arbori.",
+        "Tota zona permanentment afectada per la conservació de la carretera o per l’explotació del servei públic viari."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 22"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 345,
+        "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
+        "anchor": "’ambdues bandes de la via, com tampoc la de la massa forestal que confina a cada banda. — Zona de protecció: franja de terreny formada per una massa arbrada i/o arbustiva aclarida, que evita la continuïtat vertical i horitzontal entre els estrats arbustiu i arbori. El recobrim"
+      }
+    },
+    {
+      "id": 6,
+      "question": "Les mesures de prevenció d’incendis forestals en l’àmbit de les carreteres es troben regulades en el Decret 130/1998, de 12 de maig, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres. Dintre d’aquest marc, es defineix com a zona de seguretat:",
+      "options": [
+        "La franja de terreny lliure de vegetació arbustiva, herbàcia seca i de restes vegetals morts on la vegetació arbòria no podrà suposar la continuïtat entre les capçades d’ambdues bandes de la via, com tampoc la de la massa forestal que confina a cada banda.",
+        "La franja de terreny situada a la vora de la carretera, destinada a recollir les aigües de la pluja que s’escorren per la calçada i pels talussos on la massa arbòria haurà de ser inferior al 55% del total.",
+        "La franja de terrenys formada per una massa arbrada i/o arbustiva aclarida, que evita la continuïtat vertical i horitzontal entre els estrats arbustiu i arbori on el recobriment de la massa arbòria haurà de ser inferior al 75% del total.",
+        "La zona afectada permanentment per la conservació de la carretera o per l’explotació del servei públic viari, com les destinades a descans, estacionament, serveis de control de trànsit, instal·lacions per a l’explotació de la via, auxili i atenció mèdica d’urgència, peatges, parades d’autobusos i altres finalitats auxiliars de la via."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 27"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 345,
+        "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
+        "anchor": "s d’alt risc d’incendi forestal pel Decret 64/1995, de 7 de març. 10.1.2.3. Definicions — Zona de seguretat: franja de terreny lliure de vegetació arbustiva, herbàcia seca i de restes vegetals mortes. La vegetació arbòria no podrà suposar la continuïtat entre les capçades d’ambdues bandes de la via, co"
+      }
+    },
+    {
+      "id": 7,
+      "question": "D’acord amb el Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals, els treballs de neteja i manteniment en zones de seguretat i de protecció no es podran fer, excepte autorització excepcional de la direcció general competent, durant el període comprès entre el:",
+      "options": [
+        "15 de juny i el 15 d’octubre.",
+        "15 de març i el 15 de setembre.",
+        "15 de març i el 15 d’octubre.",
+        "15 de juny i el 15 de setembre."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 27"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 352,
+        "label": "Temari específic · Tema 10 · 10.2 Regulació d’activitats amb risc d’incendis forestals: autoritzacions i comunicacions",
+        "anchor": "s de seguretat i de protecció No es podran dur a terme durant el període comprès entre el 15 de març i el 15 d’octubre, excepte autorització excepcional de la direcció general competent en matèria de prevenció d’incendis forestals. Les restes vegetals no es podran deixar dins la zona de"
+      }
+    }
+  ]
+}

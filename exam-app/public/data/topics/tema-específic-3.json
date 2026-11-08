@@ -1,0 +1,71 @@
+{
+  "examId": "tema-específic-3",
+  "title": "Temari Específic — Tema 3",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Segons l’Ordre de 17 de juny de 1999, per la qual s’estableixen les espècies que poden ser objecte de caça a Catalunya, quina de les següents espècies NO hi consta:",
+      "options": [
+        "El tord comú (Turdus philomelos).",
+        "La llebre (Lepus europaeus i Lepus granatensis).",
+        "La xixella (Columba oenas).",
+        "La tórtora turca (Streptopelia decaocto)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 10"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 174,
+        "label": "Temari específic · Tema 3 · 3.4 Espècies cinegètiques i períodes hàbils",
+        "anchor": "• Xixella, Columba oenas, paloma zurita. • Colom roquer, Columba livia, paloma bravía. • Tórtora vulgar, Streptopelia turtur, tórtola. • Griva cerdana, Turdus pilaris, zorzal real. • Tord ala-roig, Turdus iliacus, zorzal alirrojo. • Tord comú, Turdus philomelos, zorzal com",
+        "needsReview": true
+      }
+    },
+    {
+      "id": 2,
+      "question": "A partir de quina edat té el dret a caçar tota persona que estigui en possessió de la llicència de caça i compleixi els altres requisits que estableixen la Llei i el Reglament de caça?",
+      "options": [
+        "Major de divuit anys.",
+        "Major de setze anys.",
+        "Major de catorze anys.",
+        "Major de dotze anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 23"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 148,
+        "label": "Temari específic · Tema 3 · 3.1 L’activitat cinegètica a Catalunya: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "seva captura per un tercer. • Persona caçadora: el dret a caçar correspon a tota persona major de catorze anys que estigui en possessió de la llicència de caça i compleixi els altres requisits que estableixen la Llei i el Reglament de caça. Per obtenir la llicència de caça, la pe"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Una unitat dels agents rurals del Vallès Occidental, el 30 d’octubre a les 23.00 hores, observa una persona caçant amb una escopeta, utilitzant una llanterna molt potent per localitzar les preses, sense cap autorització excepcional. Aquesta acció es considera:",
+      "options": [
+        "Correcta perquè, no representa cap infracció, atès que no ha abatut cap peça.",
+        "Una infracció penal segons l’article 336 del Codi penal.",
+        "Una infracció greu, segons la Llei 1/1970, de 4 d’abril, de caça.",
+        "Una infracció molt greu, segons la Llei 1/1970, de 4 d’abril, de caça."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 24"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 182,
+        "label": "Temari específic · Tema 3 · 3.5 Infraccions",
+        "anchor": "ls indicadors de la condició cine- gètica d’un terreny, per induir-hi a error. c. Els qui cacin de nit, amb armes de foc o accionades per gas o aire comprimit, auxiliant-se amb els focus d’un vehicle de motor o amb qualsevol altre dispositiu que emeti llum artificial. d."
+      }
+    }
+  ]
+}

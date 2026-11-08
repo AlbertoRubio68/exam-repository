@@ -1,0 +1,49 @@
+{
+  "examId": "tema-general-4",
+  "title": "Temari General — Tema 4",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "La Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, al seu article 3, estableix:",
+      "options": [
+        "L’autonomia i la llibertat de les dones perquè puguin desenvolupar llurs capacitats i interessos i dirigir la pròpia vida.",
+        "Que el principi d’igualtat de tracte entre dones i homes suposa l’absència de qualsevol discriminació, directa o indirecta, per raó de sexe, i, especialment, les derivades de la maternitat, l’assumpció d’obligacions familiars i l’estat civil.",
+        "Que un dels objectius prioritaris de les polítiques d’ocupació ha de ser augmentar la participació de les dones en el mercat de treball i avançar en la igualtat efectiva entre dones i homes.",
+        "La necessitat de propiciar un marc favorable perquè el paper de les dones aporti tot el seu potencial al progrés i a la transformació social i econòmica."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 80,
+        "label": "Temari general · Tema 4 · 4.8 Mesures d’igualtat per raó de gènere",
+        "anchor": "i dels grups en què s’integra siguin reals i efectives. A aquest efecte es va aprovar la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, amb l’objecte de fer efectiu el dret d’igualtat de tracte i d’oportunitats entre dones i homes, en particula"
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb la Llei 53/1984, de 26 de desembre, d'incompatibilitats del personal al servei de les administracions públiques, els principis pels quals es regeix el règim d’incompatibilitats són:",
+      "options": [
+        "El principi d’incompatibilitat econòmica i el principi de dedicació a com a màxim dos llocs de treball en el sector púbic.",
+        "El principi de dedicació a un sol lloc de treball, el principi d’igualtat al lloc de treball i el principi d’incompatibilitat econòmica.",
+        "El principi de dedicació a un sol lloc de treball, el principi d'incompatibilitat econòmica i el principi d'imparcialitat i independència de l'empleat públic.",
+        "El principi d’igualtat i el principi d’independència de l’empleat públic."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 75,
+        "label": "Temari general · Tema 4 · 4.6 Incompatibilitats",
+        "anchor": "leix els tres principis pels quals es regeix el règim d’incompatibilitats: 1. Principi de dedicació a un sol lloc de treball, d’acord amb el qual el personal comprès en l’àmbit d’aplicació de la Llei d’incompatibilitats no pot fer compatible la seva activitat amb l’exercici d’un seg"
+      }
+    }
+  ]
+}

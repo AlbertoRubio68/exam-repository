@@ -1,0 +1,49 @@
+{
+  "examId": "tema-general-2",
+  "title": "Temari General — Tema 2",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb l’article 90 de l’Estatut d’Autonomia de Catalunya, l’àmbit territorial específic per a l’exercici del govern intermunicipal de cooperació local, investit de la condició de govern local, amb autonomia per a la gestió dels seus interessos, s’anomena:",
+      "options": [
+        "Vegueria.",
+        "Comarca.",
+        "Diputació provincial.",
+        "Província."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 17"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 47,
+        "label": "Temari general · Tema 2 · 2.5 Els municipis. Les províncies. Les comarques. Les vegueries",
+        "anchor": "aestructures, els serveis i les actuacions d’àmbit supramunicipal. 2.5.4. Les vegueries L’article 90 de l’Estatut defineix la vegueria com l’àmbit territorial específic per a l’exercici del govern intermunicipal de cooperació local, investida de la condició de govern local, amb auto"
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb el Decret 184/2022, de 10 d’octubre, de denominació i determinació de l’àmbit de competència dels departaments en què s’organitza el Govern i l’Administració de la Generalitat de Catalunya, l’exercici de les atribucions pròpies de l’Administració de la Generalitat en les polítiques de muntanya i del litoral, li correspon al:",
+      "options": [
+        "Departament d'Interior.",
+        "Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "Departament de la Presidència.",
+        "Departament de Territori."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 17"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 44,
+        "label": "Temari general · Tema 2 · 2.4 Els departaments: estructura i atribucions",
+        "anchor": "carreteres, els ferrocarrils, els ports i aeroports. • La mobilitat i el transport. • Les polítiques de muntanya i del litoral. • L’atenció ciutadana i la informació de serveis i els programes de l’Administració, així com la coordinació i direcció dels sistemes d’informació. • La direcció de les"
+      }
+    }
+  ]
+}

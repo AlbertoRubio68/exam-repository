@@ -1,0 +1,49 @@
+{
+  "examId": "tema-específic-9",
+  "title": "Temari Específic — Tema 9",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la definició del Pla INFOCAT, es denomina “gran incendi forestal” (GIF):",
+      "options": [
+        "L’incendi que manté de forma sostinguda una velocitat, intensitat lineal i longitud de flama que supera la capacitat dels sistemes d'extinció, que pot afectar de forma important la població o que afecta més de 500 ha.",
+        "L’incendi que s'estén sense control sobre terreny forestal, afectant vegetació que no estava destinada a cremar-se.",
+        "L’incendi que propaga activament i té capacitat lliure per seguir creixent. El foc segueix la seva propagació però els mitjans d’extinció ja hi estan treballant.",
+        "L’incendi que manté de forma sostinguda una velocitat, intensitat lineal i longitud de flama que supera la capacitat dels sistemes d'extinció i que afecta més de 50 ha."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 7"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 333,
+        "label": "Temari específic · Tema 9 · 9.3 El Pla especial d’emergències per a incendis forestals de Catalunya (INFOCAT)",
+        "anchor": "per a l’accès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 9 • Gran incendi forestal (GIF): incendi que manté de forma sostinguda una velocitat, intensitat lineal i longitud de flama que supera la capacitat dels sistemes d’extinció, que poden afectar de"
+      }
+    },
+    {
+      "id": 2,
+      "question": "En quin nivell operatiu del Pla Alfa es porta a terme la vigilància exclusiva d’incendis forestals i control d’accés a determinats massissos forestals?",
+      "options": [
+        "Nivell 0. Situació normal.",
+        "Nivell 1. Perill alt.",
+        "Nivell 2. Perill molt alt.",
+        "Nivell 3. Perill extrem."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 19"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 340,
+        "label": "Temari específic · Tema 9 · 9.5 El Pla Alfa",
+        "anchor": "itats agrícoles i l’ús de barbacoes en les àrees de lleure existents, podent, fins i tot, restringir l’accés als principals massissos muntanyosos. 9.5.5. Efectes sobre els efectius del Cos d’Agents Rurals L’activació de cada nivell comporta un grau de mobilització dels efectius i permet establir el des"
+      }
+    }
+  ]
+}

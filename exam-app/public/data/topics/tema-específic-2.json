@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-2",
+  "title": "Temari Específic — Tema 2",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "El Ministeri Fiscal i els jutges d’instrucció, quan s’ha iniciat el procediment penal:",
+      "options": [
+        "Poden entendre’s directament amb el superior respectiu del funcionari de la policia judicial, sempre que sigui de l’escala executiva o superior, en cap cas poden acudir directament als funcionaris de l’escala bàsica.",
+        "Poden entendre’s directament amb els funcionaris de la policia judicial, sigui quina sigui la seva categoria, per a tots els efectes, però si el servei que n’exigeixen admet espera, han d’acudir al superior del funcionari de la policia judicial.",
+        "El Ministeri Fiscal pot entendre’s directament amb els funcionaris de la policia judicial de l’escala bàsica per a tots els efectes. I els jutges d’instrucció poden acudir únicament al superior respectiu.",
+        "Per mantenir la separació de poders, no poden entendre’s directament amb els funcionaris de la policia judicial, sigui quina que sigui la seva categoria, ho han de fer mitjançant els funcionaris de la policia administrativa."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 4"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 132,
+        "label": "Temari específic · Tema 2 · 2.1 Els agents rurals com a policia judicial",
+        "anchor": "així que les hagin acabat. El Ministeri Fiscal i els jutges i les jutgesses d’instrucció poden entendre’s directament amb els fun- cionaris i les funcionàries de la policia judicial, sigui quina que sigui la seva categoria, per a tots els efectes, però si el servei que n’e"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Una unitat del Cos d’Agents Rurals, a l’inspeccionar un vehicle, se n’adona que una persona transporta, en una gàbia, una parella d’os rentador (Procyon lotor) amb la intenció d’alliberar-la al bosc. D’acord amb l’article 333 de la Llei orgànica 10/1995, de 23 de novembre, del Codi penal, pot suposar:",
+      "options": [
+        "Per aquesta espècie no és d’aplicació l’article 333 de la Llei orgànica 10/1995, de 23 de novembre.",
+        "Una pena de presó de quatre mesos a dos anys o multa de vuit a vint-i- quatre mesos i, en tot cas, inhabilitació especial per a la professió o ofici per un temps d’un a tres anys.",
+        "Una pena de presó de tres anys o multa de deu a vint-i-quatre mesos i, en tot cas, inhabilitació especial per a la professió o ofici per un temps d’un a tres anys.",
+        "Una pena de presó de dos mesos a un any o multa de vuit a deu mesos i, en tot cas, inhabilitació especial per a la professió o ofici per un temps d’un a tres anys."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 9"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 138,
+        "label": "Temari específic · Tema 2 · 2.2 Els delictes sobre l’ordenació del territori i l’urbanisme, sobre el patrimoni històric, contra els recursos naturals i del medi ambient, els relatius a la protecció de la flora, fauna i animals domèstics i dels incendis forestals",
+        "anchor": "tació especial per a la professió o ofici per un temps de tres mesos a dos anys. 2.2.4.2. Article 333 El qui introdueixi o alliberi espècies de flora o fauna no autòctona, de manera que perjudiqui l’equi- libri biològic, contravenint a les lleis o disposicions de caràcte"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb l’article 355 de la Llei orgànica 10/1995, de 23 de novembre, del Codi penal, els jutges o tribunals poden decidir, a les zones afectades per un incendi forestal (Marca la resposta INCORRECTA):",
+      "options": [
+        "Que la qualificació del sòl no es pugui modificar en un termini de fins a trenta anys.",
+        "La intervenció administrativa de la fusta cremada procedent de l’incendi.",
+        "Que es limitin o se suprimeixin els usos que es duien a terme a les zones afectades per l’incendi.",
+        "Que s’apliquin mesures per minimitzar l’erosió i que es reforesti la zona en un termini inferior a cinc anys."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 13"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 143,
+        "label": "Temari específic · Tema 2 · 2.2 Els delictes sobre l’ordenació del territori i l’urbanisme, sobre el patrimoni històric, contra els recursos naturals i del medi ambient, els relatius a la protecció de la flora, fauna i animals domèstics i dels incendis forestals",
+        "anchor": "de pena si l’incendi no es propaga per l’acció voluntària i positiva de l’autor. 2.2.6.5. Article 355 En tots els casos que preveu aquesta secció, els jutges o tribunals poden decidir que la qualificació del sòl a les zones afectades per un incendi forestal no es pugui m"
+      }
+    }
+  ]
+}

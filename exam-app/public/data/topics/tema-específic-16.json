@@ -1,0 +1,71 @@
+{
+  "examId": "tema-específic-16",
+  "title": "Temari Específic — Tema 16",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb el Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’urbanisme, de les següents infraccions administratives urbanístiques quines no prescriuen:",
+      "options": [
+        "Les comeses en la divisió o la segregació de terrenys en sòl no urbanitzable objecte d’algun règim de protecció especial.",
+        "Les comeses en espais boscosos o d’arbredes protegits pel planejament urbanístic i que no comportin la desaparició d’aquests espais o arbredes.",
+        "Les comeses en sòl no urbanitzable no subjecte a protecció especial i en sòl urbanitzable sense planejament parcial definitivament aprovat, en matèria d’ús del sòl i del subsòl, si l’actuació no comporta fer edificacions ni instal·lacions fixes.",
+        "Les comeses en terrenys que el planejament urbanístic destina al sistema urbanístic d’espais lliures públics o al sistema viari, o classifica o ha de classificar com a sòl no urbanitzable d’especial protecció."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 16"
+      },
+      "explanation": "Pregunta anul·lada per la plantilla oficial de correcció (Model A, convocatòria 01/23): no puntua.",
+      "annulled": true,
+      "studyReference": {
+        "page": 484,
+        "label": "Temari específic · Tema 16 · 16.2 Normativa bàsica d’urbanisme. Construccions en el sòl no urbanitzable: normativa i regulació aplicable a Catalunya. Infraccions",
+        "anchor": "cions Les infraccions urbanístiques molt greus prescri- uen al cap de sis anys; les greus prescriuen al cap de quatre anys, i les lleus prescriuen al cap de dos anys. Les infraccions urbanístiques comeses en terrenys que el planejament urbanístic destina al sistema urba"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Els descobriments de restes amb valor arqueològic fets per atzar s’han de:",
+      "options": [
+        "Comunicar en el termini de trenta dies naturals al departament competent en matèria de patrimoni cultural o a l’ajuntament corresponent, i en cap cas no es poden moure els objectes encara que es tracti d’objectes que es trobin a la superfície terrestre i siguin fàcilment transportables per part de la persona que els ha trobat.",
+        "Comunicar en el termini de setanta-dues hores al departament competent en matèria de patrimoni cultural o a l’ajuntament corresponent, i en tots els casos la persona descobridora de restes arqueològiques ha de fer lliurament del bé, en el termini designat, a l’ajuntament corresponent, a un museu públic de Catalunya o al departament competent en matèria de patrimoni cultural.",
+        "Comunicar en el termini de quaranta-vuit hores al departament competent en matèria de patrimoni cultural o a l’ajuntament corresponent, i en cap cas no se’n pot donar coneixement públic abans d’haver-ne informat les dites administracions.",
+        "Comunicar en el termini de quaranta-vuit hores a la Direcció General de Béns Culturals i Arqueològics o al Consell Comarcal corresponent; en tots els casos els béns trobats tenen la consideració de domini públic i, per tant, se’n pot donar coneixement públic immediatament."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 18"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 472,
+        "label": "Temari específic · Tema 16 · 16.1 Protecció del patrimoni cultural en el medi natural: normativa i regulació aplicable a Catalunya",
+        "anchor": "ïts com a conseqüència d’una intervenció arqueològica s’han de comunicar en el termini de quaranta-vuit hores al departament competent en matèria de patrimoni cultural o a l’ajuntament corresponent, i en cap cas no se’n pot donar coneixement públic abans d’haver-ne informat les"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Un paratge natural on es produeix un agrupament de béns immobles que formen part d’una unitat coherent per raons històriques i culturals a la qual es vinculen esdeveniments o records del passat, o que contenen obres de l’ésser humà amb valors històrics o tècnics s’anomena:",
+      "options": [
+        "Conjunt històric.",
+        "Lloc històric.",
+        "Zona d’interès etnològic.",
+        "Zona arqueològica d’interès històric."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 22"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 469,
+        "label": "Temari específic · Tema 16 · 16.1 Protecció del patrimoni cultural en el medi natural: normativa i regulació aplicable a Catalunya",
+        "anchor": "enació per l’ésser humà d’elements naturals i que pot incloure estructures de fàbrica. d) Lloc històric: paratge natural on es produeix un agrupament de béns immobles que formen part d’una unitat coherent per raons històriques i culturals a la qual es vinculen esdeveniment"
+      }
+    }
+  ]
+}
