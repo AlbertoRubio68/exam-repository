@@ -1,0 +1,92 @@
+{
+  "examId": "tema-específic-8",
+  "title": "Temari Específic — Tema 8",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quines espècies exòtiques invasores poden tenir un aprofitament piscícola, atès que consten a l’annex de la Resolució anual de pesca a les aigües continentals que delimita les àrees de distribució de les espècies catalogades exòtiques invasores introduïdes al medi natural, abans de l’entrada en vigor de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat?",
+      "options": [
+        "En cap cas les espècies catalogades com a exòtiques invasores poden tenir un aprofitament piscícola.",
+        "Carpí, joell, rèmol de riu, agulleta de riu, lliri, llissa vera.",
+        "Carpa, truita irisada, perca americana, salvel·lí, silur i sandra.",
+        "Capplà, orada, barb de Graells, gobi ibèric, rèmol de riu, llisa vera."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 3"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 316,
+        "label": "Temari específic · Tema 8 · 8.2 Prohibicions i autoritzacions relacionades amb espècies exòtiques invasores",
+        "anchor": "les següents: la carpa, la truita irisada, la perca americana, el salvelí, el silur i la sandra. • L’aprofitament piscícola de les espècies exòtiques invasores carpa, truita irisada, perca ameri- cana, salvelí, silur i sandra pot fer-se a les àrees delimitades a l’"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Una unitat del Cos d’Agents Rurals, en una inspecció de caça, observa que s’ha abatut un porc vietnamita ensalvatgit. Aquesta acció es pot considerar:",
+      "options": [
+        "Una falta molt greu, ja que d’acord amb el Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals, el porc vietnamita ensalvatgit i els híbrids amb el porc senglar estan protegits.",
+        "Una acció correcta, ja que d’acord amb la Resolució anual de vedes de caça, s’autoritza la caça del porc vietnamita ensalvatgit i dels híbrids amb el porc senglar, tant durant la temporada hàbil de caça com en l’exercici de les autoritzacions excepcionals per danys.",
+        "Una falta lleu, ja que el porc vietnamita es considera un animal de companyia que està subjecte a la Llei estatal 7/2023, de 28 de març, de protecció dels drets i del benestar animal.",
+        "Una falta greu, ja que el porc vietnamita es considera un animal de la fauna salvatge no autòctona que de manera individual depèn dels humans, hi conviu i ha assumit el costum del captiveri i està considerat una espècie vulnerable d’acord amb annex 1 del Decret 172/2022, del Llistat d’espècies en règim de protecció especial de Catalunya."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 15"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 316,
+        "label": "Temari específic · Tema 8 · 8.2 Prohibicions i autoritzacions relacionades amb espècies exòtiques invasores",
+        "anchor": "stà esdevenint una espècie invasora, s’autoritza les persones caçadores per a la caça del porc vietnamita ensalvatgit i dels híbrids amb el porc senglar, tant durant la temporada hàbil de caça com en l’exercici de les autoritzacions excepcionals per danys. 8.2.3.2. Pel que fa a la pesca"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Marca l’opció en què totes les espècies estan catalogades a Catalunya com a exòtiques invasores:",
+      "options": [
+        "Bàlsam (Carpobrotus edulis), mimosa (Acacia dealbata), gambúsia (Gambusia holbrooki), vespa asiàtica (Vespa velutina).",
+        "Ailant (Ailanthus altíssima), figuera de moro (Opuntia estricta), guatlla japonesa (Coturnix japonica), Eruga del boix (Cydalima perpectalis)",
+        "Jacint d’aigua (Eichhornia crassipes), pampa del Caucas (Heracleum mantegaz-zianum), visó americà (Neovision vision), cranc blau (Callinectes sapidus).",
+        "Pampa del Caucas (Heracleum mantegaz-zianum), falsa acàcia (Robinia pseudoacacia), mosquit tigre (Aedes albopictus), cotorra de Kramer (Psittacula krameri)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 26"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 312,
+        "label": "Temari específic · Tema 8 · 8.1 Espècies exòtiques invasores de flora i fauna: Catàleg espanyol d’espècies invasores",
+        "anchor": "iniana Cabomba SI SI NO SI Cardiospermum gran- diflorum Fanalets de flor gran NO SI NO SI Carpobrotus edulis / C. acinaciformis Bàlsam, ungla de gat SI NO SI Celastrus orbiculatus NO SI, a partir 2.8.2027 NO SI Cortaderia spp. Herba de la pampa SI SI C. jubata SI Crassula helms",
+        "needsReview": true
+      }
+    },
+    {
+      "id": 4,
+      "question": "Quina espècie consta en el Catàleg espanyol d’espècies exòtiques invasores, regulat pel Reial decret 630/2013, de 2 d’agost?",
+      "options": [
+        "Tortuga de rierol (Mauremys leprosa).",
+        "Tortuga de la península (Pseudemys peninsularis).",
+        "Tortuga verda (Chelonia mydas).",
+        "Tortuga d’estany (Emys orbicularis). Convocatòria: 1/23 Prova: 1 Exercici: 1 PREGUNTES DE RESERVA"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 27"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 308,
+        "label": "Temari específic · Tema 8 · 8.1 Espècies exòtiques invasores de flora i fauna: Catàleg espanyol d’espècies invasores",
+        "anchor": "cta Tortuga pintada. SI NO NO SI Lampropeltis getula NO SI NO SI Pseudemys peninsu- laris Tortuga de la península SI NO NO SI Python regius Pitó reial SI NO NO SI Trachemys scripta Tortuga de Florida SI SI SI SI Varanus exanthema- ticus Varà de Sabana SI NO NO SI Amfibis Bufo marinu"
+      }
+    }
+  ]
+}

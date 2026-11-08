@@ -1,0 +1,49 @@
+{
+  "examId": "tema-general-3",
+  "title": "Temari General — Tema 3",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb l’article 7 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, quan en una sol·licitud, escrit o comunicació hi figurin diversos interessats, les actuacions a què donin lloc s'han d'efectuar amb:",
+      "options": [
+        "Les autoritats i el personal al servei de les administracions públiques sota la responsabilitat de les quals es tramitin els procediments.",
+        "El representant, si està indicat expressament i, si no n’hi ha, amb tots els interessats.",
+        "El representant o l'interessat que hagin indicat expressament i, si no n'hi ha, amb el que figuri en primer terme.",
+        "Tots els interessats."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 51,
+        "label": "Temari general · Tema 3 · 3.2 Els interessats",
+        "anchor": "cas així ho requereixin. Quan en una sol·licitud, un escrit o una comunicació hi figurin diversos interessats, les actuacions a què donin lloc s’han d’efectuar amb el representant o l’interessat que hagin assenyalat expressament i, si no n’hi ha, amb el que hi figuri en primer t"
+      }
+    },
+    {
+      "id": 2,
+      "question": "L’acte administratiu es pot definir com:",
+      "options": [
+        "El conjunt d'actuacions que es desenvolupen davant un òrgan jurisdiccional o assimilat, en aquells supòsits en què se l’habilita per a desenvolupar determinades activitats que hauran de ser objecte de posterior incorporació conforme al que es preveu legalment.",
+        "Tota manifestació de voluntat, desig, judici o coneixement de l'Administració en l’exercici d’una potestat administrativa diferent de la reglamentària.",
+        "Els actes materialment administratius dictats per organismes públics no emmarcats dins de l’Administració, per exemple, el Parlament de Catalunya.",
+        "Tota manifestació de voluntat, desig, judici o coneixement de l'Administració en l’exercici d’una potestat administrativa reglamentària i/o judicial."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 54,
+        "label": "Temari general · Tema 3 · 3.4 Els actes administratius",
+        "anchor": "pública quan exerceix les seves potestats administratives, i podem definir-lo com a tota manifestació de voluntat, desig, judici o coneixement de l’Administració en l’exercici d’una potestat administrativa diferent de la reglamentària. La característica principal és que aquesta mani"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "examId": "tema-específic-1",
+  "title": "Temari Específic — Tema 1",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Un distintiu format per un manegot de drap verd fosc emmarcat amb un viu daurat i a l'interior una barra, tot de color daurat, pertany a:",
+      "options": [
+        "Un/a inspector/a.",
+        "Un/a oficial/a.",
+        "Un/a sotsinspector/a.",
+        "Un/a cap d'àrea bàsica."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 127,
+        "label": "Temari específic · Tema 1 · 1.3 Normativa bàsica reguladora del Cos d’Agents Rurals",
+        "anchor": "verd fosc emmarcat amb un viu daurat i a l’interior dues barres, tot de color daurat: b) Sotsinspector o sotsinspectora: manegot de drap verd fosc emmarcat amb un viu daurat i a l’interior una barra, tot de color daurat: c) Oficial: manegot de drap verd fosc emmarcat amb"
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb l’article 32 del Decret 266/2007, de 4 de desembre, pel qual s’aprova el Reglament del Cos d’Agents Rurals, en el Cos d’Agents Rurals i amb caràcter transversal, es creen els grups funcionals de suport següents:",
+      "options": [
+        "El Grup de Suport de Col·laboració amb la Justícia, el Grup de Suport de Verins i Antifurtivisme, el Grup de Suport Caní, el Grup de Suport de Gestió Cinegètica i Captura d’Animals.",
+        "El Grup de Suport de l’Àrea de Prevenció i Investigació d’Incendis, el Grup de Suport de l’Àrea de la Fauna Protegida, de la Caça i de la Pesca, el Grup de Suport de l’Àrea dels Espais Naturals Protegits i de la Biodiversitat i el Grup de Suport de l’Àrea de Recursos Forestals.",
+        "El Grup de Suport de Muntanya, el Grup de Suport Aeri, el Grup de Suport Marí i el Grup de Suport de Fauna i Flora.",
+        "El Grup de Suport de Muntanya, el Grup de Suport Aeri, el Grup de Suport Marí i el Grup de Suport Caní."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 11"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 114,
+        "label": "Temari específic · Tema 1 · 1.3 Normativa bàsica reguladora del Cos d’Agents Rurals",
+        "anchor": "reball existents, sense que comporti la creació de cap òrgan ni de cap lloc, es creen els grups funcionals de suport següents: a) El Grup de Suport de Muntanya: per al suport a les actuacions pròpies del Cos d’Agents Rurals que requereixin l’ús de tèc- niques d’escalada o d’esquí i de"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb el Decret 12/2023, de 24 de gener, de reestructuració del Departament d’Interior, el Cos d’Agents Rurals s’estructura en els nivells organitzatius descendents següents:",
+      "options": [
+        "L’Àrea General, la divisió, la regió, l’àrea i la unitat.",
+        "L’Àrea General, l’àrea regional, la comarca i la unitat.",
+        "La divisió, les àrees, les unitats i els equips operatius.",
+        "L’Àrea General del Cos d'Agents Rurals i el Servei de Coordinació Administrativa."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 12"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 92,
+        "label": "Temari específic · Tema 1 · 1.2 La Direcció General d’Agents Rurals",
+        "anchor": "la Llei 17/2003, de 4 de juliol, del Cos d’Agents Rurals, aquest cos s’estructura en els nivells organitzatius descendents següents: l’Àrea General, la divisió, la regió, l’àrea i la unitat. L’Àrea General constitueix el nivell superior de l’estructura operativa del Cos d’Agents Rurals, que"
+      }
+    },
+    {
+      "id": 4,
+      "question": "Les faltes disciplinàries que poden cometre els membres del Cos d'Agents Rurals es classifiquen en molt greus, greus i lleus. Es considera una falta molt greu:",
+      "options": [
+        "Incórrer en actes i conductes que atemptin contra la dignitat dels funcionaris, la imatge del Cos d’Agents Rurals i el prestigi i la consideració deguts a la Generalitat i a la resta d’institucions públiques.",
+        "Perdre les armes, els distintius o les credencials del Cos d'Agents Rurals o deixar que els siguin sostrets per negligència simple.",
+        "Negar-se a prestar servei o no comparèixer per prestar-lo, estant lliure de servei, en el cas de fets o circumstàncies extraordinaris, si se n'ha rebut l'ordre.",
+        "Adoptar una actitud de manca de rendiment manifesta, reiterada i no justificada, o de desídia o desinterès en el compliment dels deures, si constitueix una conducta continuada o ocasiona un perjudici greu als ciutadans o a l’eficàcia dels serveis."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 15"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 120,
+        "label": "Temari específic · Tema 1 · 1.3 Normativa bàsica reguladora del Cos d’Agents Rurals",
+        "anchor": "inaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiterada i no justificada, o de de- sídia o desinterès en el compliment dels deures, si constitueix una conducta continuada o ocasiona un perjudici greu als ciutadans"
+      }
+    }
+  ]
+}

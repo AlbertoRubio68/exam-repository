@@ -1,0 +1,71 @@
+{
+  "examId": "tema-específic-14",
+  "title": "Temari Específic — Tema 14",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quin d'aquests quatre indrets NO és un paratge natural d’interès nacional?",
+      "options": [
+        "La vall del monestir de Poblet.",
+        "La serra de Rodes.",
+        "El massís de l’Albera.",
+        "L’estany de Sant Maurici."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 5"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 439,
+        "label": "Temari específic · Tema 14 · 14.1 Protecció dels espais naturals terrestres i marítims: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "55,8 0 1982 Reserva Natural Parcial dels Volcans Traiter Inferior i Superior 33,36 0 1982 PARATGES NATURALS D’INTERÈS NACIONAL (no inclosos en parcs) 5.975,35 0 Paratge Natural d’Interès Nacional del Massís de l’Albera 3.465,87 0 Alt Empordà 1986 Reserva Natural Parcial de la",
+        "needsReview": true
+      }
+    },
+    {
+      "id": 2,
+      "question": "El Parc Natural de la Muntanya de Montserrat està ubicat a les comarques de:",
+      "options": [
+        "Anoia, Vallès Occidental i Baix Llobregat.",
+        "Anoia, Bages i Baix Llobregat.",
+        "Anoia, Alt Penedès i Baix Llobregat.",
+        "Alt Penedès, Bages i Vallès Occidental."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 8"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 438,
+        "label": "Temari específic · Tema 14 · 14.1 Protecció dels espais naturals terrestres i marítims: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "tecció de la Reserva Natural Parcial Marina de les Medes 0 418,42 2010 Parc Natural de la Muntanya de Montserrat 3.494,08 0 Anoia, Bages, Baix Llobregat 1987 Reserva Natural Parcial de la Muntanya de Mont- serrat 1.760,68 0 1987 Zona perifèrica de protecció del Parc Natural 4.266,7"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb el que estableix la Directiva Hàbitats, la Xarxa Natura 2000 és formada per:",
+      "options": [
+        "Les zones d’especial manteniment (ZEM) i les zones d’especial protecció per a les aus migratòries (ZEPAM).",
+        "Les zones especials catalogades (ZEC) i les zones d’especial protecció d’aqüífers (ZEPA).",
+        "Les zones d’especial conservació (ZEC) i les zones d’especial protecció per a les aus (ZEPA).",
+        "Les zones d’especial interès (ZEI) i les zones d’especial protecció per a les aus (ZEPA)."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 10"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 442,
+        "label": "Temari específic · Tema 14 · 14.1 Protecció dels espais naturals terrestres i marítims: normativa i regulació d’aplicació a Catalunya",
+        "anchor": "d’espais naturals (amb la seva modificació de l’any 2006), la declaració d’un espai com a zona d’especial conservació (ZEC) o com a zona d’es- pecial protecció per a les aus (ZEPA) comporta la seva inclusió automàtica en el pla d’espais d’interès natural."
+      }
+    }
+  ]
+}

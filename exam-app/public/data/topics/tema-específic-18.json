@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-18",
+  "title": "Temari Específic — Tema 18",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Dintre de la gestió dels residus municipals, es consideren residus especials:",
+      "options": [
+        "Els pneumàtics.",
+        "Els vernissos.",
+        "La ferralla i els metalls.",
+        "Els enderrocs d’obres menors i de reparació domiciliària."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 6"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 515,
+        "label": "Temari específic · Tema 18 · 18.1 Residus: residus municipals i residus industrials",
+        "anchor": "als: • Fluorescents i llums de vapor de mercuri. • Bateries. • Dissolvents. • Pintures. • Vernissos. • Piles i acumuladors. • Electrodomèstics que contenen substàncies perilloses. Residus no especials i inerts: • Paper i cartró. • Vidre. • Plàstics. • Ferralla i metall"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Quan es considera que un vehicle està abandonat, d’acord amb el que disposa el Decret 217/1999, de 27 de juliol, sobre la gestió dels vehicles fora d’ús?",
+      "options": [
+        "Quan romangui estacionat en un període superior a un mes en el mateix lloc i presenti desperfectes que li impedeixin el desplaçament pels seus propis mitjans.",
+        "Quan romangui estacionat una setmana en el mateix lloc i presenti desperfectes que li impedeixin el desplaçament pels seus propis mitjans.",
+        "Quan hagi transcorregut un mes des de la seva retirada de la via pública per les autoritats competents.",
+        "Quan hagi transcorregut una setmana des de la seva retirada de la via pública per les autoritats competents."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 19"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 516,
+        "label": "Temari específic · Tema 18 · 18.2 Vehicles fora d’ús",
+        "anchor": "a retirada de la via pública per l’autoritat competent; — quan romangui estacionat per un període superior a un mes en el mateix lloc i presenti desperfectes que en facin impossible el desplaçament pels seus propis mitjans o li faltin les plaques de matriculació. • Gestor de vehicles"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d’aprovació del programa d’actuacions a les zones vulnerables en relació amb la contaminació per nitrats que procedeixen de fonts agràries, el programa de caracterització analítica de les parcel·les receptores de fangs de depuradora ha de tenir la freqüència mínima següent:",
+      "options": [
+        "Anàlisi agronòmica, inicial i cada 4 anys i de metalls pesants, inicial i cada 8 anys.",
+        "Anàlisi agronòmica, inicial i cada 2 anys i de metalls pesants, inicial i cada 3 anys.",
+        "Anàlisi agronòmica, inicial i cada 5 anys i de metalls pesants, inicial i cada 7 anys.",
+        "Anàlisi agronòmica, inicial i cada 3 anys i de metalls pesants, inicial i cada 4 anys."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 26"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 514,
+        "label": "Temari específic · Tema 18 · 18.1 Residus: residus municipals i residus industrials",
+        "anchor": "a de tenir la freqüència mínima següent: a) Anàlisi agronòmica: inicial i cada 4 anys. b) Anàlisi de metalls pesants: inicial i cada 8 anys. L’aplicació agrícola de fangs de depuradora i d’altres residus orgànics requereix disposar per escrit de la conformitat de la persona titular de"
+      }
+    }
+  ]
+}

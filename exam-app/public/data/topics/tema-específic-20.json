@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-20",
+  "title": "Temari Específic — Tema 20",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Els plans d’actuació municipal de protecció civil han de ser revisats com a mínim cada:",
+      "options": [
+        "Dos anys.",
+        "Tres anys.",
+        "Quatre anys.",
+        "Cinc anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 556,
+        "label": "Temari específic · Tema 20 · 20.1 Els plans de protecció civil a Catalunya: el Pla de protecció civil de Catalunya (PROCICAT)",
+        "anchor": ". Tots els plans han d’ésser revisats cada vegada que hi hagi canvis de circumstàncies, i com a mínim cada quatre anys, a fi de mantenir-ne plenament la capacitat operativa. La revisió ha d’ésser aprovada i homologada pel mateix procediment de l’aprovació i l’homologació inicials. Pel qu"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Quin tipus d’emergències NO està dintre de l’àmbit d’aplicació del PROCICAT?",
+      "options": [
+        "Onades de calor.",
+        "Risc de les centrals nuclears de potència.",
+        "Fallades en el subministrament de serveis bàsics a la població.",
+        "Glaçades."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 22"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 562,
+        "label": "Temari específic · Tema 20 · 20.1 Els plans de protecció civil a Catalunya: el Pla de protecció civil de Catalunya (PROCICAT)",
+        "anchor": "especials que es puguin produir en l’àmbit de Catalunya, llevat del risc bèl·lic i de les centrals nuclears de potència. També es podrà aplicar en àmbits territorials inferiors, quan es valori com a insuficient la capacitat de resposta de l’Administració local competent o del titular de l"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Quin d’aquests plans NO forma part dels plans especials d’emergències a Catalunya?",
+      "options": [
+        "Transport de mercaderies perilloses per carretera (TRANSCAT).",
+        "Accidents aeris (AEROCAT).",
+        "Transport de mercaderies per ferrocarril (FERCAT).",
+        "Sismes (SISMICAT)."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 24"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 576,
+        "label": "Temari específic · Tema 20 · 20.2 Els plans especials d’emergències a Catalunya",
+        "anchor": "s tècnics i científics adequats per avaluar-los i tractar-los. Actualment, són objecte de plans especials a Catalunya: — Incendis forestals (INFOCAT). — Inundacions (INUNCAT). — Nevades (NEUCAT). — Allaus (ALLAUCAT). — Contaminació d’aigües marines (CAMCAT). — Ventades (VENTCAT). — Sism"
+      }
+    }
+  ]
+}

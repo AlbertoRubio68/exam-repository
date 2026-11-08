@@ -1,0 +1,49 @@
+{
+  "examId": "tema-general-1",
+  "title": "Temari General — Tema 1",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A l’Estatut d’Autonomia de Catalunya, els drets i deures amb relació al medi ambient estan recollits en el títol:",
+      "options": [
+        "Preliminar.",
+        "I.",
+        "II.",
+        "III."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 11"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 24,
+        "label": "Temari general · Tema 1 · 1.2 L’Estatut d’autonomia de Catalunya: estructura i contingut",
+        "anchor": "i les disposicions de la Generalitat i del dret civil de Ca- talunya (article 14). 3. El títol I recull els drets, els deures de la ciutadania i els principis rectors (articles 15 a 54), amb un llarg catàleg de drets, que es projecten en els àmbits civil i social, polític"
+      }
+    },
+    {
+      "id": 2,
+      "question": "D’acord amb l’Estatut d’Autonomia de Catalunya, les competències que atribueixen a la Generalitat de Catalunya la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat i que, en exercici d’aquestes competències, la Generalitat pot establir polítiques pròpies, s’anomenen:",
+      "options": [
+        "Competències exclusives.",
+        "Competències legislatives.",
+        "Competències executives.",
+        "Competències compartides."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 21"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 31,
+        "label": "Temari general · Tema 1 · 1.4 La competència en matèria de medi ambient establerta a l’Estatut de Catalunya",
+        "anchor": "dret aplicable en el seu territori amb preferència sobre qualsevol altre (article 110). • Les competències compartides, que atribueixen a la Generalitat la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat. En exercici d’aquest"
+      }
+    }
+  ]
+}

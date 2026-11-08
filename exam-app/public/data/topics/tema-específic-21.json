@@ -1,0 +1,92 @@
+{
+  "examId": "tema-específic-21",
+  "title": "Temari Específic — Tema 21",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la Llei 7/2023, del 10 de maig, es crea la comarca número 43. Aquesta comarca és:",
+      "options": [
+        "El Pla de l’Estany.",
+        "L’Alta Ribagorça.",
+        "El Lluçanès.",
+        "El Moianès."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 5"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 593,
+        "label": "Temari específic · Tema 21 · 21.3 Geografia política",
+        "anchor": "sona i quatre de la comarca del Vallès Oriental. El 2023, es crea la comarca nú- mero 43, el Lluçanès, amb capital a Prats de Lluçanès i composada pels municipis d’Alpens, Lluçà, Olost, Oristà, Perafita, Prats de Lluçanès, Sant Feliu Sasserra, Sant Martí d’Albars i Sobre"
+      }
+    },
+    {
+      "id": 2,
+      "question": "La cota més alta de la serralada Transversal és:",
+      "options": [
+        "El Corb.",
+        "El Puigsalcam.",
+        "El Finestres.",
+        "El Rocacorba."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 10"
+      },
+      "explanation": "Pregunta anul·lada per la plantilla oficial de correcció (Model A, convocatòria 01/23): no puntua.",
+      "annulled": true,
+      "studyReference": {
+        "page": 590,
+        "label": "Temari específic · Tema 21 · 21.2 Geografia física",
+        "anchor": "ts per antigues llengües de lava com la massa ba- sàltica de Castellfollit de la Roca. El Puigsalcam, amb 1.513 m, és la cota més alta de tota la serralada Transversal, on també destaquen les del Corb, Finestres o Rocacorba. 21.2.5. Planes litorals i costa La línia lito"
+      }
+    },
+    {
+      "id": 3,
+      "question": "La regió biogeogràfica caracteritzada per formacions adaptades a condicions d’ambient humit, ombrívol i temperat i que és el domini dels boscos caducifolis (rouredes i fagedes) i dels boscos de pi roig es diu:",
+      "options": [
+        "Eurosiberiana.",
+        "Mediterrània.",
+        "Continental.",
+        "Boreoalpina."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 18"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 593,
+        "label": "Temari específic · Tema 21 · 21.3 Geografia política",
+        "anchor": "formacions adaptades a condicions d’ambient humit, ombrívol i temperat. És el domini dels boscos caducifolis (rouredes i fagedes) i dels boscos de pi roig. La vegetació de la regió boreoalpina, característica dels climes freds, presenta boscos de pi negre i avetoses entre els 1"
+      }
+    },
+    {
+      "id": 4,
+      "question": "L’espai territorial comprès entre dos tàlvegs veïns i que sovint inclou dos vessants que pertanyen a valls diferents s’anomena:",
+      "options": [
+        "Divisòria d’aigües.",
+        "Conca hidrogràfica.",
+        "Interfluvi.",
+        "Conques exorreiques."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 20"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 602,
+        "label": "Temari específic · Tema 21 · 21.4 Conceptes bàsics sobre geografia",
+        "anchor": "pogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • Interfluvi: espai territorial comprès entre dos tàlvegs veïns. Sovint inclou dos vessants que pertanyen a valls diferents. Una de les conques hidrogràfiques que formen part d’una d"
+      }
+    }
+  ]
+}

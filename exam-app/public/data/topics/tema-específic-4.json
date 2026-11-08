@@ -1,0 +1,91 @@
+{
+  "examId": "tema-específic-4",
+  "title": "Temari Específic — Tema 4",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes, les armes accionades per aire o un altre gas comprimit, siguin llises o bé ratllades, sempre que l’energia cinètica del projectil a la boca excedeixi els 24,2 joules, estan classificades com de:",
+      "options": [
+        "1a categoria.",
+        "2a categoria.",
+        "3a categoria.",
+        "4a categoria."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 4"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 194,
+        "label": "Temari específic · Tema 4 · 4.1 El Reglament d’armes: tipus d’armes i llicències",
+        "anchor": "lises o bé ratllades, sempre que l’energia cinètica del projectil a la boca excedeixi els 24,2 joules. • 4a categoria: 1. Carrabines i pistoles, de tir semiautomàtic i de repetició, i revòlvers de doble acció, ac- cionades per aire o un altre gas comprimit no assimilades"
+      }
+    },
+    {
+      "id": 2,
+      "question": "La llicència d'armes B documenta:",
+      "options": [
+        "Els fusells d'injecció anestèsica per a ús professional.",
+        "Les armes de foc llargues ratllades per a caça major.",
+        "Les armes de concurs de tir esportiu d'afiliats de federacions esportives.",
+        "Les armes de foc curtes de particulars."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 11"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 198,
+        "label": "Temari específic · Tema 4 · 4.1 El Reglament d’armes: tipus d’armes i llicències",
+        "anchor": "ància Duanera. Les altres llicències per a armes de les categories 1a, 2a i 3a són: a. La llicència d’armes B per a armes de foc curtes de particulars. b. La llicència C, per a armes de dotació del personal de vigilància i seguretat no comprès a l’apartat 3. c. La llicència D d’"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes, per mantenir la vigència de la llicència d’armes, les llicències E expedides a majors de seixanta-set anys necessitaran:",
+      "options": [
+        "Ser visades al cap de cinc anys des de la data de la seva expedició per la Intervenció d’Armes i Explosius.",
+        "Ser visades al cap de tres anys des de la data de la seva expedició per la Intervenció d’Armes i Explosius.",
+        "Ser visades al cap de dos anys des de la data de la seva expedició per la Intervenció d’Armes i Explosius.",
+        "Ser visades cada any des de la data de la seva expedició per la Intervenció d’Armes i Explosius."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 12"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 200,
+        "label": "Temari específic · Tema 4 · 4.1 El Reglament d’armes: tipus d’armes i llicències",
+        "anchor": "Específic - Tema 4 Per a mantenir la vigència de la llicència, les expedides a majors de seixanta-set anys necessi- taran ser visades als tres anys des de la data de la seva expedició per la Intervenció d’Armes i Explosius, prèvia presentació de l’informe d’aptitud psicofísic"
+      }
+    },
+    {
+      "id": 4,
+      "question": "L’arma de foc que recarrega automàticament després de cada tret i amb la qual és possible efectuar diversos trets successius mentre estigui accionat el disparador s’anomena:",
+      "options": [
+        "Arma automàtica.",
+        "Arma semiautomàtica.",
+        "Arma combinada.",
+        "Arma de repetició."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 25"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 191,
+        "label": "Temari específic · Tema 4 · 4.1 El Reglament d’armes: tipus d’armes i llicències",
+        "anchor": "er raó dels materials nobles emprats o de disseny, que li confereix un valor especial. 5. Arma automàtica: arma de foc que recarrega automàticament després de cada disparament i amb la qual és possible efectuar diversos trets successius mentre estigui accionat el dis- parado"
+      }
+    }
+  ]
+}

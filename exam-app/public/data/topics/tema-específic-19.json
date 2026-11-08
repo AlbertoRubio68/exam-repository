@@ -1,0 +1,49 @@
+{
+  "examId": "tema-específic-19",
+  "title": "Temari Específic — Tema 19",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la Llei 12/1981, de 24 de desembre, per la qual s'estableixen normes addicionals de protecció dels espais d'especial interès natural afectats per activitats extractives, les sol·licituds de permisos d’explotació dels recursos miners que comporten activitats extractives han d’incloure dins el projecte d’explotació un programa de:",
+      "options": [
+        "Rehabilitació.",
+        "Recuperació.",
+        "Restauració.",
+        "Revegetació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 6"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 548,
+        "label": "Temari específic · Tema 19 · 19.8 Programa de restauració",
+        "anchor": "un informe ambiental on es poden fixar prescripcions per incorporar a la concessió. 19.8. Programa de restauració La Llei 12/1981, de 24 de desembre, per la qual s’estableixen normes addicionals de protecció dels espais d’especial interès natural afectats per activitats extractives,"
+      }
+    },
+    {
+      "id": 2,
+      "question": "L’article 10 de la Llei 12/1981, de 24 de desembre, per la qual s’estableixen normes addicionals de protecció dels espais d’especial interès natural afectats per activitats extractives, considera la realització d’activitats extractives sense tenir aprovat el programa de restauració o incomplint-ne el contingut, com una infracció:",
+      "options": [
+        "Molt greu.",
+        "Greu.",
+        "Lleu.",
+        "Molt lleu."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 9"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 553,
+        "label": "Temari específic · Tema 19 · 19.15 Infraccions i sancions",
+        "anchor": "protegit. 2. Constitueixen infraccions greus: a) La realització d’activitats extractives sense tenir aprovat el programa de restauració o incomplint-ne el contingut. b) La realització d’activitats extractives sense haver dipositat la fiança inicial de restauració o qualsevol de"
+      }
+    }
+  ]
+}
