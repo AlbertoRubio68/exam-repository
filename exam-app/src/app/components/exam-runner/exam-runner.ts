@@ -1,4 +1,5 @@
 import { DOCUMENT } from '@angular/common';
+import { ActivatedRoute, Router } from '@angular/router';
 import {
   AfterViewInit,
   ChangeDetectionStrategy,
@@ -11,6 +12,7 @@ import {
 } from '@angular/core';
 import examData from '../../data/exam-data.json';
 import { ExamConfig, ExamQuestion } from '../../models/exam.model';
+import { ExamCatalogService } from '../../services/exam-catalog.service';
 import { ExamStateService } from '../../services/exam-state.service';
 import {
   PdfDocument,
@@ -52,19 +54,22 @@ export type SplitPaneView = 'questions' | 'pdf';
 export class ExamRunner implements AfterViewInit, OnDestroy {
   private readonly pdfNavigation = inject(PdfNavigationService);
   private readonly document = inject(DOCUMENT);
+  private readonly route = inject(ActivatedRoute, { optional: true });
+  private readonly router = inject(Router, { optional: true });
+  private readonly catalog = inject(ExamCatalogService, { optional: true });
 
   /** Estado del examen en curso (respuestas, navegación, temporizador). */
   readonly state = inject(ExamStateService);
 
-  /** Configuración del examen cargada desde `exam-data.json`. */
-  readonly exam = examData as unknown as ExamConfig;
+  /** Configuración del examen cargada desde el catálogo. */
+  readonly exam = signal(examData as unknown as ExamConfig);
 
   /**
    * URLs absolutas de los PDF, resueltas contra el `base href` para que
    * funcionen igual en local y bajo el subdirectorio de GitHub Pages.
    */
-  readonly studyPdfUrl = resolvePdfUrl(this.exam.studyPdfUrl);
-  readonly questionnairePdfUrl = resolvePdfUrl(this.exam.pdfUrl);
+  readonly studyPdfUrl = computed(() => resolvePdfUrl(this.exam().studyPdfUrl));
+  readonly questionnairePdfUrl = computed(() => resolvePdfUrl(this.exam().pdfUrl));
 
   /** `true` cuando se ha pulsado "Comprovar resultats". */
   readonly checked = signal(false);
@@ -83,7 +88,7 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
 
   /** URL del documento activo del visor. */
   readonly activePdfUrl = computed(() =>
-    this.activeDocument() === 'study' ? this.studyPdfUrl : this.questionnairePdfUrl,
+    this.activeDocument() === 'study' ? this.studyPdfUrl() : this.questionnairePdfUrl(),
   );
 
   /** Pregunta visible, o `null` si el examen está vacío. */
@@ -106,7 +111,23 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private unregisterViewer: (() => void) | null = null;
 
   constructor() {
-    this.state.loadExam(this.exam, { autoStart: true });
+    this.setExam(examData as unknown as ExamConfig);
+
+    const examId = this.route?.snapshot.paramMap.get('examId');
+    if (!examId || !this.catalog) {
+      return;
+    }
+
+    this.catalog.loadExam(examId).subscribe({
+      next: (exam) => this.setExam(exam, this.catalog?.findById(examId)?.durationMinutes ?? 90),
+      error: () => void this.router?.navigateByUrl('/'),
+    });
+  }
+
+  /** Instala una configuración y reinicia el estado para el nuevo examen. */
+  private setExam(exam: ExamConfig, durationMinutes = 90): void {
+    this.exam.set(exam);
+    this.state.loadExam(exam, { durationSeconds: durationMinutes * 60, autoStart: true });
   }
 
   /**
@@ -122,6 +143,10 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   ngOnDestroy(): void {
     this.unregisterViewer?.();
     this.unregisterViewer = null;
+  }
+
+  protected backToCatalog(): void {
+    void this.router?.navigateByUrl('/');
   }
 
   protected showQuestions(): void {
@@ -197,7 +222,7 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
     this.pdfNavigation.goToStudyPage(question.studyReference.page);
     if (!this.pdfNavigation.hasViewer) {
       this.document.defaultView?.open(
-        buildPdfPageLink(this.studyPdfUrl, question.studyReference.page),
+        buildPdfPageLink(this.studyPdfUrl(), question.studyReference.page),
         '_blank',
         'noopener',
       );
@@ -216,7 +241,7 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
     this.pdfNavigation.goToQuestionnairePage(question.pdfReference.page);
     if (!this.pdfNavigation.hasViewer) {
       this.document.defaultView?.open(
-        buildPdfPageLink(this.questionnairePdfUrl, question.pdfReference.page),
+        buildPdfPageLink(this.questionnairePdfUrl(), question.pdfReference.page),
         '_blank',
         'noopener',
       );
@@ -228,7 +253,7 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
     this.pdfNavigation.goToStudyPage(page);
     if (!this.pdfNavigation.hasViewer) {
       this.document.defaultView?.open(
-        buildPdfPageLink(this.studyPdfUrl, page),
+        buildPdfPageLink(this.studyPdfUrl(), page),
         '_blank',
         'noopener',
       );

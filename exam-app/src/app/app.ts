@@ -4,7 +4,7 @@ import { RouterOutlet } from '@angular/router';
 /**
  * Componente raíz: solo aloja el `router-outlet` de la aplicación.
  *
- * La pantalla del examen se carga de forma perezosa desde `app.routes.ts`.
+ * El catálogo y la pantalla del examen se cargan de forma perezosa desde `app.routes.ts`.
  */
 @Component({
   imports: [RouterOutlet],
