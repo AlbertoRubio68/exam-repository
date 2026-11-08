@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-17",
+  "title": "Temari Específic — Tema 17",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "La promoció, la construcció, l'explotació i el manteniment de les obres hidràuliques de competència de la Generalitat de Catalunya correspon a:",
+      "options": [
+        "L’Institut per Conques Internes de Catalunya (ICIC).",
+        "L’Agència Catalana de l’Aigua (ACA).",
+        "La Confederació Hidrogràfica de l’Ebre (CHE).",
+        "L’Agència Hidrològica Nacional de Catalunya (AHNC)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 10"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 487,
+        "label": "Temari específic · Tema 17 · 17.1 Legislació en matèria d’aigües a Catalunya",
+        "anchor": ", la promoció, l’aprovació, l’execució i l’explotació dels aprofitaments hídrics i de les obres hidràuliques que es facin a Catalunya que no tinguin la qualificació legal d’interès general de l’Estat o la realització de les quals no afecti una altra comunitat autònoma e) L’exec"
+      }
+    },
+    {
+      "id": 2,
+      "question": "En un camp es fan servir aigües subterrànies amb un volum anual total que no ultrapassa els 7.000 metres cúbics. Hi ha l’obligació de comunicar aquest aprofitament a l’Administració hidràulica competent indicant:",
+      "options": [
+        "El cabal màxim instantani, el volum màxim anual i el volum màxim mensual derivats, la finalitat de la derivació i la descripció de les obres a fer per a la derivació.",
+        "El cabal màxim diari, el volum màxim setmanal i el volum màxim anual derivat, i el permís d’obres per fer la derivació.",
+        "El cabal màxim anual, el volum màxim diari i el volum màxim setmanal derivats, l’objectiu de la derivació i la concessió administrativa en vigor.",
+        "El cabal màxim per hora, el volum màxim en metres cúbics i el volum màxim total derivat, el cultiu destinatari de la derivació i el permís de les obres a fer per a la derivació."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 23"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 497,
+        "label": "Temari específic · Tema 17 · 17.4 Regulació del domini públic hidràulic",
+        "anchor": "gües procedents de deus i aigües subterrànies quan el volum anual total no ultrapassi els 7.000 metres cúbics. Hi ha l’obligació de comunicar aquest aprofitament a l’Administració hidràulica competent les carac- terístiques de la utilització que es pretén, a efectes administrati"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Els marges dels terrenys que confronten amb les lleres públiques estan subjectes, en tota la seva extensió longitudinal, a una zona de policia de:",
+      "options": [
+        "100 metres d’amplada",
+        "150 metres d’amplada.",
+        "200 metres d’amplada.",
+        "250 metres d’amplada."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 25"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 494,
+        "label": "Temari específic · Tema 17 · 17.3 Usos comuns i usos comuns subjectes a autorització",
+        "anchor": "les lleres públiques estan subjectes també, en tota la seva extensió longitudinal, a una zona de policia de 100 metres d’amplada, en què es condiciona l’ús del sòl i les activitats que s’hi desenvolupen amb la finalitat de preservar l’estat del domini públic hidràulic, prevenir el deteri"
+      }
+    }
+  ]
+}

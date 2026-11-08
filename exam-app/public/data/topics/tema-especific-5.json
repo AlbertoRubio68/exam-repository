@@ -1,0 +1,112 @@
+{
+  "examId": "tema-específic-5",
+  "title": "Temari Específic — Tema 5",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la Llei 22/2009, del 23 de desembre, d’ordenació sostenible de la pesca en aigües continentals, es defineix com a actuació consistent a capturar en el medi natural qualsevol exemplar d’espècie de peix, de crustaci o de mol·lusc, en qualsevol estadi biològic, i posteriorment alliberar-lo en un tram diferent del de captura, fins al qual l’espècie no podria arribar per si mateixa:",
+      "options": [
+        "La reintroducció.",
+        "El grumeig.",
+        "La inserció.",
+        "La translocació."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 210,
+        "label": "Temari específic · Tema 5 · 5.1 L’activitat piscícola a Catalunya: normativa i regulació de la pesca esportiva a les aigües continentals a Catalunya",
+        "anchor": "alliberament d’exemplars d’espècies pescables per tal de satisfer la demanda de pesca. n) Translocació: l’actuació consistent a capturar en el medi natural qualsevol exemplar d’espècie de peix, de crustaci o de mol·lusc, en qualsevol estadi biològic, i posteriorment allib"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Una unitat del Cos d’Agents Rurals troba un pescador a prop de la desembocadura del riu Ebre. Quan l’inspeccionen, veuen que ha pescat uns quants exemplars de joell (Atherina boyeri), agulleta de riu (Syngnathus abaster) i rèmol de riu (Platichthys flesus), que pesen 4 kg en total. Segons la resolució de vedes de pesca vigent, aquest pescador ha comès alguna infracció?",
+      "options": [
+        "No, atès que totes les espècies són pescables.",
+        "Sí, atès que l’agulleta de riu és una espècie protegida i no es pot pescar.",
+        "Sí, atès que el joell és una espècie protegida i no es pot pescar.",
+        "Sí, atès que no es permet la captura de més de 3 kg en total d’espècies eurihalines entre aigües marítimes i continentals."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 13"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 228,
+        "label": "Temari específic · Tema 5 · 5.3 Espècies piscícoles i períodes hàbils",
+        "anchor": "aliens) 13. Llissa galta-roja (Liza aurata) 14. Capplà o llissa cap pla (Liza ramada) 15. Joell (Atherina boyeri) 16. Llissa llobarrera (Mugil cephalus) 17. Rèmol de riu (Platichthys flesus) 18. Orada o dorada (Sparus aurata) 19. Agulleta de riu (Syngnathus abaster"
+      }
+    },
+    {
+      "id": 3,
+      "question": "L’1 d’agost, una unitat del Cos d’Agents Rurals del Pallars Sobirà observa un pescador, al riu Noguera Pallaresa, que acaba de capturar una truita comuna (Salmo trutta). S'adonen que està utilitzant dues canyes en acció de pesca. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Denunciar-lo perquè solament pot utilitzar una canya perquè són aigües de salmònids que no són embassaments.",
+        "Demanar-li la llicència corresponent i, si està en vigor, no han d'emprendre cap acció.",
+        "Denunciar-lo per pescar en un període no hàbil.",
+        "Denunciar-lo, ja que té les canyes separades amb una distància de 8 metres."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 18"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 232,
+        "label": "Temari específic · Tema 5 · 5.5 Infraccions",
+        "anchor": "pesca recreativa i la pesca esportiva de competició, més de dues canyes a la vegada o amb més d’una en aigües de salmònids (excepte en embassaments), o dispo- sar-les a una distància superior a 10 metres, o pescar amb arts no permesos sempre que l’ús d’aquests arts no sigui constitutiu d’una"
+      }
+    },
+    {
+      "id": 4,
+      "question": "El dia 1 de maig, els agents rurals troben un pescador al riu Llobregat, al municipi de Guardiola de Berguedà, en zona de pesca controlada de salmònids de baixa muntanya sense mort. Aquest pescador té una canya en acció de pesca amb esquer natural, 2 mosques per arponet i un ham triple sense arponet. Ha comès alguna infracció?",
+      "options": [
+        "Sí, atès que en les zones de pesca lliures sense mort i zones de pesca controlada sense mort s'autoritza únicament l'ús d'hams simples sense arponet o amb l'arponet completament aixafat.",
+        "Sí, atès que en les zones de pesca lliures sense mort i zones de pesca controlada sense mort s'autoritza únicament l'ús de la mosca en la modalitat de fuet o cua de rata i el buldau amb una mosca per línia i esquers artificials amb ham simple sense arponet.",
+        "No, atès que en les zones de pesca lliures sense mort i zones de pesca controlada sense mort s'autoritza únicament l'ús d'hams triples sense arponet o amb l'arponet completament aixafat, esquer natural i es troba en període hàbil per a pesca de salmònids de baixa muntanya sense mort.",
+        "Sí, atès que el període hàbil per a la pesca en aigües de salmònids de baixa muntanya sense mort és des del segon dissabte de maig fins al tercer diumenge d'octubre, ambdós inclosos."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 24"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 217,
+        "label": "Temari específic · Tema 5 · 5.1 L’activitat piscícola a Catalunya: normativa i regulació de la pesca esportiva a les aigües continentals a Catalunya",
+        "anchor": "ca lliure sense mort i zones de pesca controlada sense mort, s’autoritza únicament l’ús d’hams simples sense arponet o amb l’arponet completament aixafat. En les zones de pesca controlada amb mort, s’autoritza l’ús d’hams simples amb arponet excepte en l’ús de peixos artificials i esqu"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Una unitat del Cos d’Agents Rurals de la comarca de la Ribera d’Ebre, al pantà de Riba-roja, inspecciona un pescador que ha capturat una perca (Perca fluviatilis) i la manté viva en un sac de retenció. A requeriment dels agents, mostra la llicència de pesca pertinent, que està en vigor. Quina ha de ser l’actuació correcta per part dels agents rurals?:",
+      "options": [
+        "Caldrà aixecar una acta de denúncia perquè està pescant una espècie no pescable i fer el comís de l’exemplar i dels estris emprats.",
+        "No caldrà fer res perquè la captura és per a consum propi i el pescador no la comercialitzarà, a més disposa de la llicència corresponent en vigor.",
+        "Caldrà aixecar acta de denúncia perquè el pescador està pescant il·legalment i a més haurà de retornar a l’aigua l’exemplar capturat.",
+        "Caldrà aixecar acta de denúncia perquè el pescador no ha sacrificat l’exemplar en el moment de capturar-lo, atès que és una espècie declarada exòtica invasora."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 25"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 217,
+        "label": "Temari específic · Tema 5 · 5.1 L’activitat piscícola a Catalunya: normativa i regulació de la pesca esportiva a les aigües continentals a Catalunya",
+        "anchor": "a invasores, que s’han de sacrificar immediatament. Únicament es permet l’ús del viver o sac de retenció (rejón) per al manteniment en viu de les captures. Queda totalment prohibit l’ús de cubells, galledes, cordes, passadors (stringers) i materials similars passats per l’o"
+      }
+    }
+  ]
+}

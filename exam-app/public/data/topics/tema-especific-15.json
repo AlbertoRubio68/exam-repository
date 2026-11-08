@@ -1,0 +1,70 @@
+{
+  "examId": "tema-específic-15",
+  "title": "Temari Específic — Tema 15",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "D’acord amb la Llei 9/1995, de 27 de juliol, de regulació de l’accés motoritzat al medi natural, i el seu Reglament, el Decret 166/1998, de 8 de juliol, les competicions esportives estan sotmeses a una autorització del departament competent en matèria de circulació motoritzada; no caldrà una autorització prèvia per a:",
+      "options": [
+        "Les competicions en horari nocturn.",
+        "Les competicions en circuits permanents no tancats.",
+        "Les competicions en circuits de caràcter permanent legalitzats.",
+        "Les competicions pels camins ramaders que no coincideixin amb vials de lliure circulació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 14"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 463,
+        "label": "Temari específic · Tema 15 · 15.3 Regulació sobre l’accés motoritzat al medi natural",
+        "anchor": "ió del medi natural i ha de ser comunicada a les entitats locals i als titulars afectats. No caldrà una autorització prèvia per a les competicions en circuits de caràcter permanent lega- litzats. La persona titular de la direcció general competent en matèria de circulació motoritzada pot susp"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Quina d’aquestes activitats queda exclosa de les regulacions del Decret 267/2016, de 5 de juliol, de les activitats d’educació en el lleure en les quals participen menors de 18 anys?",
+      "options": [
+        "Les acampades infantils i juvenils.",
+        "Les estades o campus esportius i les rutes esportives que es duguin a terme en èpoques de vacances escolars.",
+        "Les activitats promogudes o organitzades per professionals dels centres educatius i dels equips de medi obert, de justícia juvenil, quan els participants siguin menors acollits o atesos en aquests centres i les activitats les dugui a terme el personal propi dels serveis.",
+        "Els camps de treball, els casals de vacances, les colònies, les rutes i qualsevol altra activitat assimilable, siguin quines siguin la seva denominació i característiques."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 16"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 452,
+        "label": "Temari específic · Tema 15 · 15.1 Regulació de l’ús recreatiu dels espais naturals i dels terrenys forestals",
+        "anchor": "les activitats promogudes o organitzades per professionals dels centres educatius i dels equips de medi obert, de justícia juvenil, quan els participants siguin menors acollits o atesos en aquests centres i les activitats les dugui a terme el personal propi dels serveis. e) Les"
+      }
+    },
+    {
+      "id": 3,
+      "question": "D’acord amb la Llei 9/1995, de 27 de juliol, de regulació de l’accés motoritzat al medi natural, i el seu Reglament, a partir de quin nombre de vehicles es prohibeix la circulació motoritzada en grup, no organitzada, en els espais naturals declarats de protecció especial?",
+      "options": [
+        "Quatre motocicletes o ciclomotors, o més de cinc automòbils o similars.",
+        "Set motocicletes o ciclomotors, o més de quatre automòbils o similars.",
+        "Sis motocicletes o ciclomotors, o més de tres automòbils o similars.",
+        "Cinc motocicletes o ciclomotors, o més de tres automòbils o similars."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 17"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 461,
+        "label": "Temari específic · Tema 15 · 15.3 Regulació sobre l’accés motoritzat al medi natural",
+        "anchor": "oritzada en grup, no organitzada, de més de set motoci- cletes o ciclomotors, o de més de quatre automòbils o similars, en els espais naturals declarats de protecció especial. Es prohibeixen les concentracions de més de quinze vehicles en la resta d’espais inclosos en el Pla d"
+      }
+    }
+  ]
+}
