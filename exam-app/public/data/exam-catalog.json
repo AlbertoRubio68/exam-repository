@@ -1,0 +1,46 @@
+[
+  {
+    "id": "agents-rurals-01-23-model-a",
+    "title": "Convocatòria 01/23 · Model A",
+    "subtitle": "Qüestionari oficial de coneixements",
+    "category": "official",
+    "questionCount": 80,
+    "durationMinutes": 90,
+    "available": true,
+    "dataFile": "data/exam-data.json",
+    "pdfFile": "documents/questionari-coneixements-model-a.pdf"
+  },
+  {
+    "id": "temari-general",
+    "title": "Temari general",
+    "subtitle": "Pràctica per blocs del temari general",
+    "category": "topic",
+    "questionCount": 40,
+    "durationMinutes": 45,
+    "available": false,
+    "dataFile": "data/temari-general.json",
+    "pdfFile": null
+  },
+  {
+    "id": "temari-especific",
+    "title": "Temari específic",
+    "subtitle": "Pràctica per blocs del temari específic",
+    "category": "topic",
+    "questionCount": 40,
+    "durationMinutes": 45,
+    "available": false,
+    "dataFile": "data/temari-especific.json",
+    "pdfFile": null
+  },
+  {
+    "id": "autogenerat",
+    "title": "Examen autogenerat",
+    "subtitle": "Combina preguntes segons les teves preferències",
+    "category": "generated",
+    "questionCount": 0,
+    "durationMinutes": 0,
+    "available": false,
+    "dataFile": "data/autogenerat.json",
+    "pdfFile": null
+  }
+]
