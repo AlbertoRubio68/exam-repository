@@ -1,0 +1,175 @@
+{
+  "examId": "temari-general",
+  "title": "Pràctica de Temari General — Agents Rurals",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 2,
+      "question": "D’acord amb l’article 7 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, quan en una sol·licitud, escrit o comunicació hi figurin diversos interessats, les actuacions a què donin lloc s'han d'efectuar amb:",
+      "options": [
+        "Les autoritats i el personal al servei de les administracions públiques sota la responsabilitat de les quals es tramitin els procediments.",
+        "El representant, si està indicat expressament i, si no n’hi ha, amb tots els interessats.",
+        "El representant o l'interessat que hagin indicat expressament i, si no n'hi ha, amb el que figuri en primer terme.",
+        "Tots els interessats."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 51,
+        "label": "Temari general · Tema 3 · 3.2 Els interessats",
+        "anchor": "cas així ho requereixin. Quan en una sol·licitud, un escrit o una comunicació hi figurin diversos interessats, les actuacions a què donin lloc s’han d’efectuar amb el representant o l’interessat que hagin assenyalat expressament i, si no n’hi ha, amb el que hi figuri en primer t"
+      }
+    },
+    {
+      "id": 8,
+      "question": "La Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, al seu article 3, estableix:",
+      "options": [
+        "L’autonomia i la llibertat de les dones perquè puguin desenvolupar llurs capacitats i interessos i dirigir la pròpia vida.",
+        "Que el principi d’igualtat de tracte entre dones i homes suposa l’absència de qualsevol discriminació, directa o indirecta, per raó de sexe, i, especialment, les derivades de la maternitat, l’assumpció d’obligacions familiars i l’estat civil.",
+        "Que un dels objectius prioritaris de les polítiques d’ocupació ha de ser augmentar la participació de les dones en el mercat de treball i avançar en la igualtat efectiva entre dones i homes.",
+        "La necessitat de propiciar un marc favorable perquè el paper de les dones aporti tot el seu potencial al progrés i a la transformació social i econòmica."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 80,
+        "label": "Temari general · Tema 4 · 4.8 Mesures d’igualtat per raó de gènere",
+        "anchor": "i dels grups en què s’integra siguin reals i efectives. A aquest efecte es va aprovar la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, amb l’objecte de fer efectiu el dret d’igualtat de tracte i d’oportunitats entre dones i homes, en particula"
+      }
+    },
+    {
+      "id": 11,
+      "question": "D’acord amb la Llei 53/1984, de 26 de desembre, d'incompatibilitats del personal al servei de les administracions públiques, els principis pels quals es regeix el règim d’incompatibilitats són:",
+      "options": [
+        "El principi d’incompatibilitat econòmica i el principi de dedicació a com a màxim dos llocs de treball en el sector púbic.",
+        "El principi de dedicació a un sol lloc de treball, el principi d’igualtat al lloc de treball i el principi d’incompatibilitat econòmica.",
+        "El principi de dedicació a un sol lloc de treball, el principi d'incompatibilitat econòmica i el principi d'imparcialitat i independència de l'empleat públic.",
+        "El principi d’igualtat i el principi d’independència de l’empleat públic."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 75,
+        "label": "Temari general · Tema 4 · 4.6 Incompatibilitats",
+        "anchor": "leix els tres principis pels quals es regeix el règim d’incompatibilitats: 1. Principi de dedicació a un sol lloc de treball, d’acord amb el qual el personal comprès en l’àmbit d’aplicació de la Llei d’incompatibilitats no pot fer compatible la seva activitat amb l’exercici d’un seg"
+      }
+    },
+    {
+      "id": 15,
+      "question": "L’acte administratiu es pot definir com:",
+      "options": [
+        "El conjunt d'actuacions que es desenvolupen davant un òrgan jurisdiccional o assimilat, en aquells supòsits en què se l’habilita per a desenvolupar determinades activitats que hauran de ser objecte de posterior incorporació conforme al que es preveu legalment.",
+        "Tota manifestació de voluntat, desig, judici o coneixement de l'Administració en l’exercici d’una potestat administrativa diferent de la reglamentària.",
+        "Els actes materialment administratius dictats per organismes públics no emmarcats dins de l’Administració, per exemple, el Parlament de Catalunya.",
+        "Tota manifestació de voluntat, desig, judici o coneixement de l'Administració en l’exercici d’una potestat administrativa reglamentària i/o judicial."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 54,
+        "label": "Temari general · Tema 3 · 3.4 Els actes administratius",
+        "anchor": "pública quan exerceix les seves potestats administratives, i podem definir-lo com a tota manifestació de voluntat, desig, judici o coneixement de l’Administració en l’exercici d’una potestat administrativa diferent de la reglamentària. La característica principal és que aquesta mani"
+      }
+    },
+    {
+      "id": 30,
+      "question": "A l’Estatut d’Autonomia de Catalunya, els drets i deures amb relació al medi ambient estan recollits en el títol:",
+      "options": [
+        "Preliminar.",
+        "I.",
+        "II.",
+        "III."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 11"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 24,
+        "label": "Temari general · Tema 1 · 1.2 L’Estatut d’autonomia de Catalunya: estructura i contingut",
+        "anchor": "i les disposicions de la Generalitat i del dret civil de Ca- talunya (article 14). 3. El títol I recull els drets, els deures de la ciutadania i els principis rectors (articles 15 a 54), amb un llarg catàleg de drets, que es projecten en els àmbits civil i social, polític"
+      }
+    },
+    {
+      "id": 47,
+      "question": "D’acord amb l’article 90 de l’Estatut d’Autonomia de Catalunya, l’àmbit territorial específic per a l’exercici del govern intermunicipal de cooperació local, investit de la condició de govern local, amb autonomia per a la gestió dels seus interessos, s’anomena:",
+      "options": [
+        "Vegueria.",
+        "Comarca.",
+        "Diputació provincial.",
+        "Província."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 17"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 47,
+        "label": "Temari general · Tema 2 · 2.5 Els municipis. Les províncies. Les comarques. Les vegueries",
+        "anchor": "aestructures, els serveis i les actuacions d’àmbit supramunicipal. 2.5.4. Les vegueries L’article 90 de l’Estatut defineix la vegueria com l’àmbit territorial específic per a l’exercici del govern intermunicipal de cooperació local, investida de la condició de govern local, amb auto"
+      }
+    },
+    {
+      "id": 48,
+      "question": "D’acord amb el Decret 184/2022, de 10 d’octubre, de denominació i determinació de l’àmbit de competència dels departaments en què s’organitza el Govern i l’Administració de la Generalitat de Catalunya, l’exercici de les atribucions pròpies de l’Administració de la Generalitat en les polítiques de muntanya i del litoral, li correspon al:",
+      "options": [
+        "Departament d'Interior.",
+        "Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "Departament de la Presidència.",
+        "Departament de Territori."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 17"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 44,
+        "label": "Temari general · Tema 2 · 2.4 Els departaments: estructura i atribucions",
+        "anchor": "carreteres, els ferrocarrils, els ports i aeroports. • La mobilitat i el transport. • Les polítiques de muntanya i del litoral. • L’atenció ciutadana i la informació de serveis i els programes de l’Administració, així com la coordinació i direcció dels sistemes d’informació. • La direcció de les"
+      }
+    },
+    {
+      "id": 62,
+      "question": "D’acord amb l’Estatut d’Autonomia de Catalunya, les competències que atribueixen a la Generalitat de Catalunya la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat i que, en exercici d’aquestes competències, la Generalitat pot establir polítiques pròpies, s’anomenen:",
+      "options": [
+        "Competències exclusives.",
+        "Competències legislatives.",
+        "Competències executives.",
+        "Competències compartides."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 21"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció (Model A, convocatòria 01/23).",
+      "studyReference": {
+        "page": 31,
+        "label": "Temari general · Tema 1 · 1.4 La competència en matèria de medi ambient establerta a l’Estatut de Catalunya",
+        "anchor": "dret aplicable en el seu territori amb preferència sobre qualsevol altre (article 110). • Les competències compartides, que atribueixen a la Generalitat la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat. En exercici d’aquest"
+      }
+    }
+  ]
+}
