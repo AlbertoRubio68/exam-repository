@@ -15,9 +15,9 @@
     "title": "Temari general",
     "subtitle": "Pràctica per blocs del temari general",
     "category": "topic",
-    "questionCount": 40,
+    "questionCount": 8,
     "durationMinutes": 45,
-    "available": false,
+    "available": true,
     "dataFile": "data/temari-general.json",
     "pdfFile": null
   },
@@ -26,9 +26,9 @@
     "title": "Temari específic",
     "subtitle": "Pràctica per blocs del temari específic",
     "category": "topic",
-    "questionCount": 40,
+    "questionCount": 72,
     "durationMinutes": 45,
-    "available": false,
+    "available": true,
     "dataFile": "data/temari-especific.json",
     "pdfFile": null
   },
@@ -37,9 +37,9 @@
     "title": "Examen autogenerat",
     "subtitle": "Combina preguntes segons les teves preferències",
     "category": "generated",
-    "questionCount": 0,
-    "durationMinutes": 0,
-    "available": false,
+    "questionCount": 25,
+    "durationMinutes": 30,
+    "available": true,
     "dataFile": "data/autogenerat.json",
     "pdfFile": null
   }
