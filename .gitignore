@@ -1,1 +1,6 @@
 .worktrees/
+
+# Secretos y credenciales (nunca versionar)
+.env*
+firebase-service-account*.json
+*.pem
