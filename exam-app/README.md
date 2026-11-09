@@ -26,6 +26,20 @@ npm run build    # build de producción en dist/
 npx ng test --watch=false
 ```
 
+## Autenticación Supabase
+
+El cliente de Supabase usa únicamente credenciales públicas por entorno:
+
+- `src/environments/environment.ts` contiene los valores de desarrollo.
+- `src/environments/environment.prod.ts` se selecciona automáticamente en el build de producción mediante `fileReplacements`.
+- `supabaseAnonKey` es la anon key pública; nunca se debe añadir `service_role`, claves de Stripe ni otros secretos al bundle.
+- Sustituye los placeholders en el pipeline de CI antes de desplegar.
+
+Las rutas `/auth/login`, `/auth/register`, `/auth/confirm`, `/auth/recovery` y
+`/auth/update-password` cubren los flujos de sesión, confirmación y recuperación. El runner
+`/exam/:examId` requiere una sesión restaurada mediante `authGuard`; los visitantes sin sesión
+son enviados al login conservando la URL de destino.
+
 ## Estructura
 
 ```
