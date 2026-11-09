@@ -1,1 +1,8 @@
 .worktrees/
+
+# Local Supabase state and environment files; never commit credentials.
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
+!.env.example
