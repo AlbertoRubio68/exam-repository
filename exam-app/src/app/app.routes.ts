@@ -1,4 +1,8 @@
 import { Routes } from '@angular/router';
+import { authGuard } from './services/auth.guard';
+
+const loadAuthPage = () =>
+  import('./components/auth/auth-page').then((module) => module.AuthPageComponent);
 
 export const routes: Routes = [
   {
@@ -19,8 +23,45 @@ export const routes: Routes = [
       ),
   },
   {
+    path: 'auth/login',
+    title: 'Iniciar sessió — Agents Rurals',
+    data: { authMode: 'login' },
+    loadComponent: loadAuthPage,
+  },
+  {
+    path: 'auth/register',
+    title: 'Crear compte — Agents Rurals',
+    data: { authMode: 'register' },
+    loadComponent: loadAuthPage,
+  },
+  {
+    path: 'auth/confirm',
+    title: 'Confirmar correu — Agents Rurals',
+    data: { authMode: 'confirm' },
+    loadComponent: loadAuthPage,
+  },
+  {
+    path: 'auth/recovery',
+    title: 'Recuperar contrasenya — Agents Rurals',
+    data: { authMode: 'recovery' },
+    loadComponent: loadAuthPage,
+  },
+  {
+    path: 'auth/update-password',
+    title: 'Canviar contrasenya — Agents Rurals',
+    data: { authMode: 'update-password' },
+    loadComponent: loadAuthPage,
+  },
+  {
+    path: 'auth/logout',
+    title: 'Tancar sessió — Agents Rurals',
+    data: { authMode: 'logout' },
+    loadComponent: loadAuthPage,
+  },
+  {
     path: 'exam/:examId',
     title: 'Examen — Agents Rurals',
+    canActivate: [authGuard],
     loadComponent: () =>
       import('./components/exam-runner/exam-runner').then((module) => module.ExamRunner),
   },

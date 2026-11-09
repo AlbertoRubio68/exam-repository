@@ -1,4 +1,5 @@
 import { routes } from './app.routes';
+import { authGuard } from './services/auth.guard';
 
 describe('app routes', () => {
   it('usa el catálogo como pantalla de inicio y conserva la ruta dinámica de examen', () => {
@@ -19,6 +20,18 @@ describe('app routes', () => {
     expect(catalogComponent).toBeDefined();
     expect(examComponent).toBeDefined();
     expect(catalogComponent).not.toBe(examComponent);
+  });
+
+  it('protege el runner y ofrece rutas de autenticación', () => {
+    const examRoute = routes.find((route) => route.path === 'exam/:examId');
+
+    expect(examRoute?.canActivate).toContain(authGuard);
+    expect(routes.find((route) => route.path === 'auth/login')?.loadComponent).toBeTypeOf(
+      'function',
+    );
+    expect(routes.find((route) => route.path === 'auth/update-password')?.loadComponent).toBeTypeOf(
+      'function',
+    );
   });
 
   it('redirige las rutas desconocidas al catálogo', () => {
