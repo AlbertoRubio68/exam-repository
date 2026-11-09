@@ -1,0 +1,98 @@
+:host {
+  display: block;
+  min-height: 100%;
+}
+
+.auth-shell {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: radial-gradient(circle at 15% 10%, rgb(125 211 252 / 35%), transparent 34%), #f4f7fb;
+}
+
+.auth-card {
+  width: min(100%, 28rem);
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+  border-radius: 1.25rem;
+  box-shadow: 0 1.25rem 3rem rgb(15 23 42 / 14%);
+}
+
+.auth-avatar {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 0.75rem;
+  background: #0e3b58;
+  color: #fff;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 1.5rem;
+}
+
+.auth-form button {
+  min-height: 2.75rem;
+  margin-top: 0.5rem;
+}
+
+.auth-error,
+.auth-success {
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+  border-radius: 0.65rem;
+  line-height: 1.45;
+}
+
+.auth-error {
+  background: #fff1f2;
+  color: #9f1239;
+}
+
+.auth-success {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.auth-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #475569;
+}
+
+.auth-message mat-icon {
+  width: 3rem;
+  height: 3rem;
+  font-size: 3rem;
+  color: #0b7494;
+}
+
+.auth-message p {
+  margin: 0;
+}
+
+.auth-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem 0.25rem;
+}
+
+.auth-actions a {
+  color: #0369a1;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.auth-actions a:hover {
+  text-decoration: underline;
+}
