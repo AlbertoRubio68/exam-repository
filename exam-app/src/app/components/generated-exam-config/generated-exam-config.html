@@ -1,0 +1,94 @@
+<div class="generated-shell">
+  <a mat-button routerLink="/" class="back-link">
+    <mat-icon aria-hidden="true">arrow_back</mat-icon>
+    Tornar al catàleg
+  </a>
+
+  <header class="generated-hero">
+    <div>
+      <p class="eyebrow">Pràctica personalitzada</p>
+      <h1 id="generated-config-title">Configura el teu examen</h1>
+      <p>Tria els blocs de contingut i el format de la prova que vols preparar.</p>
+    </div>
+    <mat-icon aria-hidden="true">auto_awesome</mat-icon>
+  </header>
+
+  <main class="generated-content">
+    <mat-card class="configuration-card">
+      <mat-card-header>
+        <mat-icon mat-card-avatar aria-hidden="true">tune</mat-icon>
+        <mat-card-title>Preferències de l’examen</mat-card-title>
+        <mat-card-subtitle>La generació estarà disponible pròximament</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-content>
+        <form
+          [formGroup]="configuration"
+          (ngSubmit)="onSubmit()"
+          aria-labelledby="generated-config-title"
+        >
+          <fieldset>
+            <legend>Temes a incloure</legend>
+            <p class="field-help">Selecciona un o més blocs del temari.</p>
+            <div class="topic-grid">
+              @for (topic of topics; track topic.id) {
+                <label class="topic-option">
+                  <input
+                    type="checkbox"
+                    [checked]="configuration.controls.topics.value.includes(topic.id)"
+                    (change)="toggleTopic(topic.id, $any($event.target).checked)"
+                  />
+                  <span>{{ topic.label }}</span>
+                </label>
+              }
+            </div>
+          </fieldset>
+
+          <label class="field-group" for="question-count">
+            <span class="field-label">Nombre de preguntes</span>
+            <span class="field-help">Quantes preguntes vols respondre?</span>
+            <select id="question-count" name="questionCount" formControlName="questionCount">
+              @for (count of questionOptions; track count) {
+                <option [value]="count">{{ count }} preguntes</option>
+              }
+            </select>
+          </label>
+
+          <label class="timed-option">
+            <input
+              type="checkbox"
+              name="timed"
+              formControlName="timed"
+              aria-label="Cronometrat sí o no"
+            />
+            <span>
+              <strong>Cronometrat: {{ configuration.controls.timed.value ? 'Sí' : 'No' }}</strong>
+              <small>Activa un temps límit per a la prova.</small>
+            </span>
+          </label>
+
+          <div class="form-actions">
+            <button
+              mat-flat-button
+              color="primary"
+              type="submit"
+              [disabled]="!generationAvailable()"
+            >
+              <mat-icon aria-hidden="true">auto_awesome</mat-icon>
+              Generar examen
+            </button>
+            <span class="development-label">
+              <mat-icon aria-hidden="true">construction</mat-icon>
+              En desenvolupament
+            </span>
+          </div>
+        </form>
+      </mat-card-content>
+    </mat-card>
+
+    <app-generation-loading
+      title="Generació d’examen en preparació"
+      description="Quan estigui disponible, aquí veuràs l’estat de preparació de la teva prova."
+    />
+  </main>
+</div>

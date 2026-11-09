@@ -1,0 +1,85 @@
+:host {
+  display: block;
+}
+
+.generation-loading {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid #bae6fd;
+  border-radius: 0.85rem;
+  background: #f0f9ff;
+  color: #164e63;
+}
+
+.loading-icon {
+  display: grid;
+  flex: 0 0 2.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e0f2fe;
+  color: #0369a1;
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.loading-icon mat-icon {
+  animation: spin 2.2s linear infinite;
+}
+
+.loading-copy {
+  flex: 1;
+}
+
+.loading-copy strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.loading-copy p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.skeleton-lines {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+}
+
+.skeleton-lines span {
+  display: block;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: #bae6fd;
+}
+
+.skeleton-lines span:nth-child(2) {
+  width: 82%;
+}
+
+.skeleton-lines span:nth-child(3) {
+  width: 64%;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-icon,
+  .loading-icon mat-icon {
+    animation: none;
+  }
+}
