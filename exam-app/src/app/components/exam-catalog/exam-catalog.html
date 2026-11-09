@@ -67,9 +67,15 @@
               <p class="eyebrow">Personalitza la pràctica</p>
               <h2 id="generated-heading">Exàmens autogenerats</h2>
             </div>
-            <mat-chip-set aria-label="Estat dels exàmens autogenerats">
-              <mat-chip>En preparació</mat-chip>
-            </mat-chip-set>
+            <div class="section-actions">
+              <mat-chip-set aria-label="Estat dels exàmens autogenerats">
+                <mat-chip>En desenvolupament</mat-chip>
+              </mat-chip-set>
+              <a mat-flat-button color="primary" routerLink="/generated">
+                <mat-icon aria-hidden="true">tune</mat-icon>
+                Configurar examen
+              </a>
+            </div>
           </div>
           <div class="exam-grid">
             @for (exam of generatedExams(); track exam.id) {
