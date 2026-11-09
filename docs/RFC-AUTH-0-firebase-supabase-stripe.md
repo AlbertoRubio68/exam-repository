@@ -170,12 +170,145 @@ Respuestas por pregunta.
 |---|---|---|
 | `id` | uuid (PK) | |
 | `attempt_id` | uuid (FK exam_attempts.id) | |
-| `question_id` | text/int | Id de pregunta dentro de la versión |
+| `question_id` | text | Id de pregunta dentro de la versión |
 | `selected_option` | int | Opción elegida |
 | `is_correct` | boolean (nullable) | Rellenado al enviar |
 | `answered_at` | timestamptz | |
 
 ---
+
+### 3.10 DDL SQL consolidado (Supabase / PostgreSQL)
+
+```sql
+-- profiles
+create table public.profiles (
+  id uuid primary key references auth.users(id) on delete cascade,
+  email text not null,
+  display_name text,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+-- exam_catalog
+create table public.exam_catalog (
+  id text primary key,
+  title text not null,
+  subtitle text,
+  category text check (category in ('official','generated','topic')),
+  question_count int not null default 0,
+  duration_minutes int,
+  available boolean not null default true,
+  price_cents int not null default 0,
+  stripe_price_id text,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+-- exam_versions
+create table public.exam_versions (
+  id uuid primary key default gen_random_uuid(),
+  exam_id text not null references public.exam_catalog(id) on delete cascade,
+  version text not null,
+  content_path text not null,
+  pdf_path text,
+  checksum text,
+  is_current boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+-- entitlements
+create table public.entitlements (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  exam_id text not null references public.exam_catalog(id) on delete cascade,
+  source text not null check (source in ('purchase','subscription','grant')),
+  stripe_subscription_id text,
+  valid_from timestamptz not null default now(),
+  valid_until timestamptz,
+  created_at timestamptz not null default now(),
+  unique (user_id, exam_id)
+);
+
+-- stripe_customers
+create table public.stripe_customers (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null unique references public.profiles(id) on delete cascade,
+  stripe_customer_id text not null unique,
+  created_at timestamptz not null default now()
+);
+
+-- stripe_subscriptions
+create table public.stripe_subscriptions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  stripe_subscription_id text not null unique,
+  stripe_price_id text,
+  status text not null check (status in ('active','past_due','canceled','incomplete')),
+  current_period_end timestamptz,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+-- stripe_webhook_events
+create table public.stripe_webhook_events (
+  id uuid primary key default gen_random_uuid(),
+  stripe_event_id text not null unique,
+  type text not null,
+  payload jsonb not null,
+  processed_at timestamptz,
+  status text not null check (status in ('processed','ignored','failed'))
+);
+
+-- exam_attempts
+create table public.exam_attempts (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  exam_id text not null references public.exam_catalog(id) on delete cascade,
+  exam_version_id uuid not null references public.exam_versions(id),
+  started_at timestamptz not null default now(),
+  submitted_at timestamptz,
+  score numeric,
+  status text not null check (status in ('in_progress','submitted','expired'))
+);
+
+-- exam_attempt_answers
+create table public.exam_attempt_answers (
+  id uuid primary key default gen_random_uuid(),
+  attempt_id uuid not null references public.exam_attempts(id) on delete cascade,
+  question_id text not null,
+  selected_option int,
+  is_correct boolean,
+  answered_at timestamptz not null default now()
+);
+
+-- RLS
+alter table public.profiles enable row level security;
+alter table public.exam_catalog enable row level security;
+alter table public.exam_versions enable row level security;
+alter table public.entitlements enable row level security;
+alter table public.stripe_customers enable row level security;
+alter table public.stripe_subscriptions enable row level security;
+alter table public.stripe_webhook_events enable row level security;
+alter table public.exam_attempts enable row level security;
+alter table public.exam_attempt_answers enable row level security;
+
+-- Políticas mínimas (ver sección 5)
+create policy "profiles_own" on public.profiles
+  for all using (auth.uid() = id) with check (auth.uid() = id);
+create policy "entitlements_select_own" on public.entitlements
+  for select using (auth.uid() = user_id);
+create policy "exam_attempts_own" on public.exam_attempts
+  for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
+create policy "exam_attempt_answers_own" on public.exam_attempt_answers
+  for all using (exists (select 1 from public.exam_attempts a where a.id = attempt_id and a.user_id = auth.uid()))
+  with check (exists (select 1 from public.exam_attempts a where a.id = attempt_id and a.user_id = auth.uid()));
+create policy "exam_catalog_read_authenticated" on public.exam_catalog
+  for select to authenticated using (true);
+create policy "exam_versions_read_authenticated" on public.exam_versions
+  for select to authenticated using (true);
+```
+
+Storage: bucket privado `exam-content`; acceso solo mediante URLs firmadas generadas por Edge Functions.
 
 ## 4. Flujos
 
