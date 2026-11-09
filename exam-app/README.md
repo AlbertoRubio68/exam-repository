@@ -154,12 +154,13 @@ node scripts/apply-study-references.mjs
 
 ## CI/CD (GitHub Actions)
 
-El repositorio define dos workflows en `.github/workflows/`:
+El repositorio define tres workflows en `.github/workflows/`:
 
 | Workflow | Fichero | Disparadores | Qué hace |
 | --- | --- | --- | --- |
 | CI | `ci.yml` | `push` a `main`, PRs contra `main`, manual | `npm ci` → `lint` → `test:ci` → `build` y publica el artefacto `exam-app-dist` |
 | Deploy GitHub Pages | `deploy-pages.yml` | `push` a `main`, manual | `npm ci` → `lint` → `test:ci` → `build` con `--base-href` del sitio → despliegue en Pages |
+| Firebase Hosting | `firebase-hosting.yml` | PRs contra `main`, `push` a `main` | Build con `--base-href=/` → preview por PR o canal `live` tras merge |
 
 Comandos locales equivalentes:
 
@@ -182,6 +183,54 @@ El workflow `deploy-pages.yml` usa la fuente de publicación **GitHub Actions**:
    `404.html` copia de `index.html` para el fallback de rutas SPA.
 
 El despliegue solo se ejecuta cuando el build, el lint y los tests pasan.
+
+### Firebase Hosting
+
+La configuración está en [`../firebase.json`](../firebase.json) y publica el resultado de Angular
+(`exam-app/dist/exam-app/browser`). La regla `rewrites` dirige cualquier ruta que no sea un recurso
+estático a `index.html`, por lo que las rutas SPA funcionan al recargar la página o acceder
+directamente a `/catalog` y `/exam/:examId`. El build de Firebase usa explícitamente
+`--base-href=/`, que es la base correcta para un sitio servido en el dominio raíz de Firebase.
+
+`.firebaserc` contiene solo el marcador `your-firebase-project-id`; debe sustituirse localmente por
+el ID real del proyecto Firebase antes de usar la CLI. No se deben commitear IDs de servicio,
+tokens ni archivos de credenciales.
+
+#### Configuración que debe introducir el propietario
+
+En *Settings → Secrets and variables → Actions* del repositorio, crear estos **Repository secrets**:
+
+| Secret | Valor |
+| --- | --- |
+| `FIREBASE_PROJECT_ID` | ID del proyecto Firebase (por ejemplo, el valor de *Project settings → General → Project ID*) |
+| `FIREBASE_SERVICE_ACCOUNT` | JSON completo de una cuenta de servicio con permisos para desplegar Firebase Hosting |
+
+La cuenta de servicio se genera en Firebase/Google Cloud y su JSON se guarda únicamente como secret
+de GitHub. El workflow no contiene valores reales. El job `preview` se ejecuta para PRs cuyo origen
+pertenece al propio repositorio; así no se exponen secretos a PRs de forks. El job `production`
+solo se activa en `push` a `main`, no en el evento `pull_request`, de modo que un PR no puede
+publicar directamente en el canal `live`.
+
+#### Preview local
+
+Con Firebase CLI instalada (por ejemplo, `npm install --global firebase-tools`) y tras sustituir el
+marcador de `.firebaserc`, ejecutar desde la raíz del repositorio:
+
+```bash
+firebase emulators:start --only hosting
+```
+
+El emulador sirve `exam-app/dist/exam-app/browser`; por tanto, primero hay que construir:
+
+```bash
+cd exam-app
+npm run build -- --base-href=/
+cd ..
+firebase emulators:start --only hosting
+```
+
+Al probar una ruta profunda, comprobar que `/catalog` o `/exam/<id>` se recarga correctamente y que
+los PDF y los recursos de PDF.js siguen resolviéndose desde `/documents/` y `/pdfjs/`.
 
 > **Rutas del PDF:** `src/app/data/exam-data.json` guarda `pdfUrl` como ruta **relativa**
 > (`documents/...`) y `resolvePdfUrl()` (en `pdf-navigation.service.ts`) la resuelve contra el
