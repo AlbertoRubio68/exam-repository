@@ -29,6 +29,9 @@ yarn-error.log
 !.vscode/mcp.json
 .history/*
 
+# Generated public Supabase environment modules (created immediately before deployment)
+/src/environments/generated/
+
 # Miscellaneous
 /.angular/cache
 .sass-cache/

@@ -42,6 +42,12 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
+      - name: Configurar entorno Supabase (preview)
+        env:
+          SUPABASE_URL_DEV: ${{ secrets.SUPABASE_URL_DEV }}
+          SUPABASE_ANON_KEY_DEV: ${{ secrets.SUPABASE_ANON_KEY_DEV }}
+        run: node scripts/configure-environment.mjs development
+
       - name: Lint
         run: npm run lint
 
@@ -49,7 +55,7 @@ jobs:
         run: npm run test:ci
 
       - name: Build para Firebase Hosting
-        run: npm run build -- --base-href=/
+        run: npm run build -- --configuration secure-development --base-href=/
 
       - name: Publicar preview de Firebase Hosting
         uses: FirebaseExtended/action-hosting-deploy@v0
@@ -81,6 +87,12 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
+      - name: Configurar entorno Supabase (producción)
+        env:
+          SUPABASE_URL_PROD: ${{ secrets.SUPABASE_URL_PROD }}
+          SUPABASE_ANON_KEY_PROD: ${{ secrets.SUPABASE_ANON_KEY_PROD }}
+        run: node scripts/configure-environment.mjs production
+
       - name: Lint
         run: npm run lint
 
@@ -88,7 +100,7 @@ jobs:
         run: npm run test:ci
 
       - name: Build de producción para Firebase Hosting
-        run: npm run build -- --base-href=/
+        run: npm run build -- --configuration secure-production --base-href=/
 
       - name: Desplegar en Firebase Hosting
         id: deploy

@@ -77,6 +77,17 @@ describe('ExamRunner (carga directa del catálogo)', () => {
           useValue: { snapshot: { paramMap: { get: () => 'tema-especific-1' } } },
         },
         {
+          provide: ExamBackendService,
+          useValue: {
+            startExam: vi.fn().mockResolvedValue({
+              attemptId: 'attempt-1',
+              durationMinutes: 20,
+              exam,
+            }),
+            getPdfUrl: vi.fn().mockResolvedValue({ url: 'document.pdf' }),
+          },
+        },
+        {
           provide: ExamContentService,
           useValue: { loadExam: vi.fn(() => of(exam)) },
         },

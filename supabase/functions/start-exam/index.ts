@@ -7,6 +7,7 @@ import {
   requireUser,
 } from "../_shared/http.ts";
 import { loadContent, publicContent } from "../_shared/exam-content.ts";
+import { requiresEntitlement } from "../_shared/exam-access.ts";
 
 Deno.serve((request) =>
   handle(request, async () => {
@@ -17,7 +18,7 @@ Deno.serve((request) =>
 
     const { data: catalog, error: catalogError } = await admin
       .from("exam_catalog")
-      .select("id, title, duration_minutes, available")
+      .select("id, title, duration_minutes, available, price_cents")
       .eq("id", examId)
       .eq("available", true)
       .maybeSingle();
@@ -33,24 +34,28 @@ Deno.serve((request) =>
       );
     }
 
-    const { data: entitlement, error: entitlementError } = await admin
-      .from("entitlements")
-      .select("id")
-      .eq("user_id", user.id)
-      .eq("exam_id", examId)
-      .lte("valid_from", new Date().toISOString())
-      .or(`valid_until.is.null,valid_until.gt.${new Date().toISOString()}`)
-      .maybeSingle();
-    if (entitlementError || !entitlement) {
-      return jsonResponse(
-        {
-          error: {
-            code: "ENTITLEMENT_REQUIRED",
-            message: "No tienes acceso a este examen.",
+    // `price_cents = 0` is the explicit free-exam contract. Free exams still
+    // require an authenticated user, but do not need a purchased entitlement.
+    if (requiresEntitlement(catalog.price_cents)) {
+      const { data: entitlement, error: entitlementError } = await admin
+        .from("entitlements")
+        .select("id")
+        .eq("user_id", user.id)
+        .eq("exam_id", examId)
+        .lte("valid_from", new Date().toISOString())
+        .or(`valid_until.is.null,valid_until.gt.${new Date().toISOString()}`)
+        .maybeSingle();
+      if (entitlementError || !entitlement) {
+        return jsonResponse(
+          {
+            error: {
+              code: "ENTITLEMENT_REQUIRED",
+              message: "No tienes acceso a este examen.",
+            },
           },
-        },
-        403,
-      );
+          403,
+        );
+      }
     }
 
     const { data: version, error: versionError } = await admin
