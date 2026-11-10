@@ -59,6 +59,14 @@ export const routes: Routes = [
     loadComponent: loadAuthPage,
   },
   {
+    path: 'generated',
+    title: 'Configura el teu examen — Agents Rurals',
+    loadComponent: () =>
+      import('./components/generated-exam-config/generated-exam-config').then(
+        (module) => module.GeneratedExamConfigComponent,
+      ),
+  },
+  {
     path: 'exam/:examId',
     title: 'Examen — Agents Rurals',
     canActivate: [authGuard],

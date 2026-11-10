@@ -11,15 +11,20 @@ describe('app routes', () => {
     expect(examRoute?.loadComponent).toBeTypeOf('function');
   });
 
-  it('carga los componentes independientes del catálogo y del examen', async () => {
+  it('carga los componentes independientes del catálogo, la configuración y el examen', async () => {
     const catalogComponent = await routes[0].loadComponent?.();
+    const generatedConfigComponent = await routes
+      .find((route) => route.path === 'generated')
+      ?.loadComponent?.();
     const examComponent = await routes
       .find((route) => route.path === 'exam/:examId')
       ?.loadComponent?.();
 
     expect(catalogComponent).toBeDefined();
+    expect(generatedConfigComponent).toBeDefined();
     expect(examComponent).toBeDefined();
-    expect(catalogComponent).not.toBe(examComponent);
+    expect(catalogComponent).not.toBe(generatedConfigComponent);
+    expect(generatedConfigComponent).not.toBe(examComponent);
   });
 
   it('protege el runner y ofrece rutas de autenticación', () => {
