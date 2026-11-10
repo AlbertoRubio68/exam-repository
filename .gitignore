@@ -1,4 +1,5 @@
 .worktrees/
+.firebase/
 
 # Local Supabase state and environment files; never commit credentials.
 supabase/.temp/

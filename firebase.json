@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "exam-app/dist/exam-app/browser",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
