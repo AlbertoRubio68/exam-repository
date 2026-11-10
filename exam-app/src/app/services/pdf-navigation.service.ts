@@ -91,12 +91,8 @@ export function buildPdfPageLink(pdfUrl: string, page: number): string {
 }
 
 /**
- * Resuelve la ruta del PDF contra el `base href` del documento.
- *
- * El JSON de datos guarda una ruta relativa (`documents/...`) para que el
- * despliegue en un subdirectorio (GitHub Pages: `/exam-repository/`) siga
- * funcionando. Si la URL ya es absoluta (http/https) se devuelve tal cual.
- */
+ * URLs firmadas por Supabase Storage se devuelven sin cambios; las rutas relativas
+ * heredadas se resuelven contra el `base href` del documento. */
 export function resolvePdfUrl(pdfUrl: string): string {
   if (!pdfUrl || /^[a-z][a-z0-9+.-]*:/i.test(pdfUrl)) {
     return pdfUrl;

@@ -9,5 +9,11 @@ supabase/.branches/
 !.env.example
 # Secretos y credenciales (nunca versionar)
 .env*
+!.env.example
 firebase-service-account*.json
 *.pem
+
+# Local Supabase state
+supabase/.temp/
+supabase/.branches/
+

@@ -1,54 +1,55 @@
-import { provideHttpClient } from '@angular/common/http';
-import { provideHttpClientTesting, HttpTestingController } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import { provideRouter } from '@angular/router';
-import { ExamCatalogItem } from '../../models/exam-catalog.model';
+import { AUTH_CLIENT } from '../../services/auth-client';
 import { ExamCatalogComponent } from './exam-catalog';
 
 describe('ExamCatalogComponent', () => {
   let fixture: ComponentFixture<ExamCatalogComponent>;
-  let http: HttpTestingController;
 
-  const catalog: ExamCatalogItem[] = [
+  const rows = [
     {
       id: 'official-a',
       title: 'Convocatòria 01/23 · Model A',
       subtitle: 'Qüestionari oficial',
       category: 'official',
-      questionCount: 80,
-      durationMinutes: 90,
+      question_count: 80,
+      duration_minutes: 90,
       available: true,
-      dataFile: 'data/official-a.json',
-      pdfFile: 'documents/official-a.pdf',
     },
     {
       id: 'topic-general',
       title: 'Temari general',
       subtitle: 'Pròximament',
       category: 'topic',
-      questionCount: 30,
-      durationMinutes: 45,
+      question_count: 30,
+      duration_minutes: 45,
       available: false,
-      dataFile: 'data/topic-general.json',
-      pdfFile: null,
     },
   ];
 
   beforeEach(async () => {
+    const query = {
+      select: vi.fn(() => query),
+      order: vi.fn(async () => ({ data: rows, error: null })),
+    };
+    const client = {
+      from: vi.fn(() => query),
+    } as unknown as SupabaseClient;
+
     await TestBed.configureTestingModule({
       imports: [ExamCatalogComponent],
-      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+      providers: [
+        { provide: AUTH_CLIENT, useValue: client },
+        provideRouter([]),
+      ],
     }).compileComponents();
 
     fixture = TestBed.createComponent(ExamCatalogComponent);
-    http = TestBed.inject(HttpTestingController);
     fixture.detectChanges();
-    http.expectOne('data/exam-catalog.json').flush(catalog);
     await fixture.whenStable();
     fixture.detectChanges();
   });
-
-  afterEach(() => http.verify());
 
   it('muestra el catálogo en las secciones oficiales, por temas y autogenerados', async () => {
     const element = fixture.nativeElement as HTMLElement;

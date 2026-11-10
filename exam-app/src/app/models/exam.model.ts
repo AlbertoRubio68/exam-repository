@@ -1,8 +1,8 @@
 /**
  * Modelo de datos de un examen interactivo.
  *
- * Esquema acordado en `docs/specs/exam_app_architecture_spec.md` (§3.2). El fichero JSON de
- * configuración (`src/app/data/exam-data.json`) debe cumplir la interfaz `ExamConfig`.
+ * Esquema de contenido entregado por la Edge Function autorizada. Los JSON de
+ * origen viven en `content-source/` y no forman parte del bundle de producción.
  */
 
 /** Referencia a la página del PDF de referencia asociada a una pregunta. */
@@ -60,9 +60,9 @@ export interface ExamConfig {
   examId: string;
   /** Título mostrado al usuario. */
   title: string;
-  /** URL del PDF de referencia (servido desde `public/`). */
+  /** URL firmada y temporal del PDF de referencia. */
   pdfUrl: string;
-  /** URL del PDF de la guía de estudio (servido desde `public/`). */
+  /** URL firmada y temporal del PDF de la guía de estudio. */
   studyPdfUrl: string;
   /** Preguntas del examen en orden. */
   questions: ExamQuestion[];

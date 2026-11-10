@@ -43,8 +43,27 @@ project reference. Never put `SUPABASE_ACCESS_TOKEN`, an anon key, a
   answers are server-owned and are written by Edge Functions with
   `service_role` after authorization.
 - Stripe customers, subscriptions, and webhook events have no client grants.
-- The `exam-content` Storage bucket is deliberately **not** created here. AUTH-4
-  will create it as a private bucket when content is imported.
+- The `exam-content` Storage bucket is created as a private bucket by
+  `scripts/import-exam-content.mjs` when content is imported. The importer
+  uploads the JSON and PDF bytes with the service-role key, stores only paths
+  and checksums in `exam_versions`, and verifies every uploaded object by
+  downloading it back and comparing its SHA-256 checksum.
+
+## Content import
+
+The legacy JSON and PDF files are kept under `content-source/` as the versioned
+source for reproducible imports. From the repository root:
+
+```sh
+SUPABASE_URL="https://<project>.supabase.co" \
+SUPABASE_SERVICE_ROLE_KEY="<service-role-key>" \
+node scripts/import-exam-content.mjs --version v1
+```
+
+Use `node scripts/import-exam-content.mjs --dry-run` to validate all catalog
+entries, question counts, study references, and source checksums without making
+network requests. The service-role key is read only from the environment and
+must never be committed.
 
 The migration contains no content payloads, PDF bytes, hosted-project IDs, or
 credentials.
