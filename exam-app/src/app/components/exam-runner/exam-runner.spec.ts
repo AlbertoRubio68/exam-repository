@@ -1,6 +1,12 @@
+import { ActivatedRoute, convertToParamMap } from '@angular/router';
 import { Component, Input } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
+import { vi } from 'vitest';
+import examData from '../../data/exam-data.json';
+import { ExamConfig } from '../../models/exam.model';
+import { ExamBackendService, stripAnswerKey } from '../../services/exam-backend.service';
+import { gradeExam } from '../../services/exam-scoring';
 import { ExamStateService } from '../../services/exam-state.service';
 import { PdfNavigationService } from '../../services/pdf-navigation.service';
 import { PdfViewer } from '../pdf-viewer/pdf-viewer';
@@ -29,10 +35,19 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
   let state: ExamStateService;
   let pdfNavigation: PdfNavigationService;
   let viewer: PdfViewerStub;
+  let backend: {
+    startExam: ReturnType<typeof vi.fn>;
+    getPdfUrl: ReturnType<typeof vi.fn>;
+    saveAnswer: ReturnType<typeof vi.fn>;
+    submitExam: ReturnType<typeof vi.fn>;
+  };
 
   const element = (): HTMLElement => fixture.nativeElement as HTMLElement;
 
   const render = async (): Promise<void> => {
+    fixture.detectChanges();
+    await fixture.whenStable();
+    await new Promise((resolve) => setTimeout(resolve, 0));
     fixture.detectChanges();
     await fixture.whenStable();
   };
@@ -46,11 +61,37 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
     element().querySelectorAll<HTMLInputElement>('input[type="radio"]');
 
   beforeEach(async () => {
+    const exam = examData as unknown as ExamConfig;
+    backend = {
+      startExam: vi.fn().mockResolvedValue({
+        attemptId: 'attempt-1',
+        durationMinutes: 90,
+        exam: stripAnswerKey(exam),
+      }),
+      getPdfUrl: vi.fn().mockImplementation(async (_attemptId: string, document: string) => ({
+        url: document === 'study' ? exam.studyPdfUrl : exam.pdfUrl,
+      })),
+      saveAnswer: vi.fn().mockResolvedValue(undefined),
+      submitExam: vi
+        .fn()
+        .mockImplementation((_attemptId: string, answers: Parameters<typeof gradeExam>[1]) =>
+          Promise.resolve(gradeExam(exam.questions, answers)),
+        ),
+    };
     TestBed.overrideComponent(ExamRunner, {
       remove: { imports: [PdfViewer] },
       add: { imports: [PdfViewerStub] },
     });
-    await TestBed.configureTestingModule({ imports: [ExamRunner] }).compileComponents();
+    await TestBed.configureTestingModule({
+      imports: [ExamRunner],
+      providers: [
+        {
+          provide: ActivatedRoute,
+          useValue: { snapshot: { paramMap: convertToParamMap({ examId: 'model-a' }) } },
+        },
+        { provide: ExamBackendService, useValue: backend },
+      ],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(ExamRunner);
     state = TestBed.inject(ExamStateService);
@@ -82,6 +123,7 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
       '1 resposta',
     );
     expect(findButton('Comprovar resultats')?.disabled).toBe(false);
+    expect(backend.saveAnswer).toHaveBeenCalledWith('attempt-1', 1, 3);
   });
 
   it('navega entre preguntas a través del estado compartido', async () => {
@@ -108,6 +150,7 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
     await render();
 
     expect(state.isFinished()).toBe(true);
+    expect(backend.submitExam).toHaveBeenCalledWith('attempt-1', state.answers());
     expect(element().querySelector('app-exam-results')).not.toBeNull();
     expect(element().textContent).toContain('1 de 75 preguntes correctes');
     // El visor sigue montado en el panel derecho durante la revisión.

@@ -10,9 +10,12 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import examData from '../../data/exam-data.json';
 import { ExamConfig, ExamQuestion } from '../../models/exam.model';
-import { ExamCatalogService } from '../../services/exam-catalog.service';
+import {
+  ExamBackendService,
+  ServerExamResult,
+  StartExamResponse,
+} from '../../services/exam-backend.service';
 import { ExamStateService } from '../../services/exam-state.service';
 import {
   PdfDocument,
@@ -35,9 +38,10 @@ export type SplitPaneView = 'questions' | 'pdf';
  * Es la ruta raíz (`app.routes.ts`) y la única dueña del estado del examen:
  * respuestas, navegación y temporizador viven en `ExamStateService` (F4.1). El
  * panel izquierdo usa `QuestionPanel` (F2) y, al comprobar, `ExamResults`
- * (F4.2), que corrige con `gradeExam`. El panel derecho monta el visor real de
- * PDF.js (F3) y se registra en `PdfNavigationService` para que los saltos de
- * página se resuelvan dentro de la propia página, sin abrir pestañas nuevas.
+ * (F4.2), que muestra la corrección server-side recibida de la API. El panel
+ * derecho monta el visor real de PDF.js (F3) y se registra en
+ * `PdfNavigationService` para que los saltos de página se resuelvan dentro de
+ * la propia página, sin abrir pestañas nuevas.
  *
  * Cada pregunta apunta a la **guía de estudio** (`studyReference`), que es donde
  * se explica su contenido y la respuesta correcta. El visor puede cambiar entre
@@ -56,13 +60,27 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private readonly document = inject(DOCUMENT);
   private readonly route = inject(ActivatedRoute, { optional: true });
   private readonly router = inject(Router, { optional: true });
-  private readonly catalog = inject(ExamCatalogService, { optional: true });
+  private readonly backend = inject(ExamBackendService, { optional: true });
 
   /** Estado del examen en curso (respuestas, navegación, temporizador). */
   readonly state = inject(ExamStateService);
 
   /** Configuración del examen cargada desde el catálogo. */
-  readonly exam = signal(examData as unknown as ExamConfig);
+  readonly exam = signal<ExamConfig>({
+    examId: '',
+    title: '',
+    pdfUrl: '',
+    studyPdfUrl: '',
+    questions: [],
+  });
+
+  /** Estado de la carga server-side del intento. */
+  readonly loading = signal(true);
+  readonly loadError = signal<string | null>(null);
+  readonly submitting = signal(false);
+  readonly serverResult = signal<ServerExamResult | null>(null);
+
+  private attemptId: string | null = null;
 
   /**
    * URLs absolutas de los PDF, resueltas contra el `base href` para que
@@ -111,23 +129,47 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private unregisterViewer: (() => void) | null = null;
 
   constructor() {
-    this.setExam(examData as unknown as ExamConfig);
-
     const examId = this.route?.snapshot.paramMap.get('examId');
-    if (!examId || !this.catalog) {
+    if (!examId || !this.backend) {
+      this.loading.set(false);
       return;
     }
 
-    this.catalog.loadExam(examId).subscribe({
-      next: (exam) => this.setExam(exam, this.catalog?.findById(examId)?.durationMinutes ?? 90),
-      error: () => void this.router?.navigateByUrl('/'),
-    });
+    void this.startExam(examId);
+  }
+
+  private async startExam(examId: string): Promise<void> {
+    this.loading.set(true);
+    this.loadError.set(null);
+    try {
+      const response = await this.backend?.startExam(examId);
+      if (!response || !this.backend) {
+        throw new Error('El backend de exámenes no está disponible.');
+      }
+      const [studyPdf, questionnairePdf] = await Promise.all([
+        this.backend.getPdfUrl(response.attemptId, 'study'),
+        this.backend.getPdfUrl(response.attemptId, 'questionnaire'),
+      ]);
+      this.attemptId = response.attemptId;
+      this.setExam(
+        toClientExam(response, studyPdf.url, questionnairePdf.url),
+        response.durationMinutes ?? 90,
+      );
+    } catch (error) {
+      this.loadError.set(describeBackendError(error));
+      this.attemptId = null;
+      await this.router?.navigateByUrl('/');
+    } finally {
+      this.loading.set(false);
+    }
   }
 
   /** Instala una configuración y reinicia el estado para el nuevo examen. */
   private setExam(exam: ExamConfig, durationMinutes = 90): void {
     this.exam.set(exam);
     this.state.loadExam(exam, { durationSeconds: durationMinutes * 60, autoStart: true });
+    this.checked.set(false);
+    this.serverResult.set(null);
   }
 
   /**
@@ -175,7 +217,15 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
 
   /** Guarda la opción marcada por el usuario en el estado del examen. */
   protected selectAnswer(event: { questionId: number; optionIndex: number }): void {
-    this.state.selectAnswer(event.questionId, event.optionIndex);
+    if (!this.state.selectAnswer(event.questionId, event.optionIndex)) {
+      return;
+    }
+    const attemptId = this.attemptId;
+    if (attemptId && this.backend) {
+      void this.backend
+        .saveAnswer(attemptId, event.questionId, event.optionIndex)
+        .catch((error: unknown) => this.loadError.set(describeBackendError(error)));
+    }
   }
 
   /** Navega a un índice concreto (el servicio acota el rango). */
@@ -193,19 +243,31 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   }
 
   /** Entrega el examen y muestra el panel de revisión. */
-  protected check(): void {
-    if (!this.canCheck() || this.checked()) {
+  protected async check(): Promise<void> {
+    const attemptId = this.attemptId;
+    if (!this.canCheck() || this.checked() || this.submitting() || !attemptId || !this.backend) {
       return;
     }
-    this.state.finish();
-    this.checked.set(true);
+    this.submitting.set(true);
+    this.loadError.set(null);
+    try {
+      const result = await this.backend.submitExam(attemptId, this.state.answers());
+      this.serverResult.set(result);
+      this.state.finish();
+      this.checked.set(true);
+    } catch (error) {
+      this.loadError.set(describeBackendError(error));
+    } finally {
+      this.submitting.set(false);
+    }
   }
 
   /** Reinicia el examen conservando el cuestionario. */
-  protected retry(): void {
-    this.state.reset();
-    this.state.startTimer();
-    this.checked.set(false);
+  protected async retry(): Promise<void> {
+    const examId = this.exam().examId;
+    if (examId && this.backend) {
+      await this.startExam(examId);
+    }
     this.view.set('questions');
   }
 
@@ -277,4 +339,29 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
       void this.pdfViewer?.goToPage(target.page);
     }
   }
+}
+
+function toClientExam(
+  response: StartExamResponse,
+  studyPdfUrl: string,
+  questionnairePdfUrl: string,
+): ExamConfig {
+  return {
+    ...response.exam,
+    studyPdfUrl,
+    pdfUrl: questionnairePdfUrl,
+    questions: response.exam.questions.map((question) => ({
+      ...question,
+      id: Number(question.id),
+      explanation: '',
+      // start-exam never sends the answer key. The placeholder is only for the
+      // existing navigation model and is never used for client-side scoring.
+      correctAnswer: null,
+    })),
+  };
+}
+
+function describeBackendError(error: unknown): string {
+  if (error instanceof Error && error.message) return error.message;
+  return 'No se ha podido cargar el examen.';
 }

@@ -60,9 +60,9 @@ export interface ExamConfig {
   examId: string;
   /** Título mostrado al usuario. */
   title: string;
-  /** URL del PDF de referencia (servido desde `public/`). */
+  /** URL firmada y temporal del PDF de referencia. */
   pdfUrl: string;
-  /** URL del PDF de la guía de estudio (servido desde `public/`). */
+  /** URL firmada y temporal del PDF de la guía de estudio. */
   studyPdfUrl: string;
   /** Preguntas del examen en orden. */
   questions: ExamQuestion[];

@@ -58,7 +58,7 @@
             type="button"
             data-testid="check-exam"
             class="rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white transition enabled:hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-40"
-            [disabled]="!canCheck()"
+            [disabled]="!canCheck() || submitting()"
             (click)="check()"
           >
             Comprovar resultats
@@ -142,6 +142,17 @@
     </nav>
   </header>
 
+  @if (loading()) {
+    <p class="border-b border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-800" role="status">
+      Carregant l’intent segur…
+    </p>
+  }
+  @if (loadError(); as error) {
+    <p class="border-b border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800" role="alert">
+      {{ error }}
+    </p>
+  }
+
   <!-- Split-screen: 50/50 en escritorio, una columna por pestaña en móvil -->
   <main class="min-h-0 flex-1 lg:grid lg:grid-cols-2 lg:divide-x lg:divide-slate-200">
     <section
@@ -164,7 +175,7 @@
         <div class="h-full min-h-0 overflow-y-auto">
           <app-exam-results
             [questions]="state.questions()"
-            [answers]="state.answers()"
+            [serverResult]="serverResult()"
             [pdfUrl]="questionnairePdfUrl()"
             [studyPdfUrl]="studyPdfUrl()"
             (retry)="retry()"

@@ -9,13 +9,7 @@ import {
   signal,
 } from '@angular/core';
 import { ExamQuestion } from '../../models/exam.model';
-import {
-  AnswerMap,
-  ExamResult,
-  QuestionOutcome,
-  QuestionResult,
-  gradeExam,
-} from '../../services/exam-scoring';
+import { ExamResult, QuestionOutcome, QuestionResult } from '../../services/exam-scoring';
 import {
   PdfNavigationService,
   PdfPageTarget,
@@ -61,14 +55,14 @@ export class ExamResults {
   /** Preguntas del examen, en orden. */
   readonly questions = input.required<readonly ExamQuestion[]>();
 
-  /** Respuestas del usuario indexadas por `id` de pregunta. */
-  readonly answers = input.required<AnswerMap>();
-
   /** URL del PDF de referencia (para el enlace directo de reserva). */
   readonly pdfUrl = input.required<string>();
 
   /** URL de la guía de estudio (para el enlace directo de reserva). */
   readonly studyPdfUrl = input.required<string>();
+
+  /** Resultado corregido por el backend; nunca se recalcula con una clave local. */
+  readonly serverResult = input.required<ExamResult | null>();
 
   /** Emite cuando el usuario quiere repetir el examen. */
   readonly retry = output<void>();
@@ -79,8 +73,8 @@ export class ExamResults {
   private readonly pdfNavigation = inject(PdfNavigationService);
   private readonly document = inject(DOCUMENT);
 
-  /** Corrección completa del examen. */
-  readonly result = computed<ExamResult>(() => gradeExam(this.questions(), this.answers()));
+  /** Corrección completa recibida del backend. */
+  readonly result = computed<ExamResult>(() => this.serverResult() ?? emptyResult());
 
   /** Filtro activo de la lista. */
   readonly filter = signal<ResultFilter>('all');
@@ -196,4 +190,21 @@ export class ExamResults {
       this.document.defaultView?.open(this.questionnaireLink(item), '_blank', 'noopener');
     }
   }
+}
+
+function emptyResult(): ExamResult {
+  return {
+    total: 0,
+    computable: 0,
+    correct: 0,
+    incorrect: 0,
+    blank: 0,
+    annulled: 0,
+    answered: 0,
+    percentage: 0,
+    score: 0,
+    questions: [],
+    failedQuestions: [],
+    blankQuestions: [],
+  };
 }
