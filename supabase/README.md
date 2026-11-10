@@ -48,3 +48,46 @@ project reference. Never put `SUPABASE_ACCESS_TOKEN`, an anon key, a
 
 The migration contains no content payloads, PDF bytes, hosted-project IDs, or
 credentials.
+
+## Stripe Test Edge Functions (AUTH-5)
+
+The three functions are server-only and use Stripe's Test API through
+`https://api.stripe.com/v1`:
+
+- `create-checkout-session` requires a Supabase JWT and accepts only
+  `{ "productCode": "..." }`. `STRIPE_PRODUCT_CATALOG` resolves that code to a
+  Test Price ID and checkout mode on the server; the browser can never provide
+  a price ID, amount, or redirect URL.
+- `create-billing-portal-session` requires a JWT and an existing server-side
+  Stripe customer. Stripe handles subscription cancellation in the hosted
+  billing portal.
+- `stripe-webhook` is public but accepts only events whose raw request body
+  matches `Stripe-Signature` and `STRIPE_WEBHOOK_SECRET`. The database RPC
+  `claim_stripe_webhook_event` atomically deduplicates deliveries before
+  applying customer, subscription, and entitlement effects.
+
+Configure these values as Supabase Edge Function secrets in the **Test**
+project, never in Angular or Git:
+
+```sh
+supabase secrets set \
+  APP_URL=https://test.example.invalid \
+  STRIPE_SECRET_KEY=sk_test_... \
+  STRIPE_WEBHOOK_SECRET=whsec_... \
+  STRIPE_PRODUCT_CATALOG='{"mock-exam":{"priceId":"price_test_...","mode":"payment"},"premium":{"priceId":"price_test_...","mode":"subscription"}}'
+```
+
+Deploy and run the Deno tests with the Supabase CLI/runtime:
+
+```sh
+supabase functions deploy create-checkout-session
+supabase functions deploy create-billing-portal-session
+supabase functions deploy stripe-webhook --no-verify-jwt
+supabase functions serve --env-file supabase/.env.test
+npx --yes deno test --allow-env supabase/functions/_shared
+```
+
+The webhook endpoint must be configured in the Stripe **Test** Dashboard for
+`checkout.session.completed`, `customer.subscription.updated`,
+`customer.subscription.deleted`, and `invoice.payment_failed`. Never configure
+this endpoint with live-mode keys or live products.
