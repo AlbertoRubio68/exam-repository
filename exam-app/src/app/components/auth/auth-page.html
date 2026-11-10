@@ -1,0 +1,98 @@
+<main class="auth-shell">
+  <mat-card class="auth-card">
+    <mat-card-header>
+      <div mat-card-avatar class="auth-avatar"><mat-icon aria-hidden="true">shield</mat-icon></div>
+      <mat-card-title>{{ title }}</mat-card-title>
+      <mat-card-subtitle>Agents Rurals · Preparació segura</mat-card-subtitle>
+    </mat-card-header>
+
+    @if (isConfirmation()) {
+      <mat-card-content class="auth-message">
+        <mat-icon aria-hidden="true">mark_email_read</mat-icon>
+        <p>Hem rebut la confirmació. Ja pots tornar a l’aplicació.</p>
+        <a mat-flat-button color="primary" routerLink="/auth/login">Iniciar sessió</a>
+      </mat-card-content>
+    } @else if (isLogout()) {
+      <mat-card-content class="auth-message" aria-live="polite">
+        @if (errorMessage(); as error) {
+          <p class="auth-error" role="alert">{{ error }}</p>
+        } @else {
+          <mat-icon aria-hidden="true">check_circle</mat-icon>
+          <p>{{ successMessage() ?? 'Tancant la sessió…' }}</p>
+          <a mat-flat-button color="primary" routerLink="/auth/login">Tornar a iniciar sessió</a>
+        }
+      </mat-card-content>
+    } @else {
+      <mat-card-content>
+        @if (errorMessage(); as error) {
+          <p class="auth-error" role="alert">{{ error }}</p>
+        }
+        @if (successMessage(); as success) {
+          <p class="auth-success" role="status">{{ success }}</p>
+        }
+
+        <form class="auth-form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          @if (!isUpdatePassword()) {
+            <mat-form-field appearance="outline">
+              <mat-label>Correu electrònic</mat-label>
+              <input matInput type="email" autocomplete="email" formControlName="email" />
+              @if (fieldError(form.controls.email, 'El correu'); as error) {
+                <mat-error>{{ error }}</mat-error>
+              }
+            </mat-form-field>
+          }
+
+          @if (!isRecovery()) {
+            <mat-form-field appearance="outline">
+              <mat-label>Contrasenya</mat-label>
+              <input
+                matInput
+                type="password"
+                [autocomplete]="isRegister() ? 'new-password' : 'current-password'"
+                formControlName="password"
+              />
+              @if (fieldError(form.controls.password, 'La contrasenya'); as error) {
+                <mat-error>{{ error }}</mat-error>
+              }
+            </mat-form-field>
+          }
+
+          @if (isUpdatePassword()) {
+            <mat-form-field appearance="outline">
+              <mat-label>Repeteix la contrasenya</mat-label>
+              <input
+                matInput
+                type="password"
+                autocomplete="new-password"
+                formControlName="passwordConfirmation"
+              />
+            </mat-form-field>
+          }
+
+          <button
+            mat-flat-button
+            color="primary"
+            type="submit"
+            data-testid="auth-submit"
+            [disabled]="submitting()"
+          >
+            {{ submitLabel }}
+          </button>
+        </form>
+      </mat-card-content>
+
+      <mat-card-actions class="auth-actions">
+        @if (isLogin()) {
+          <a routerLink="/auth/recovery">He oblidat la contrasenya</a>
+          <a routerLink="/auth/register">Crear compte</a>
+        } @else if (isRegister()) {
+          <a routerLink="/auth/login">Ja tinc un compte</a>
+        } @else if (isRecovery()) {
+          <a routerLink="/auth/login">Tornar a iniciar sessió</a>
+        } @else {
+          <a routerLink="/auth/login">Iniciar sessió</a>
+        }
+      </mat-card-actions>
+    }
+  </mat-card>
+</main>
