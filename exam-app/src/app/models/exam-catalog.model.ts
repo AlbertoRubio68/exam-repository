@@ -9,9 +9,6 @@ export interface ExamCatalogItem {
   category: ExamCatalogCategory;
   questionCount: number;
   durationMinutes: number;
+  /** Indica si el examen puede iniciarse con el contenido autorizado actual. */
   available: boolean;
-  /** Ruta relativa al JSON de preguntas, resuelta contra el base href. */
-  dataFile: string;
-  /** Ruta relativa al PDF asociado, o `null` si todavía no existe. */
-  pdfFile: string | null;
 }

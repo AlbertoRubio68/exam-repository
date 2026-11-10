@@ -3,7 +3,7 @@
 Informe de traçabilitat de la cartografia entre les 80 preguntes del
 qüestionari (Model A, convocatòria 01/23) i el PDF **GUIA_ESTUDI_AGENTRURAL.pdf** (608 pàgines).
 
-- **Document**: `exam-app/public/documents/guia-estudi-agentrural.pdf` (còpia exacta del PDF oficial proporcionat).
+- **Document**: `content-source/documents/guia-estudi-agentrural.pdf` (còpia exacta del PDF oficial proporcionat).
 - **Pàgines**: número físic 1-based del PDF (la guia té 608 pàgines; la coberta és la 1).
 - **Etiqueta**: tema i apartat extrets de l’índex de la guia (pàg. 5-8 de l’índex imprès).
 - **Anchor**: fragment literal de la pàgina indicada, verificat sobre el text extret del PDF.

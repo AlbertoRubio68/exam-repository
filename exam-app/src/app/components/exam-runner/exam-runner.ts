@@ -10,9 +10,9 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import examData from '../../data/exam-data.json';
 import { ExamConfig, ExamQuestion } from '../../models/exam.model';
 import { ExamCatalogService } from '../../services/exam-catalog.service';
+import { ExamContentService } from '../../services/exam-content.service';
 import { ExamStateService } from '../../services/exam-state.service';
 import {
   PdfDocument,
@@ -27,6 +27,14 @@ import { QuestionPanel } from '../question-panel/question-panel';
 
 /** Columna visible en pantallas pequeñas; en `lg` se muestran las dos a la vez. */
 export type SplitPaneView = 'questions' | 'pdf';
+
+const EMPTY_EXAM: ExamConfig = {
+  examId: '',
+  title: 'Carregant examen…',
+  pdfUrl: '',
+  studyPdfUrl: '',
+  questions: [],
+};
 
 /**
  * Pantalla del examen (integración F2 + F3 + F4): cabecera con el temporizador y
@@ -57,12 +65,13 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private readonly route = inject(ActivatedRoute, { optional: true });
   private readonly router = inject(Router, { optional: true });
   private readonly catalog = inject(ExamCatalogService, { optional: true });
+  private readonly content = inject(ExamContentService, { optional: true });
 
   /** Estado del examen en curso (respuestas, navegación, temporizador). */
   readonly state = inject(ExamStateService);
 
-  /** Configuración del examen cargada desde el catálogo. */
-  readonly exam = signal(examData as unknown as ExamConfig);
+  /** Configuración del examen cargada por `ExamContentService`. */
+  readonly exam = signal<ExamConfig>(EMPTY_EXAM);
 
   /**
    * URLs absolutas de los PDF, resueltas contra el `base href` para que
@@ -111,14 +120,13 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private unregisterViewer: (() => void) | null = null;
 
   constructor() {
-    this.setExam(examData as unknown as ExamConfig);
-
     const examId = this.route?.snapshot.paramMap.get('examId');
-    if (!examId || !this.catalog) {
+    if (!examId || !this.content) {
+      this.setExam(EMPTY_EXAM, 0);
       return;
     }
 
-    this.catalog.loadExam(examId).subscribe({
+    this.content.loadExam(examId).subscribe({
       next: (exam) => this.setExam(exam, this.catalog?.findById(examId)?.durationMinutes ?? 90),
       error: () => void this.router?.navigateByUrl('/'),
     });

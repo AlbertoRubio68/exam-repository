@@ -1,6 +1,11 @@
+import { ActivatedRoute } from '@angular/router';
 import { Component, Input } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
+import { of } from 'rxjs';
+import { ExamConfig } from '../../models/exam.model';
+import { ExamCatalogService } from '../../services/exam-catalog.service';
+import { ExamContentService } from '../../services/exam-content.service';
 import { ExamStateService } from '../../services/exam-state.service';
 import { PdfNavigationService } from '../../services/pdf-navigation.service';
 import { PdfViewer } from '../pdf-viewer/pdf-viewer';
@@ -23,6 +28,27 @@ class PdfViewerStub {
 
   readonly goToPage = vi.fn(() => Promise.resolve());
 }
+
+const exam: ExamConfig = {
+  examId: 'official-a',
+  title: 'Convocatòria 01/23 · Model A',
+  pdfUrl: 'documents/questionari-coneixements-model-a.pdf',
+  studyPdfUrl: 'documents/guia-estudi-agentrural.pdf',
+  questions: Array.from({ length: 80 }, (_, index) => {
+    const id = index + 1;
+    const annulled = [19, 26, 39, 46, 56].includes(id);
+    return {
+      id,
+      question: `Pregunta ${id}`,
+      options: ['A', 'B', 'C', 'D'],
+      correctAnswer: annulled ? null : 3,
+      annulled,
+      pdfReference: { page: id === 1 ? 3 : 4, label: `Pàgina ${id}` },
+      studyReference: { page: id === 1 ? 210 : 211, label: `Tema ${id}`, anchor: `anchor-${id}` },
+      explanation: `Explicació ${id}`,
+    };
+  }),
+};
 
 describe('ExamRunner (integración F2 + F3 + F4)', () => {
   let fixture: ComponentFixture<ExamRunner>;
@@ -50,7 +76,23 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
       remove: { imports: [PdfViewer] },
       add: { imports: [PdfViewerStub] },
     });
-    await TestBed.configureTestingModule({ imports: [ExamRunner] }).compileComponents();
+    await TestBed.configureTestingModule({
+      imports: [ExamRunner],
+      providers: [
+        {
+          provide: ActivatedRoute,
+          useValue: { snapshot: { paramMap: { get: () => 'official-a' } } },
+        },
+        {
+          provide: ExamContentService,
+          useValue: { loadExam: vi.fn(() => of(exam)) },
+        },
+        {
+          provide: ExamCatalogService,
+          useValue: { findById: vi.fn(() => ({ durationMinutes: 90 })) },
+        },
+      ],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(ExamRunner);
     state = TestBed.inject(ExamStateService);

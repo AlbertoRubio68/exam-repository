@@ -1,8 +1,7 @@
-import { HttpClient } from '@angular/common/http';
+import { defer, from, Observable, of, shareReplay, switchMap, tap, throwError } from 'rxjs';
 import { inject, Injectable, signal } from '@angular/core';
-import { Observable, shareReplay, switchMap, tap, throwError } from 'rxjs';
 import { ExamCatalogCategory, ExamCatalogItem } from '../models/exam-catalog.model';
-import { ExamConfig } from '../models/exam.model';
+import { AUTH_CLIENT } from './auth-client';
 
 /** Error estructurado al pedir un examen que no puede iniciarse. */
 export interface ExamCatalogError {
@@ -10,15 +9,23 @@ export interface ExamCatalogError {
   examId: string;
 }
 
+type CatalogRow = {
+  id: string;
+  title: string;
+  subtitle: string | null;
+  category: ExamCatalogCategory;
+  question_count: number;
+  duration_minutes: number | null;
+  available: boolean;
+};
+
 /**
- * Fuente única del catálogo y de los JSON de preguntas.
- *
- * Todas las rutas se mantienen relativas al `base href`; de ese modo Angular
- * resuelve `data/...` tanto en desarrollo como en GitHub Pages.
+ * Fuente del catálogo público. Solo consulta metadatos de `exam_catalog` mediante
+ * Supabase; el contenido de preguntas nunca forma parte de esta respuesta.
  */
 @Injectable({ providedIn: 'root' })
 export class ExamCatalogService {
-  private readonly http = inject(HttpClient);
+  private readonly client = inject(AUTH_CLIENT);
   private readonly catalogSignal = signal<readonly ExamCatalogItem[]>([]);
   private catalogRequest: Observable<readonly ExamCatalogItem[]> | null = null;
 
@@ -28,7 +35,19 @@ export class ExamCatalogService {
   /** Obtiene el catálogo remoto una sola vez y conserva la respuesta en memoria. */
   loadCatalog(): Observable<readonly ExamCatalogItem[]> {
     if (!this.catalogRequest) {
-      this.catalogRequest = this.http.get<ExamCatalogItem[]>('data/exam-catalog.json').pipe(
+      this.catalogRequest = defer(() =>
+        from(
+          this.client
+            .from('exam_catalog')
+            .select('id,title,subtitle,category,question_count,duration_minutes,available')
+            .order('id'),
+        ),
+      ).pipe(
+        switchMap(({ data, error }) =>
+          error
+            ? throwError(() => error)
+            : of((data ?? []).map((row) => this.toCatalogItem(row as CatalogRow))),
+        ),
         tap((items) => this.catalogSignal.set(items)),
         shareReplay({ bufferSize: 1, refCount: true }),
       );
@@ -57,24 +76,15 @@ export class ExamCatalogService {
     return this.findById(id);
   }
 
-  /**
-   * Carga dinámicamente las preguntas descritas por `examId`.
-   *
-   * El catálogo se solicita antes de resolver la ruta del JSON, evitando que un
-   * identificador de URL pueda apuntar a un fichero arbitrario.
-   */
-  loadExam(examId: string): Observable<ExamConfig> {
-    return this.loadCatalog().pipe(
-      switchMap((items) => {
-        const item = items.find((candidate) => candidate.id === examId);
-        if (!item) {
-          return throwError((): ExamCatalogError => ({ code: 'EXAM_NOT_FOUND', examId }));
-        }
-        if (!item.available) {
-          return throwError((): ExamCatalogError => ({ code: 'EXAM_NOT_AVAILABLE', examId }));
-        }
-        return this.http.get<ExamConfig>(item.dataFile);
-      }),
-    );
+  private toCatalogItem(row: CatalogRow): ExamCatalogItem {
+    return {
+      id: row.id,
+      title: row.title,
+      subtitle: row.subtitle ?? '',
+      category: row.category,
+      questionCount: row.question_count,
+      durationMinutes: row.duration_minutes ?? 0,
+      available: row.available,
+    };
   }
 }

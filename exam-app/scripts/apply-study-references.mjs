@@ -1,5 +1,5 @@
 // Aplica las referencias verificadas de la guía de estudio (GUIA_ESTUDI_AGENTRURAL.pdf)
-// a `src/app/data/exam-data.json` y genera el informe de trazabilidad.
+// al JSON privado de `content-source/` y genera el informe de trazabilidad.
 //
 // Uso: node scripts/apply-study-references.mjs
 //
@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const DATA_PATH = join(HERE, '..', 'src', 'app', 'data', 'exam-data.json');
+const DATA_PATH = join(HERE, '..', '..', 'content-source', 'data', 'exam-data.json');
 const REFERENCES_PATH = join(HERE, 'study-references.json');
 const REPORT_PATH = join(HERE, '..', '..', 'docs', 'estudi-referencies-guia.md');
 
@@ -82,7 +82,7 @@ const report = `# Referències de les preguntes a la guia d’estudi
 Informe de traçabilitat de la cartografia entre les ${exam.questions.length} preguntes del
 qüestionari (Model A, convocatòria 01/23) i el PDF **GUIA_ESTUDI_AGENTRURAL.pdf** (608 pàgines).
 
-- **Document**: \`exam-app/public/${STUDY_PDF_URL}\` (còpia exacta del PDF oficial proporcionat).
+- **Document**: \`content-source/documents/${STUDY_PDF_URL.replace('documents/', '')}\` (còpia exacta del PDF oficial proporcionat).
 - **Pàgines**: número físic 1-based del PDF (la guia té 608 pàgines; la coberta és la 1).
 - **Etiqueta**: tema i apartat extrets de l’índex de la guia (pàg. 5-8 de l’índex imprès).
 - **Anchor**: fragment literal de la pàgina indicada, verificat sobre el text extret del PDF.
