@@ -1,0 +1,39 @@
+{
+  "examId": "exam-001",
+  "title": "Examen de Prueba - Temario General",
+  "pdfUrl": "https://raw.githubusercontent.com/mozilla/pdf.js/ba2edeae/web/compressed.tracemonkey-pldi-09.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the primary topic discussed in the introductory section of the document?",
+      "options": [
+        "A) TraceMonkey JavaScript Engine",
+        "B) Hardware virtualization",
+        "C) Database indexing",
+        "D) Network protocols"
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 1,
+        "label": "Page 1, Introduction"
+      },
+      "explanation": "The document introduces TraceMonkey and JIT compilation for JavaScript."
+    },
+    {
+      "id": 2,
+      "question": "Which compilation technique is primarily highlighted for performance improvement?",
+      "options": [
+        "A) Static Ahead-Of-Time (AOT) compilation",
+        "B) Just-In-Time (JIT) tracing compilation",
+        "C) Bytecode interpretation without caching",
+        "D) Manual memory management"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 2,
+        "label": "Page 2, Tracing JIT"
+      },
+      "explanation": "Tracing JIT compilation is discussed in detail on page 2."
+    }
+  ]
+}
