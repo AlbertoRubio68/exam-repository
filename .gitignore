@@ -1,5 +1,11 @@
 .worktrees/
 
+# Local Supabase state and environment files; never commit credentials.
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
+!.env.example
 # Secretos y credenciales (nunca versionar)
 .env*
 firebase-service-account*.json
