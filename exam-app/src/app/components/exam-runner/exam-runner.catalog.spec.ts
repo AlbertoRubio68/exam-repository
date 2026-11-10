@@ -2,8 +2,10 @@ import { ActivatedRoute } from '@angular/router';
 import { Component, Input } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { of } from 'rxjs';
+import { vi } from 'vitest';
 import { ExamConfig } from '../../models/exam.model';
 import { ExamCatalogItem } from '../../models/exam-catalog.model';
+import { ExamBackendService } from '../../services/exam-backend.service';
 import { ExamCatalogService } from '../../services/exam-catalog.service';
 import { ExamContentService } from '../../services/exam-content.service';
 import { ExamStateService } from '../../services/exam-state.service';
@@ -77,6 +79,19 @@ describe('ExamRunner (carga directa del catálogo)', () => {
         {
           provide: ExamContentService,
           useValue: { loadExam: vi.fn(() => of(exam)) },
+        },
+        {
+          provide: ExamBackendService,
+          useValue: {
+            startExam: vi.fn().mockResolvedValue({
+              attemptId: 'attempt-1',
+              durationMinutes: catalogItem.durationMinutes,
+              exam,
+            }),
+            getPdfUrl: vi.fn().mockResolvedValue({ url: exam.studyPdfUrl }),
+            saveAnswer: vi.fn().mockResolvedValue(undefined),
+            submitExam: vi.fn().mockResolvedValue({}),
+          },
         },
         { provide: ExamCatalogService, useValue: catalog },
       ],

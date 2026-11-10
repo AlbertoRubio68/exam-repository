@@ -1,6 +1,5 @@
 import { DOCUMENT } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
-import { switchMap } from 'rxjs';
 import {
   AfterViewInit,
   ChangeDetectionStrategy,
@@ -30,17 +29,8 @@ import {
 import { ExamResults } from '../exam-results/exam-results';
 import { PdfViewer } from '../pdf-viewer/pdf-viewer';
 import { QuestionPanel } from '../question-panel/question-panel';
-
 /** Columna visible en pantallas pequeñas; en `lg` se muestran las dos a la vez. */
 export type SplitPaneView = 'questions' | 'pdf';
-
-const EMPTY_EXAM: ExamConfig = {
-  examId: '',
-  title: 'Carregant examen…',
-  pdfUrl: '',
-  studyPdfUrl: '',
-  questions: [],
-};
 
 /**
  * Pantalla del examen (integración F2 + F3 + F4): cabecera con el temporizador y
