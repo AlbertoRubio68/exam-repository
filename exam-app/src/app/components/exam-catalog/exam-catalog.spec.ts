@@ -68,6 +68,8 @@ describe('ExamCatalogComponent', () => {
     fixture.detectChanges();
     await fixture.whenStable();
     expect(element.textContent ?? '').toContain('Generador intel·ligent');
+    expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
+    expect(element.textContent ?? '').toContain('En desenvolupament');
   });
 
   it('marca los exámenes no disponibles y enlaza los disponibles por id', async () => {
