@@ -3,7 +3,7 @@ import { Component, Input } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { vi } from 'vitest';
-import examData from '../../data/exam-data.json';
+import examData from '../../../../../content-source/data/exam-data.json';
 import { ExamConfig } from '../../models/exam.model';
 import { ExamBackendService, stripAnswerKey } from '../../services/exam-backend.service';
 import { gradeExam } from '../../services/exam-scoring';
@@ -32,27 +32,6 @@ class PdfViewerStub {
 
   readonly goToPage = vi.fn(() => Promise.resolve());
 }
-
-const exam: ExamConfig = {
-  examId: 'official-a',
-  title: 'Convocatòria 01/23 · Model A',
-  pdfUrl: 'documents/questionari-coneixements-model-a.pdf',
-  studyPdfUrl: 'documents/guia-estudi-agentrural.pdf',
-  questions: Array.from({ length: 80 }, (_, index) => {
-    const id = index + 1;
-    const annulled = [19, 26, 39, 46, 56].includes(id);
-    return {
-      id,
-      question: `Pregunta ${id}`,
-      options: ['A', 'B', 'C', 'D'],
-      correctAnswer: annulled ? null : 3,
-      annulled,
-      pdfReference: { page: id === 1 ? 3 : 4, label: `Pàgina ${id}` },
-      studyReference: { page: id === 1 ? 210 : 211, label: `Tema ${id}`, anchor: `anchor-${id}` },
-      explanation: `Explicació ${id}`,
-    };
-  }),
-};
 
 describe('ExamRunner (integración F2 + F3 + F4)', () => {
   let fixture: ComponentFixture<ExamRunner>;
@@ -114,8 +93,6 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
           useValue: { snapshot: { paramMap: convertToParamMap({ examId: 'model-a' }) } },
         },
         { provide: ExamBackendService, useValue: backend },
-          useValue: { snapshot: { paramMap: { get: () => 'official-a' } } },
-        },
         {
           provide: ExamContentService,
           useValue: { loadExam: vi.fn(() => of(exam)) },

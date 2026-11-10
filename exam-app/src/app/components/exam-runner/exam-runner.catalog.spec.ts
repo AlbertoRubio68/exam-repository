@@ -4,6 +4,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { of } from 'rxjs';
 import { ExamConfig } from '../../models/exam.model';
 import { ExamCatalogItem } from '../../models/exam-catalog.model';
+import { ExamBackendService } from '../../services/exam-backend.service';
 import { ExamCatalogService } from '../../services/exam-catalog.service';
 import { ExamContentService } from '../../services/exam-content.service';
 import { ExamStateService } from '../../services/exam-state.service';
@@ -73,6 +74,17 @@ describe('ExamRunner (carga directa del catálogo)', () => {
         {
           provide: ActivatedRoute,
           useValue: { snapshot: { paramMap: { get: () => 'tema-especific-1' } } },
+        },
+        {
+          provide: ExamBackendService,
+          useValue: {
+            startExam: vi.fn().mockResolvedValue({
+              attemptId: 'attempt-1',
+              durationMinutes: 20,
+              exam,
+            }),
+            getPdfUrl: vi.fn().mockResolvedValue({ url: 'document.pdf' }),
+          },
         },
         {
           provide: ExamContentService,
