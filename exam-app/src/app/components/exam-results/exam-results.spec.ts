@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ExamQuestion } from '../../models/exam.model';
 import { PdfNavigationService } from '../../services/pdf-navigation.service';
+import { gradeExam } from '../../services/exam-scoring';
 import { ExamResults } from './exam-results';
 
 /** Construye una pregunta de prueba con valores por defecto válidos. */
@@ -48,9 +49,9 @@ describe('ExamResults', () => {
     pdfNavigation = TestBed.inject(PdfNavigationService);
     fixture = TestBed.createComponent(ExamResults);
     fixture.componentRef.setInput('questions', QUESTIONS);
-    fixture.componentRef.setInput('answers', ANSWERS);
     fixture.componentRef.setInput('pdfUrl', '/documents/exam.pdf');
     fixture.componentRef.setInput('studyPdfUrl', '/documents/study.pdf');
+    fixture.componentRef.setInput('serverResult', gradeExam(QUESTIONS, ANSWERS));
     await render();
   });
 
@@ -152,6 +153,7 @@ describe('ExamResults', () => {
       }),
     ];
     fixture.componentRef.setInput('questions', questions);
+    fixture.componentRef.setInput('serverResult', gradeExam(questions, ANSWERS));
     fixture.detectChanges();
 
     expect(element().textContent).toContain('Referència aproximada');

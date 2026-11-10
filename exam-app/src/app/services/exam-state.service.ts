@@ -49,8 +49,8 @@ export const EXAM_TIMER_TICK_MS = 250;
  * state.next();
  * ```
  *
- * La corrección no se calcula aquí: `gradeExam()` (F4.2) acepta directamente
- * `state.answers()` como `AnswerMap`.
+ * La corrección no se calcula aquí: `answers()` se envía al backend al entregar
+ * el intento, que devuelve el resultado corregido.
  */
 @Injectable({ providedIn: 'root' })
 export class ExamStateService {
@@ -319,8 +319,8 @@ export class ExamStateService {
   }
 
   /**
-   * Entrega el examen: detiene el temporizador y bloquea las respuestas.
-   * La corrección es responsabilidad de `gradeExam()` (F4.2).
+   * La entrega se coordina con el backend; este método solo detiene el temporizador
+   * y bloquea nuevas respuestas después de recibir una corrección válida.
    */
   finish(): void {
     if (this.finishedSignal()) {
@@ -407,5 +407,7 @@ function formatSeconds(totalSeconds: number): string {
   const paddedMinutes = String(minutes).padStart(2, '0');
   const paddedSeconds = String(seconds).padStart(2, '0');
 
-  return hours > 0 ? `${hours}:${paddedMinutes}:${paddedSeconds}` : `${paddedMinutes}:${paddedSeconds}`;
+  return hours > 0
+    ? `${hours}:${paddedMinutes}:${paddedSeconds}`
+    : `${paddedMinutes}:${paddedSeconds}`;
 }
