@@ -1,78 +1,90 @@
-import { provideHttpClient } from '@angular/common/http';
-import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
+import type { SupabaseClient } from '@supabase/supabase-js';
+import { AUTH_CLIENT } from './auth-client';
 import { ExamCatalogItem } from '../models/exam-catalog.model';
-import { ExamConfig } from '../models/exam.model';
 import { ExamCatalogService } from './exam-catalog.service';
+
+type CatalogQuery = {
+  select: (columns: string) => CatalogQuery;
+  order: (column: string) => Promise<{ data: unknown[]; error: null }>;
+};
 
 describe('ExamCatalogService', () => {
   let service: ExamCatalogService;
-  let http: HttpTestingController;
+  let query: CatalogQuery;
 
-  const catalog: ExamCatalogItem[] = [
+  const rows = [
     {
       id: 'official-a',
       title: 'Convocatòria 01/23 · Model A',
       subtitle: 'Qüestionari oficial',
       category: 'official',
-      questionCount: 80,
-      durationMinutes: 90,
+      question_count: 80,
+      duration_minutes: 90,
       available: true,
-      dataFile: 'data/official-a.json',
-      pdfFile: 'documents/official-a.pdf',
     },
     {
       id: 'topic-general',
       title: 'Temari general',
       subtitle: 'Pròximament',
       category: 'topic',
-      questionCount: 30,
-      durationMinutes: 45,
+      question_count: 30,
+      duration_minutes: 45,
       available: false,
-      dataFile: 'data/topic-general.json',
-      pdfFile: null,
     },
   ];
 
-  const exam: ExamConfig = {
-    examId: 'official-a',
-    title: 'Convocatòria 01/23 · Model A',
-    pdfUrl: 'documents/official-a.pdf',
-    studyPdfUrl: 'documents/study.pdf',
-    questions: [],
-  };
-
   beforeEach(() => {
-    TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
-    });
+    query = {
+      select: vi.fn(() => query),
+      order: vi.fn(async () => ({ data: rows, error: null })),
+    };
+    const client = {
+      from: vi.fn(() => query),
+    } as unknown as SupabaseClient;
+    TestBed.configureTestingModule({ providers: [{ provide: AUTH_CLIENT, useValue: client }] });
     service = TestBed.inject(ExamCatalogService);
-    http = TestBed.inject(HttpTestingController);
   });
 
-  afterEach(() => http.verify());
+  it('carga solo los metadatos del catálogo desde Supabase', async () => {
+    let result: readonly ExamCatalogItem[] | undefined;
+    service.loadCatalog().subscribe((items) => (result = items));
+    await Promise.resolve();
 
-  it('carga el catálogo y permite filtrarlo por categoría e id', () => {
-    service.loadCatalog().subscribe();
-    http.expectOne('data/exam-catalog.json').flush(catalog);
-
-    expect(service.getAll()).toEqual(catalog);
-    expect(service.filterByCategory('official')).toEqual([catalog[0]]);
-    expect(service.findById('topic-general')).toEqual(catalog[1]);
-    expect(service.findById('missing')).toBeUndefined();
+    expect(result).toEqual([
+      {
+        id: 'official-a',
+        title: 'Convocatòria 01/23 · Model A',
+        subtitle: 'Qüestionari oficial',
+        category: 'official',
+        questionCount: 80,
+        durationMinutes: 90,
+        available: true,
+      },
+      {
+        id: 'topic-general',
+        title: 'Temari general',
+        subtitle: 'Pròximament',
+        category: 'topic',
+        questionCount: 30,
+        durationMinutes: 45,
+        available: false,
+      },
+    ]);
+    expect(query.select).toHaveBeenCalledWith(
+      'id,title,subtitle,category,question_count,duration_minutes,available',
+    );
+    expect(service.filterByCategory('official')).toEqual([result?.[0]]);
+    expect(service.findById('topic-general')).toEqual(result?.[1]);
   });
 
-  it('carga el JSON de preguntas indicado por la entrada seleccionada', () => {
-    service.loadExam('official-a').subscribe((loaded) => expect(loaded).toEqual(exam));
-    http.expectOne('data/exam-catalog.json').flush(catalog);
-    http.expectOne('data/official-a.json').flush(exam);
-  });
+  it('comparte la petición y no expone rutas de contenido privado', async () => {
+    const first = service.loadCatalog();
+    const second = service.loadCatalog();
+    expect(first).toBe(second);
 
-  it('rechaza intentar cargar un examen no disponible', () => {
-    let error: unknown;
-    service.loadExam('topic-general').subscribe({ error: (value) => (error = value) });
-    http.expectOne('data/exam-catalog.json').flush(catalog);
-
-    expect(error).toEqual(expect.objectContaining({ code: 'EXAM_NOT_AVAILABLE' }));
+    await Promise.all([first.toPromise(), second.toPromise()]);
+    expect(query.order).toHaveBeenCalledOnce();
+    expect(service.getAll().every((item) => !('dataFile' in item))).toBe(true);
   });
 });

@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
+import { switchMap } from 'rxjs';
 import {
   AfterViewInit,
   ChangeDetectionStrategy,
@@ -16,6 +17,8 @@ import {
   ServerExamResult,
   StartExamResponse,
 } from '../../services/exam-backend.service';
+import { ExamCatalogService } from '../../services/exam-catalog.service';
+import { ExamContentService } from '../../services/exam-content.service';
 import { ExamStateService } from '../../services/exam-state.service';
 import {
   PdfDocument,
@@ -30,6 +33,14 @@ import { QuestionPanel } from '../question-panel/question-panel';
 
 /** Columna visible en pantallas pequeñas; en `lg` se muestran las dos a la vez. */
 export type SplitPaneView = 'questions' | 'pdf';
+
+const EMPTY_EXAM: ExamConfig = {
+  examId: '',
+  title: 'Carregant examen…',
+  pdfUrl: '',
+  studyPdfUrl: '',
+  questions: [],
+};
 
 /**
  * Pantalla del examen (integración F2 + F3 + F4): cabecera con el temporizador y
@@ -61,6 +72,8 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
   private readonly route = inject(ActivatedRoute, { optional: true });
   private readonly router = inject(Router, { optional: true });
   private readonly backend = inject(ExamBackendService, { optional: true });
+  private readonly catalog = inject(ExamCatalogService, { optional: true });
+  private readonly content = inject(ExamContentService, { optional: true });
 
   /** Estado del examen en curso (respuestas, navegación, temporizador). */
   readonly state = inject(ExamStateService);

@@ -1,4 +1,4 @@
-// Genera src/app/data/exam-data.json a partir del texto extraído (pdfjs-dist) del:
+// Genera el JSON de `content-source/data/` a partir del texto extraído (pdfjs-dist) del:
 //  - Annex-1.-Queestionari-de-coneixements-model-A.pdf  (enunciados y opciones)
 //  - Annex-1.Plantilles-correccio_modificades.pdf       (plantilla oficial, columna Model A)
 //

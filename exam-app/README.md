@@ -9,13 +9,13 @@ a la derecha, 50/50 en escritorio y pestañas en móvil) y el visor PDF.js integ
 
 ## Stack
 
-| Pieza | Versión |
-| --- | --- |
-| Angular | 22.2 (standalone, TypeScript estricto) |
-| Angular Material | 22.2 (tema precompilado `azure-blue`) |
-| Tailwind CSS | 4.x (vía `@tailwindcss/postcss`) |
-| Visor PDF | `pdfjs-dist` 6.x (visor PDF.js en canvas, Fase 3) |
-| Tests | Vitest + jsdom (`ng test`) |
+| Pieza            | Versión                                           |
+| ---------------- | ------------------------------------------------- |
+| Angular          | 22.2 (standalone, TypeScript estricto)            |
+| Angular Material | 22.2 (tema precompilado `azure-blue`)             |
+| Tailwind CSS     | 4.x (vía `@tailwindcss/postcss`)                  |
+| Visor PDF        | `pdfjs-dist` 6.x (visor PDF.js en canvas, Fase 3) |
+| Tests            | Vitest + jsdom (`ng test`)                        |
 
 ## Puesta en marcha
 
@@ -54,13 +54,11 @@ src/app/
 │   ├── exam-state.service.ts       # respuestas, navegación y temporizador (F4.1)
 │   ├── exam-scoring.ts             # gradeExam(): corrección pura (F4.2)
 │   └── pdf-navigation.service.ts   # bus de salto de página al visor (F4.2/F3)
-├── models/exam.model.ts     # ExamConfig, ExamQuestion, PdfReference, StudyReference
-├── data/exam-data.json      # examen real (80 preguntas, Model A) + referencias a la guía
-└── data/exam-data.spec.ts   # validación del JSON contra el modelo
-public/documents/
-├── questionari-coneixements-model-a.pdf   # cuadernillo del cuestionario (31 pág., dato histórico)
-└── guia-estudi-agentrural.pdf             # guía de estudio (608 pág., destino de las preguntas)
-scripts/                     # utilidades de extracción/regeneración de datos
+└── models/exam.model.ts     # ExamConfig, ExamQuestion, PdfReference, StudyReference
+content-source/              # fuente privada para el importador; no forma parte del bundle
+├── data/                    # catálogo y JSON de preguntas versionados
+└── documents/               # PDF originales conservados byte a byte
+scripts/                     # utilidades de extracción, importación y verificación del build
 └── study-references.json    # cartografía verificada pregunta → página de la guía
 ```
 
@@ -109,8 +107,10 @@ documento para funcionar también bajo un subdirectorio (GitHub Pages). El módu
 
 ## Datos del examen
 
-`src/app/data/exam-data.json` se ha generado a partir de los documentos oficiales
-(convocatoria 01/23, accés a l'escala bàsica del Cos d'Agents Rurals):
+`content-source/data/` se ha generado a partir de los documentos oficiales y se importa a
+Supabase Storage privado mediante `scripts/import-exam-content.mjs`. Los ficheros no se
+incluyen en el bundle Angular. La fuente corresponde a la convocatoria 01/23, accés a
+l'escala bàsica del Cos d'Agents Rurals:
 
 - `Annex-1.-Queestionari-de-coneixements-model-A.pdf` → enunciados y opciones (80 preguntas, págs. 3-27).
 - `Annex-1.Plantilles-correccio_modificades.pdf` → columna **Model A** de la plantilla de corrección.
@@ -132,7 +132,7 @@ Detalles relevantes:
 `scripts/study-references.json` es la fuente de la cartografía: 80 entradas con la página física
 (1-based) del PDF de la guía, el tema/apartado, un fragmento literal (`anchor`) verificado sobre el
 texto extraído del PDF y el método de asignación. `apply-study-references.mjs` la vuelca en
-`exam-data.json`, valida las páginas (1..608) y regenera el informe de trazabilidad
+los JSON privados, valida las páginas (1..608) y regenera el informe de trazabilidad
 [`docs/estudi-referencies-guia.md`](../docs/estudi-referencies-guia.md):
 
 ```bash
@@ -141,9 +141,8 @@ node scripts/apply-study-references.mjs
 
 - `studyReference.needsReview: true` marca las referencias **aproximadas** (p. ej. catálogos que
   ocupan varias páginas): la UI las señala con la insignia «Referència aproximada».
-- El PDF se sirve desde `public/documents/` con la ruta relativa
-  `documents/guia-estudi-agentrural.pdf`, igual que el cuadernillo, para que el `base href` de
-  GitHub Pages (`/exam-repository/`) se aplique también al visor y a los enlaces `#page=N`.
+- El PDF se sirve desde Storage privado mediante URLs firmadas por la Edge Function
+  `exam-content`; la guía y el cuadernillo conservan las mismas páginas y referencias.
 - El visor arranca mostrando la guía y permite alternar con el cuadernillo desde el selector
   «Guia d'estudi / Qüestionari»; el botón «Qüestionari» de la cabecera (y el enlace secundario de
   la revisión) salta a la página histórica del cuadernillo.
@@ -155,7 +154,7 @@ Los scripts usan `pdfjs-dist` para extraer texto y coordenadas de los PDF origin
 ```bash
 node scripts/extract-pdf-pages.mjs <cuadernillo.pdf> /tmp/questions.json
 node scripts/extract-pdf-rows.mjs  <plantilla.pdf>   /tmp/corrections.json
-node scripts/build-exam-data.mjs /tmp/questions.json /tmp/corrections.json src/app/data/exam-data.json
+node scripts/build-exam-data.mjs /tmp/questions.json /tmp/corrections.json ../content-source/data/exam-data.json
 ```
 
 `build-exam-data.mjs` falla si el número de preguntas, las opciones o las respuestas de la plantilla no cuadran,
@@ -168,12 +167,13 @@ node scripts/apply-study-references.mjs
 
 ## CI/CD (GitHub Actions)
 
-El repositorio define dos workflows en `.github/workflows/`:
+El repositorio define tres workflows en `.github/workflows/`:
 
 | Workflow | Fichero | Disparadores | Qué hace |
 | --- | --- | --- | --- |
 | CI | `ci.yml` | `push` a `main`, PRs contra `main`, manual | `npm ci` → `lint` → `test:ci` → `build` y publica el artefacto `exam-app-dist` |
 | Deploy GitHub Pages | `deploy-pages.yml` | `push` a `main`, manual | `npm ci` → `lint` → `test:ci` → `build` con `--base-href` del sitio → despliegue en Pages |
+| Firebase Hosting | `firebase-hosting.yml` | PRs contra `main`, `push` a `main` | Build con `--base-href=/` → preview por PR o canal `live` tras merge |
 
 Comandos locales equivalentes:
 
@@ -182,13 +182,14 @@ npm ci
 npm run lint          # ESLint (angular-eslint + typescript-eslint, flat config)
 npm run test:ci       # ng test --watch=false
 npm run build
+npm run verify:private-content # comprueba que el bundle no contiene preguntas ni respuestas
 ```
 
 ### Requisitos para el despliegue
 
 El workflow `deploy-pages.yml` usa la fuente de publicación **GitHub Actions**:
 
-1. En el repositorio: *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
+1. En el repositorio: _Settings → Pages → Build and deployment → Source: **GitHub Actions**_.
 2. El entorno `github-pages` debe permitir el despliegue desde `main` (por defecto, sí).
 3. GitHub Pages en repositorios **privados** requiere un plan de pago (Pro/Team/Enterprise).
 4. El `base-href` se toma de `actions/configure-pages` (`base_path`), de modo que el sitio funciona
@@ -196,6 +197,57 @@ El workflow `deploy-pages.yml` usa la fuente de publicación **GitHub Actions**:
    `404.html` copia de `index.html` para el fallback de rutas SPA.
 
 El despliegue solo se ejecuta cuando el build, el lint y los tests pasan.
+
+> **Contenido privado:** `ExamContentService` solicita el examen a la Edge Function
+> `exam-content`. Esta función comprueba la sesión y la entitlement antes de devolver
+> preguntas y URLs firmadas de Storage; el catálogo solo contiene metadatos públicos.
+### Firebase Hosting
+
+La configuración está en [`../firebase.json`](../firebase.json) y publica el resultado de Angular
+(`exam-app/dist/exam-app/browser`). La regla `rewrites` dirige cualquier ruta que no sea un recurso
+estático a `index.html`, por lo que las rutas SPA funcionan al recargar la página o acceder
+directamente a `/catalog` y `/exam/:examId`. El build de Firebase usa explícitamente
+`--base-href=/`, que es la base correcta para un sitio servido en el dominio raíz de Firebase.
+
+`.firebaserc` contiene solo el marcador `your-firebase-project-id`; debe sustituirse localmente por
+el ID real del proyecto Firebase antes de usar la CLI. No se deben commitear IDs de servicio,
+tokens ni archivos de credenciales.
+
+#### Configuración que debe introducir el propietario
+
+En *Settings → Secrets and variables → Actions* del repositorio, crear estos **Repository secrets**:
+
+| Secret | Valor |
+| --- | --- |
+| `FIREBASE_PROJECT_ID` | ID del proyecto Firebase (por ejemplo, el valor de *Project settings → General → Project ID*) |
+| `FIREBASE_SERVICE_ACCOUNT` | JSON completo de una cuenta de servicio con permisos para desplegar Firebase Hosting |
+
+La cuenta de servicio se genera en Firebase/Google Cloud y su JSON se guarda únicamente como secret
+de GitHub. El workflow no contiene valores reales. El job `preview` se ejecuta para PRs cuyo origen
+pertenece al propio repositorio; así no se exponen secretos a PRs de forks. El job `production`
+solo se activa en `push` a `main`, no en el evento `pull_request`, de modo que un PR no puede
+publicar directamente en el canal `live`.
+
+#### Preview local
+
+Con Firebase CLI instalada (por ejemplo, `npm install --global firebase-tools`) y tras sustituir el
+marcador de `.firebaserc`, ejecutar desde la raíz del repositorio:
+
+```bash
+firebase emulators:start --only hosting
+```
+
+El emulador sirve `exam-app/dist/exam-app/browser`; por tanto, primero hay que construir:
+
+```bash
+cd exam-app
+npm run build -- --base-href=/
+cd ..
+firebase emulators:start --only hosting
+```
+
+Al probar una ruta profunda, comprobar que `/catalog` o `/exam/<id>` se recarga correctamente y que
+los PDF y los recursos de PDF.js siguen resolviéndose desde `/documents/` y `/pdfjs/`.
 
 > **Rutas del PDF:** `src/app/data/exam-data.json` guarda `pdfUrl` como ruta **relativa**
 > (`documents/...`) y `resolvePdfUrl()` (en `pdf-navigation.service.ts`) la resuelve contra el
@@ -247,4 +299,3 @@ emite un destino compuesto `{ document: 'study' | 'questionnaire', page }`:
 - Sin visor conectado, el componente abre `<pdfUrl>#page=N` en una pestaña nueva (guía o
   cuadernillo según el destino). El componente también emite `referenceJumped` con el destino
   para que el contenedor pueda reaccionar sin usar el servicio.
-

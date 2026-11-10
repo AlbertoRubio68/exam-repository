@@ -296,3 +296,67 @@ grant all on all tables in schema public to service_role;
 grant all on all sequences in schema public to service_role;
 grant usage on schema public to service_role;
 grant execute on all functions in schema public to service_role;
+
+-- Claim is atomic: concurrent webhook deliveries cannot both process the same
+-- event. Failed claims remain retryable because Stripe retries 5xx responses.
+-- A stale processing claim is also retryable after a crashed invocation, while
+-- the short lease prevents a concurrent healthy invocation from being replayed.
+alter table public.stripe_webhook_events
+  drop constraint stripe_webhook_events_status_check,
+  add constraint stripe_webhook_events_status_check
+    check (status in ('processing', 'processed', 'ignored', 'failed'));
+alter table public.stripe_webhook_events
+  add column claimed_at timestamptz;
+
+create or replace function public.claim_stripe_webhook_event(
+  p_event_id text,
+  p_type text,
+  p_payload jsonb
+)
+returns boolean
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  affected integer;
+begin
+  insert into public.stripe_webhook_events (
+    stripe_event_id,
+    type,
+    payload,
+    status,
+    claimed_at
+  )
+  values (p_event_id, p_type, p_payload, 'processing', now())
+  on conflict (stripe_event_id) do nothing;
+
+  get diagnostics affected = row_count;
+  if affected = 1 then
+    return true;
+  end if;
+
+  update public.stripe_webhook_events
+  set type = p_type,
+      payload = p_payload,
+      status = 'processing',
+      claimed_at = now(),
+      processed_at = null
+  where stripe_event_id = p_event_id
+    and (
+      status = 'failed'
+      or (
+        status = 'processing'
+        and claimed_at < now() - interval '10 minutes'
+      )
+    );
+
+  get diagnostics affected = row_count;
+  return affected = 1;
+end;
+$$;
+
+revoke execute on function public.claim_stripe_webhook_event(text, text, jsonb)
+  from public, anon, authenticated;
+grant execute on function public.claim_stripe_webhook_event(text, text, jsonb)
+  to service_role;

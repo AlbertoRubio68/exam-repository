@@ -1,4 +1,4 @@
-import examData from '../data/exam-data.json';
+import examData from '../../../../content-source/data/exam-data.json';
 import { ExamConfig, ExamQuestion } from '../models/exam.model';
 import { gradeExam, isAnnulled, readAnswer } from './exam-scoring';
 
