@@ -81,7 +81,39 @@
               ],
               "outputHashing": "all"
             },
+            "secure-production": {
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/generated/environment.prod.ts"
+                }
+              ],
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
             "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            },
+            "secure-development": {
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/generated/environment.ts"
+                }
+              ],
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
@@ -95,8 +127,14 @@
             "production": {
               "buildTarget": "exam-app:build:production"
             },
+            "secure-production": {
+              "buildTarget": "exam-app:build:secure-production"
+            },
             "development": {
               "buildTarget": "exam-app:build:development"
+            },
+            "secure-development": {
+              "buildTarget": "exam-app:build:secure-development"
             }
           },
           "defaultConfiguration": "development"

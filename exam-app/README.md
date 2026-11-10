@@ -28,12 +28,25 @@ npx ng test --watch=false
 
 ## Autenticación Supabase
 
-El cliente de Supabase usa únicamente credenciales públicas por entorno:
+El cliente de Supabase usa únicamente credenciales públicas por entorno. Las credenciales se
+inyectan antes de cada despliegue desde los secretos de GitHub (`SUPABASE_URL_DEV`,
+`SUPABASE_ANON_KEY_DEV`, `SUPABASE_URL_PROD` y `SUPABASE_ANON_KEY_PROD`) mediante
+`scripts/configure-environment.mjs`; nunca se registran en el repositorio.
 
-- `src/environments/environment.ts` contiene los valores de desarrollo.
-- `src/environments/environment.prod.ts` se selecciona automáticamente en el build de producción mediante `fileReplacements`.
+Para desarrollo local, copia `.env.example` a `.env.local` y ejecuta el generador con el
+fichero de entorno de Node:
+
+```bash
+cp .env.example .env.local
+node --env-file=.env.local scripts/configure-environment.mjs development
+npm start -- --configuration secure-development
+```
+
+- `src/environments/generated/environment.ts` contiene los valores de desarrollo generados y no se versiona.
+- `src/environments/generated/environment.prod.ts` se selecciona mediante `secure-production` en los despliegues de producción.
+- Los builds locales sin inyección siguen usando los módulos placeholder versionados y no deben desplegarse.
 - `supabaseAnonKey` es la anon key pública; nunca se debe añadir `service_role`, claves de Stripe ni otros secretos al bundle.
-- Sustituye los placeholders en el pipeline de CI antes de desplegar.
+- El generador rechaza placeholders y URLs que no usen HTTPS para evitar despliegues contra `your-project.supabase.co`.
 
 Las rutas `/auth/login`, `/auth/register`, `/auth/confirm`, `/auth/recovery` y
 `/auth/update-password` cubren los flujos de sesión, confirmación y recuperación. El runner
