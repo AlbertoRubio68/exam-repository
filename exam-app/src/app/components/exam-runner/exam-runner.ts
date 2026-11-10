@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
+import { switchMap } from 'rxjs';
 import {
   AfterViewInit,
   ChangeDetectionStrategy,
@@ -126,7 +127,13 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
       return;
     }
 
-    this.content.loadExam(examId).subscribe({
+    const content = this.content;
+    const catalogRequest = this.catalog?.loadCatalog();
+    const examRequest = catalogRequest
+      ? catalogRequest.pipe(switchMap(() => content.loadExam(examId)))
+      : content.loadExam(examId);
+
+    examRequest.subscribe({
       next: (exam) => this.setExam(exam, this.catalog?.findById(examId)?.durationMinutes ?? 90),
       error: () => void this.router?.navigateByUrl('/'),
     });

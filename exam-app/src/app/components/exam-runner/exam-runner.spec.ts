@@ -89,7 +89,10 @@ describe('ExamRunner (integración F2 + F3 + F4)', () => {
         },
         {
           provide: ExamCatalogService,
-          useValue: { findById: vi.fn(() => ({ durationMinutes: 90 })) },
+          useValue: {
+            loadCatalog: vi.fn(() => of([])),
+            findById: vi.fn(() => ({ durationMinutes: 90 })),
+          },
         },
       ],
     }).compileComponents();
