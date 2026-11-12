@@ -6,10 +6,16 @@
       <p class="hero-copy">
         Tria una convocatòria oficial, practica per temes o prepara el teu examen personalitzat.
       </p>
-      <a mat-stroked-button class="auth-link" routerLink="/auth/login">
-        <mat-icon aria-hidden="true">person</mat-icon>
-        Iniciar sessió
-      </a>
+      <div class="hero-actions">
+        <a mat-flat-button class="billing-link" routerLink="/billing">
+          <mat-icon aria-hidden="true">workspace_premium</mat-icon>
+          Plans i pagament
+        </a>
+        <a mat-stroked-button class="auth-link" routerLink="/auth/login">
+          <mat-icon aria-hidden="true">person</mat-icon>
+          Iniciar sessió
+        </a>
+      </div>
     </div>
     <mat-icon aria-hidden="true">school</mat-icon>
   </header>

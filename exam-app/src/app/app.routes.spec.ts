@@ -27,10 +27,16 @@ describe('app routes', () => {
     expect(generatedConfigComponent).not.toBe(examComponent);
   });
 
-  it('protege el runner y ofrece rutas de autenticación', () => {
+  it('protege el runner y la facturación y ofrece rutas de autenticación', () => {
     const examRoute = routes.find((route) => route.path === 'exam/:examId');
+    const billingRoute = routes.find((route) => route.path === 'billing');
+    const successRoute = routes.find((route) => route.path === 'billing/success');
+    const cancelRoute = routes.find((route) => route.path === 'billing/cancel');
 
     expect(examRoute?.canActivate).toContain(authGuard);
+    expect(billingRoute?.canActivate).toContain(authGuard);
+    expect(successRoute).toMatchObject({ canActivate: [authGuard], data: { billingStatus: 'success' } });
+    expect(cancelRoute).toMatchObject({ canActivate: [authGuard], data: { billingStatus: 'cancel' } });
     expect(routes.find((route) => route.path === 'auth/login')?.loadComponent).toBeTypeOf(
       'function',
     );
