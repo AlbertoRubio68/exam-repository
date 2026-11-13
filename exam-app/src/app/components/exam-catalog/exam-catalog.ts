@@ -4,9 +4,12 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatChipsModule } from '@angular/material/chips';
 import { MatIconModule } from '@angular/material/icon';
+import { MatMenuModule } from '@angular/material/menu';
 import { MatTabsModule } from '@angular/material/tabs';
+import { MatTooltipModule } from '@angular/material/tooltip';
 import { RouterLink } from '@angular/router';
 import { ExamCatalogCategory, ExamCatalogItem } from '../../models/exam-catalog.model';
+import { AuthService } from '../../services/auth.service';
 import { ExamCatalogService } from '../../services/exam-catalog.service';
 
 /** Hub principal de selección de exámenes. */
@@ -17,7 +20,9 @@ import { ExamCatalogService } from '../../services/exam-catalog.service';
     MatCardModule,
     MatChipsModule,
     MatIconModule,
+    MatMenuModule,
     MatTabsModule,
+    MatTooltipModule,
     NgTemplateOutlet,
     RouterLink,
   ],
@@ -26,8 +31,11 @@ import { ExamCatalogService } from '../../services/exam-catalog.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ExamCatalogComponent {
+  private readonly auth = inject(AuthService);
   private readonly catalogService = inject(ExamCatalogService);
 
+  readonly authLoading = this.auth.isLoading;
+  readonly authenticated = computed(() => Boolean(this.auth.session()));
   readonly exams = this.catalogService.catalog;
   readonly loading = signal(true);
   readonly loadError = signal(false);

@@ -37,6 +37,29 @@
     color: #fff;
   }
 
+  .account-menu-trigger {
+    color: #fff;
+
+    mat-icon {
+      width: 1.75rem;
+      height: 1.75rem;
+      font-size: 1.75rem;
+    }
+  }
+
+  .auth-status {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    color: #e0f2fe;
+
+    mat-icon {
+      width: 1.5rem;
+      height: 1.5rem;
+      font-size: 1.5rem;
+    }
+  }
+
   mat-icon {
     width: 4rem;
     height: 4rem;

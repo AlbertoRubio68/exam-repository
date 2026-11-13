@@ -1,11 +1,17 @@
+import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import type { SupabaseClient } from '@supabase/supabase-js';
+import type { Session, SupabaseClient } from '@supabase/supabase-js';
 import { provideRouter } from '@angular/router';
 import { AUTH_CLIENT } from '../../services/auth-client';
+import { AuthService } from '../../services/auth.service';
 import { ExamCatalogComponent } from './exam-catalog';
 
 describe('ExamCatalogComponent', () => {
   let fixture: ComponentFixture<ExamCatalogComponent>;
+  let authState: {
+    isLoading: ReturnType<typeof signal<boolean>>;
+    session: ReturnType<typeof signal<Session | null>>;
+  };
 
   const rows = [
     {
@@ -29,6 +35,10 @@ describe('ExamCatalogComponent', () => {
   ];
 
   beforeEach(async () => {
+    authState = {
+      isLoading: signal(false),
+      session: signal<Session | null>(null),
+    };
     const query = {
       select: vi.fn(() => query),
       order: vi.fn(async () => ({ data: rows, error: null })),
@@ -41,6 +51,7 @@ describe('ExamCatalogComponent', () => {
       imports: [ExamCatalogComponent],
       providers: [
         { provide: AUTH_CLIENT, useValue: client },
+        { provide: AuthService, useValue: authState },
         provideRouter([]),
       ],
     }).compileComponents();
@@ -51,7 +62,41 @@ describe('ExamCatalogComponent', () => {
     fixture.detectChanges();
   });
 
+  it('muestra login y oculta billing para visitantes', () => {
+    const element = fixture.nativeElement as HTMLElement;
+
+    expect(element.querySelector('a.auth-link')?.textContent).toContain('Iniciar sessió');
+    expect(element.querySelector('a.billing-link')).toBeNull();
+    expect(element.querySelector('button[aria-label="Menú de cuenta"]')).toBeNull();
+  });
+
+  it('muestra billing y menú de cuenta para usuarios autenticados', () => {
+    authState.session.set({ user: { id: 'user-1' } } as Session);
+    fixture.detectChanges();
+    const element = fixture.nativeElement as HTMLElement;
+
+    expect(element.querySelector('a.auth-link')).toBeNull();
+    expect(element.querySelector('a.billing-link')?.textContent).toContain('Plans i pagament');
+    expect(element.querySelector('button[aria-label="Menú de cuenta"]')).not.toBeNull();
+  });
+
+  it('ofrece cerrar sesión desde el menú de cuenta', async () => {
+    authState.session.set({ user: { id: 'user-1' } } as Session);
+    fixture.detectChanges();
+
+    const trigger = fixture.nativeElement.querySelector(
+      'button[aria-label="Menú de cuenta"]',
+    ) as HTMLButtonElement;
+    trigger.click();
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    expect(document.body.querySelector('a[href="/auth/logout"]')).not.toBeNull();
+  });
+
   it('muestra el catálogo en las secciones oficiales, por temas y autogenerados', async () => {
+    authState.session.set({ user: { id: 'user-1' } } as Session);
+    fixture.detectChanges();
     const element = fixture.nativeElement as HTMLElement;
     const tabs = element.querySelectorAll<HTMLElement>('[role="tab"]');
 
@@ -70,7 +115,7 @@ describe('ExamCatalogComponent', () => {
     await fixture.whenStable();
     expect(element.textContent ?? '').toContain('Generador intel·ligent');
     expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
-    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Planes y pago');
+    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Plans i pagament');
     expect(element.textContent ?? '').toContain('En desenvolupament');
   });
 
