@@ -43,9 +43,11 @@ jobs:
         run: npm ci
 
       - name: Configurar entorno Supabase (preview)
+        # No existe un proyecto Supabase DEV separado todavía; el preview usa
+        # PROD como fallback hasta que se cree uno independiente.
         env:
-          SUPABASE_URL_DEV: ${{ secrets.SUPABASE_URL_DEV }}
-          SUPABASE_ANON_KEY_DEV: ${{ secrets.SUPABASE_ANON_KEY_DEV }}
+          SUPABASE_URL_DEV: ${{ secrets.SUPABASE_URL_DEV || secrets.SUPABASE_URL_PROD }}
+          SUPABASE_ANON_KEY_DEV: ${{ secrets.SUPABASE_ANON_KEY_DEV || secrets.SUPABASE_ANON_KEY_PROD }}
         run: node scripts/configure-environment.mjs development
 
       - name: Lint
