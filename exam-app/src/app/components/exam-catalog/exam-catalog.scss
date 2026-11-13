@@ -26,6 +26,7 @@
 
   .hero-actions {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
     gap: 0.75rem;
     margin-top: 1.25rem;
@@ -37,7 +38,11 @@
     color: #fff;
   }
 
-  mat-icon {
+  .account-button {
+    color: #fff;
+  }
+
+  > mat-icon {
     width: 4rem;
     height: 4rem;
     font-size: 4rem;
@@ -161,7 +166,7 @@ h2 {
 }
 
 @media (max-width: 40rem) {
-  .catalog-hero mat-icon {
+  .catalog-hero > mat-icon {
     display: none;
   }
 

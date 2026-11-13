@@ -4,10 +4,13 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatChipsModule } from '@angular/material/chips';
 import { MatIconModule } from '@angular/material/icon';
+import { MatMenuModule } from '@angular/material/menu';
 import { MatTabsModule } from '@angular/material/tabs';
+import { MatTooltipModule } from '@angular/material/tooltip';
 import { RouterLink } from '@angular/router';
 import { ExamCatalogCategory, ExamCatalogItem } from '../../models/exam-catalog.model';
 import { ExamCatalogService } from '../../services/exam-catalog.service';
+import { AuthService } from '../../services/auth.service';
 
 /** Hub principal de selección de exámenes. */
 @Component({
@@ -17,7 +20,9 @@ import { ExamCatalogService } from '../../services/exam-catalog.service';
     MatCardModule,
     MatChipsModule,
     MatIconModule,
+    MatMenuModule,
     MatTabsModule,
+    MatTooltipModule,
     NgTemplateOutlet,
     RouterLink,
   ],
@@ -27,6 +32,7 @@ import { ExamCatalogService } from '../../services/exam-catalog.service';
 })
 export class ExamCatalogComponent {
   private readonly catalogService = inject(ExamCatalogService);
+  readonly auth = inject(AuthService);
 
   readonly exams = this.catalogService.catalog;
   readonly loading = signal(true);

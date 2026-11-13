@@ -1,11 +1,22 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import type { SupabaseClient } from '@supabase/supabase-js';
-import { provideRouter } from '@angular/router';
+import type { AuthChangeEvent, Session, SupabaseClient } from '@supabase/supabase-js';
+import { By } from '@angular/platform-browser';
+import { MatTooltip } from '@angular/material/tooltip';
+import { provideRouter, Router } from '@angular/router';
+import { RouterTestingHarness } from '@angular/router/testing';
+import { routes } from '../../app.routes';
 import { AUTH_CLIENT } from '../../services/auth-client';
+import { AuthService } from '../../services/auth.service';
 import { ExamCatalogComponent } from './exam-catalog';
 
 describe('ExamCatalogComponent', () => {
   let fixture: ComponentFixture<ExamCatalogComponent>;
+  let authChange: (event: AuthChangeEvent, session: Session | null) => void;
+  const session = {
+    access_token: 'test-access',
+    refresh_token: 'test-refresh',
+    user: { id: 'user-1', email: 'private@example.test' },
+  } as Session;
 
   const rows = [
     {
@@ -35,23 +46,151 @@ describe('ExamCatalogComponent', () => {
     };
     const client = {
       from: vi.fn(() => query),
+      auth: {
+        getSession: vi.fn().mockResolvedValue({ data: { session: null }, error: null }),
+        signOut: vi.fn().mockResolvedValue({ error: null }),
+        onAuthStateChange: vi.fn((callback) => {
+          authChange = callback;
+          return { data: { subscription: { unsubscribe: vi.fn() } } };
+        }),
+      },
     } as unknown as SupabaseClient;
 
     await TestBed.configureTestingModule({
       imports: [ExamCatalogComponent],
-      providers: [
-        { provide: AUTH_CLIENT, useValue: client },
-        provideRouter([]),
-      ],
+      providers: [{ provide: AUTH_CLIENT, useValue: client }, provideRouter(routes)],
     }).compileComponents();
+  });
 
+  async function createCatalog(): Promise<void> {
     fixture = TestBed.createComponent(ExamCatalogComponent);
     fixture.detectChanges();
     await fixture.whenStable();
     fixture.detectChanges();
+  }
+
+  it('no ofrece iniciar sesión mientras restaura una sesión persistida', async () => {
+    let restore!: (value: { data: { session: Session }; error: null }) => void;
+    const pending = new Promise<{ data: { session: Session }; error: null }>((resolve) => {
+      restore = resolve;
+    });
+    vi.mocked(TestBed.inject(AUTH_CLIENT).auth.getSession).mockReturnValue(pending);
+    fixture = TestBed.createComponent(ExamCatalogComponent);
+    fixture.detectChanges();
+    const element = fixture.nativeElement as HTMLElement;
+
+    expect(element.querySelector('a[href="/auth/login"]')).toBeNull();
+    expect(element.querySelector('.hero-actions [role="status"]')?.textContent).toContain(
+      'Comprovant la sessió',
+    );
+    restore({ data: { session }, error: null });
+    await TestBed.inject(AuthService).whenReady();
+    await fixture.whenStable();
+    fixture.detectChanges();
+    expect(element.querySelector('.account-button')).not.toBeNull();
+    expect(element.querySelector('a[href="/billing"]')).not.toBeNull();
+    expect(element.querySelector('.hero-actions [role="status"]')).toBeNull();
+  });
+
+  it('sustituye el login por una cuenta accesible al recibir una sesión', async () => {
+    await createCatalog();
+    authChange('SIGNED_IN', session);
+    fixture.detectChanges();
+    const element = fixture.nativeElement as HTMLElement;
+
+    expect(element.querySelector('a[href="/auth/login"]')).toBeNull();
+    const account = element.querySelector('button[aria-label="Compte: sessió iniciada"]');
+    expect(account).not.toBeNull();
+    const tooltip = fixture.debugElement.query(By.directive(MatTooltip));
+    expect(tooltip.injector.get(MatTooltip).message).toBe('Compte: sessió iniciada');
+    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Planes y pago');
+    expect(element.outerHTML).not.toContain(session.user.email);
+    expect(element.outerHTML).not.toContain(session.access_token);
+    expect(element.outerHTML).not.toContain(session.refresh_token);
+  });
+
+  it('ofrece solo el login al visitante y vuelve a ese estado cuando expira la sesión', async () => {
+    await createCatalog();
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('a[href="/auth/login"]')?.textContent).toContain('Iniciar sessió');
+    expect(element.querySelector('a[href="/billing"]')).toBeNull();
+    expect(element.querySelector('.account-button')).toBeNull();
+
+    authChange('SIGNED_IN', session);
+    fixture.detectChanges();
+    expect(element.querySelector('a[href="/billing"]')).not.toBeNull();
+
+    authChange('SIGNED_OUT', null);
+    fixture.detectChanges();
+    expect(element.querySelector('a[href="/auth/login"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/billing"]')).toBeNull();
+    expect(element.querySelector('.account-button')).toBeNull();
+  });
+
+  it('abre el menú de cuenta con acceso al cierre de sesión existente', async () => {
+    await createCatalog();
+    authChange('SIGNED_IN', session);
+    fixture.detectChanges();
+    const account = fixture.nativeElement.querySelector('.account-button') as HTMLButtonElement;
+    account.click();
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    expect(account.getAttribute('aria-haspopup')).toBe('menu');
+    expect(account.getAttribute('aria-expanded')).toBe('true');
+    const logout = document.querySelector('a[role="menuitem"][href="/auth/logout"]');
+    expect(logout?.textContent).toContain('Tancar sessió');
+  });
+
+  it.each(['/billing', '/billing/success', '/billing/cancel'])(
+    'redirige al visitante al login al navegar a %s',
+    async (path) => {
+      const harness = await RouterTestingHarness.create(path);
+      const router = TestBed.inject(Router);
+
+      expect(router.url).toBe(`/auth/login?redirect=${encodeURIComponent(path)}`);
+      expect(harness.routeNativeElement?.querySelector('form')).not.toBeNull();
+      expect(harness.routeNativeElement?.tagName.toLowerCase()).toBe('app-auth-page');
+    },
+  );
+
+  it('permite acceder a pagos desde el catálogo con sesión y cerrar sesión desde el menú', async () => {
+    const harness = await RouterTestingHarness.create('/catalog');
+    authChange('SIGNED_IN', session);
+    harness.detectChanges();
+    const router = TestBed.inject(Router);
+    const billingLink = harness.routeNativeElement?.querySelector(
+      'a[href="/billing"]',
+    ) as HTMLAnchorElement;
+    billingLink.click();
+    await harness.fixture.whenStable();
+    expect(router.url).toBe('/billing');
+    expect(
+      harness.routeNativeElement?.querySelector('[data-testid="checkout-button"]'),
+    ).not.toBeNull();
+
+    await harness.navigateByUrl('/catalog');
+    const account = harness.routeNativeElement?.querySelector(
+      '.account-button',
+    ) as HTMLButtonElement;
+    account.click();
+    await harness.fixture.whenStable();
+    const logout = document.querySelector(
+      'a[role="menuitem"][href="/auth/logout"]',
+    ) as HTMLAnchorElement;
+    logout.click();
+    await harness.fixture.whenStable();
+    expect(router.url).toBe('/auth/logout');
+    expect(TestBed.inject(AUTH_CLIENT).auth.signOut).toHaveBeenCalledOnce();
+    expect(TestBed.inject(AuthService).session()).toBeNull();
+
+    await harness.navigateByUrl('/catalog');
+    expect(harness.routeNativeElement?.querySelector('a[href="/auth/login"]')).not.toBeNull();
+    expect(harness.routeNativeElement?.querySelector('.account-button')).toBeNull();
   });
 
   it('muestra el catálogo en las secciones oficiales, por temas y autogenerados', async () => {
+    await createCatalog();
     const element = fixture.nativeElement as HTMLElement;
     const tabs = element.querySelectorAll<HTMLElement>('[role="tab"]');
 
@@ -70,11 +209,11 @@ describe('ExamCatalogComponent', () => {
     await fixture.whenStable();
     expect(element.textContent ?? '').toContain('Generador intel·ligent');
     expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
-    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Planes y pago');
     expect(element.textContent ?? '').toContain('En desenvolupament');
   });
 
   it('marca los exámenes no disponibles y enlaza los disponibles por id', async () => {
+    await createCatalog();
     const element = fixture.nativeElement as HTMLElement;
 
     expect(element.querySelector('a[href="/exam/official-a"]')).not.toBeNull();

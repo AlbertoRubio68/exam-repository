@@ -7,14 +7,35 @@
         Tria una convocatòria oficial, practica per temes o prepara el teu examen personalitzat.
       </p>
       <nav class="hero-actions" aria-label="Accions del catàleg">
-        <a mat-stroked-button class="auth-link" routerLink="/auth/login">
-          <mat-icon aria-hidden="true">person</mat-icon>
-          Iniciar sessió
-        </a>
-        <a mat-stroked-button class="billing-link" routerLink="/billing">
-          <mat-icon aria-hidden="true">workspace_premium</mat-icon>
-          Planes y pago
-        </a>
+        @if (auth.isLoading()) {
+          <span role="status">Comprovant la sessió…</span>
+        } @else if (auth.user()) {
+          <a mat-stroked-button class="billing-link" routerLink="/billing">
+            <mat-icon aria-hidden="true">workspace_premium</mat-icon>
+            Planes y pago
+          </a>
+          <button
+            mat-icon-button
+            type="button"
+            class="account-button"
+            aria-label="Compte: sessió iniciada"
+            matTooltip="Compte: sessió iniciada"
+            [matMenuTriggerFor]="accountMenu"
+          >
+            <mat-icon aria-hidden="true">account_circle</mat-icon>
+          </button>
+          <mat-menu #accountMenu="matMenu">
+            <a mat-menu-item routerLink="/auth/logout">
+              <mat-icon aria-hidden="true">logout</mat-icon>
+              Tancar sessió
+            </a>
+          </mat-menu>
+        } @else {
+          <a mat-stroked-button class="auth-link" routerLink="/auth/login">
+            <mat-icon aria-hidden="true">person</mat-icon>
+            Iniciar sessió
+          </a>
+        }
       </nav>
     </div>
     <mat-icon aria-hidden="true">school</mat-icon>
