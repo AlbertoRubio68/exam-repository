@@ -58,9 +58,13 @@ export class AuthService implements OnDestroy {
 
   async signIn(email: string, password: string): Promise<AuthTokenResponsePassword> {
     this.clearError();
-    return this.execute(() =>
+    const response = await this.execute(() =>
       this.client.auth.signInWithPassword({ email: email.trim(), password }),
     );
+    if (!response.error) {
+      this.setSession(response.data.session);
+    }
+    return response;
   }
 
   async signUp(email: string, password: string): Promise<AuthResponse> {

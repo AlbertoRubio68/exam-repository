@@ -7,7 +7,8 @@ export const authGuard: CanActivateFn = (_route, state) => {
   const auth = inject(AuthService);
   const router = inject(Router);
 
-  return auth.whenReady().then((session) => {
+  return auth.whenReady().then(() => {
+    const session = auth.session();
     if (session) {
       return true;
     }
