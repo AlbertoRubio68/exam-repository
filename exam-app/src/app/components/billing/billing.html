@@ -1,0 +1,109 @@
+<main class="billing-shell">
+  <header class="billing-header">
+    <div>
+      <p class="eyebrow">Agents Rurals · Subscripció</p>
+      <h1>Plans i pagament</h1>
+      <p class="intro">
+        Tria el pla que necessites i gestiona la teva subscripció de manera segura.
+      </p>
+    </div>
+    <a mat-stroked-button routerLink="/catalog">
+      <mat-icon aria-hidden="true">arrow_back</mat-icon>
+      Tornar al catàleg
+    </a>
+  </header>
+
+  @if (statusMessage(); as status) {
+    <p class="feedback feedback--success" role="status" aria-live="polite">
+      <mat-icon aria-hidden="true">check_circle</mat-icon>
+      {{ status }}
+    </p>
+  }
+  @if (errorMessage(); as error) {
+    <p class="feedback feedback--error" role="alert" aria-live="assertive">{{ error }}</p>
+  }
+
+  <section class="billing-grid" aria-labelledby="product-title">
+    <mat-card class="product-card">
+      <mat-card-header>
+        <div mat-card-avatar class="product-avatar"><mat-icon aria-hidden="true">workspace_premium</mat-icon></div>
+        <mat-card-title id="product-title">{{ product.name }}</mat-card-title>
+        <mat-card-subtitle>Subscripció mensual · Stripe Test</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p class="price" aria-label="Preu del pla">{{ product.price }}</p>
+        <p>Una única subscripció per preparar-te amb tranquil·litat.</p>
+        <ul class="benefits" aria-label="Beneficis del pla">
+          @for (benefit of product.benefits; track benefit) {
+            <li><mat-icon aria-hidden="true">check</mat-icon>{{ benefit }}</li>
+          }
+        </ul>
+      </mat-card-content>
+      <mat-card-actions class="product-actions">
+        @if (authenticated()) {
+          <button
+            mat-flat-button
+            color="primary"
+            type="button"
+            data-testid="checkout-button"
+            [disabled]="checkoutLoading() || portalLoading()"
+            (click)="startCheckout()"
+          >
+            <mat-icon aria-hidden="true">lock_open</mat-icon>
+            {{ checkoutLoading() ? 'Obrint Checkout…' : 'Comprar el pla' }}
+          </button>
+        } @else {
+          <a
+            mat-flat-button
+            color="primary"
+            routerLink="/auth/login"
+            [queryParams]="{ redirect: '/billing' }"
+          >
+            <mat-icon aria-hidden="true">login</mat-icon>
+            Inicia sessió per comprar un pla
+          </a>
+        }
+      </mat-card-actions>
+    </mat-card>
+
+    <mat-card class="account-card">
+      <mat-card-header>
+        <mat-card-title>El teu accés</mat-card-title>
+        <mat-card-subtitle>Estat confirmat pel servidor</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content aria-live="polite">
+        @if (!authenticated()) {
+          <p class="access-state">
+            <mat-icon aria-hidden="true">lock</mat-icon>
+            Inicia sessió per consultar el teu accés.
+          </p>
+        } @else {
+          <p class="access-state">
+            <mat-icon aria-hidden="true">verified_user</mat-icon>
+            L’accés s’actualitzarà quan el servidor confirme el pagament.
+          </p>
+        }
+      </mat-card-content>
+      <mat-card-actions>
+        @if (authenticated()) {
+          <button
+            mat-stroked-button
+            type="button"
+            data-testid="portal-button"
+            [disabled]="portalLoading() || checkoutLoading()"
+            (click)="openBillingPortal()"
+          >
+            <mat-icon aria-hidden="true">manage_accounts</mat-icon>
+            {{ portalLoading() ? 'Obrint el portal…' : 'Gestionar subscripció' }}
+          </button>
+        } @else {
+          <a mat-button routerLink="/auth/login" [queryParams]="{ redirect: '/billing' }">Inicia sessió</a>
+        }
+      </mat-card-actions>
+    </mat-card>
+  </section>
+
+  <p class="billing-note">
+    El pagament i les cancel·lacions es processen a Stripe. L’aplicació només mostra l’estat que confirma el servidor.
+  </p>
+</main>

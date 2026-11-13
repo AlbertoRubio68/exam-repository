@@ -70,6 +70,7 @@ describe('ExamCatalogComponent', () => {
     await fixture.whenStable();
     expect(element.textContent ?? '').toContain('Generador intel·ligent');
     expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Planes y pago');
     expect(element.textContent ?? '').toContain('En desenvolupament');
   });
 

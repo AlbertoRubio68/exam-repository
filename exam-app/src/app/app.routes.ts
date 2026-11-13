@@ -59,6 +59,29 @@ export const routes: Routes = [
     loadComponent: loadAuthPage,
   },
   {
+    path: 'billing/success',
+    title: 'Pagament completat — Agents Rurals',
+    canActivate: [authGuard],
+    data: { billingStatus: 'success' },
+    loadComponent: () =>
+      import('./components/billing/billing').then((module) => module.BillingComponent),
+  },
+  {
+    path: 'billing/cancel',
+    title: 'Pagament cancel·lat — Agents Rurals',
+    canActivate: [authGuard],
+    data: { billingStatus: 'cancel' },
+    loadComponent: () =>
+      import('./components/billing/billing').then((module) => module.BillingComponent),
+  },
+  {
+    path: 'billing',
+    title: 'Plans i pagament — Agents Rurals',
+    canActivate: [authGuard],
+    loadComponent: () =>
+      import('./components/billing/billing').then((module) => module.BillingComponent),
+  },
+  {
     path: 'generated',
     title: 'Configura el teu examen — Agents Rurals',
     loadComponent: () =>
