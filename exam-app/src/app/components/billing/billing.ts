@@ -4,8 +4,9 @@ import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { AuthService } from '../../services/auth.service';
-import { ActiveEntitlement, BillingService } from '../../services/billing.service';
+import { BillingService } from '../../services/billing.service';
 
+/** Información comercial pública; el precio y la autorización efectiva se resuelven en el servidor. */
 const BILLING_PRODUCT = {
   code: 'premium',
   name: 'Pla Premium',
@@ -19,7 +20,7 @@ const BILLING_PRODUCT = {
 
 type CheckoutStatus = 'success' | 'cancel' | null;
 
-/** Apartat de compra i gestió de la subscripció. */
+/** Apartat de plans, Checkout i gestió de la subscripció. */
 @Component({
   selector: 'app-billing',
   imports: [MatButtonModule, MatCardModule, MatIconModule, RouterLink],
@@ -36,8 +37,6 @@ export class BillingComponent {
   readonly authenticated = computed(() => Boolean(this.auth.session()));
   readonly checkoutLoading = signal(false);
   readonly portalLoading = signal(false);
-  readonly entitlementLoading = signal(false);
-  readonly entitlements = signal<readonly ActiveEntitlement[]>([]);
   readonly errorMessage = signal<string | null>(null);
   readonly statusMessage = signal<string | null>(null);
   readonly checkoutStatus = signal<CheckoutStatus>(this.readCheckoutStatus());
@@ -46,13 +45,15 @@ export class BillingComponent {
     void this.initialize();
   }
 
+  /** Inicia Checkout solo para una sesión autenticada y evita peticiones duplicadas. */
   async startCheckout(): Promise<void> {
-    if (!this.authenticated() || this.checkoutLoading()) return;
+    if (!this.authenticated() || this.checkoutLoading() || this.portalLoading()) return;
+
     this.resetOperationMessages();
     this.checkoutLoading.set(true);
     try {
-      const session = await this.billing.createCheckoutSession(this.product.code);
-      this.redirectTo(session.url);
+      const url = await this.billing.createCheckoutSession(this.product.code);
+      this.redirectTo(url);
     } catch (error) {
       this.showError(error);
     } finally {
@@ -60,13 +61,15 @@ export class BillingComponent {
     }
   }
 
+  /** Abre el portal solo para una sesión autenticada y evita operaciones simultáneas. */
   async openBillingPortal(): Promise<void> {
-    if (!this.authenticated() || this.portalLoading()) return;
+    if (!this.authenticated() || this.portalLoading() || this.checkoutLoading()) return;
+
     this.resetOperationMessages();
     this.portalLoading.set(true);
     try {
-      const session = await this.billing.createBillingPortalSession();
-      this.redirectTo(session.url);
+      const url = await this.billing.createBillingPortalSession();
+      this.redirectTo(url);
     } catch (error) {
       this.showError(error);
     } finally {
@@ -74,22 +77,9 @@ export class BillingComponent {
     }
   }
 
-  entitlementLabel(): string {
-    return this.entitlements().length > 0 ? 'Accés actiu' : 'Sense accés premium actiu';
-  }
-
   private async initialize(): Promise<void> {
     const session = await this.auth.whenReady();
     if (!session) return;
-
-    this.entitlementLoading.set(true);
-    try {
-      this.entitlements.set(await this.billing.loadActiveEntitlements());
-    } catch (error) {
-      this.showError(error);
-    } finally {
-      this.entitlementLoading.set(false);
-    }
 
     const status = this.checkoutStatus();
     if (status === 'success') {
@@ -104,6 +94,7 @@ export class BillingComponent {
   private readCheckoutStatus(): CheckoutStatus {
     const configuredStatus = this.route.snapshot.data['billingStatus'];
     if (configuredStatus === 'success' || configuredStatus === 'cancel') return configuredStatus;
+
     const path = typeof window === 'undefined' ? '' : window.location.pathname;
     if (path.endsWith('/success')) return 'success';
     if (path.endsWith('/cancel')) return 'cancel';

@@ -11,10 +11,13 @@ describe('app routes', () => {
     expect(examRoute?.loadComponent).toBeTypeOf('function');
   });
 
-  it('carga los componentes independientes del catálogo, la configuración y el examen', async () => {
+  it('carga los componentes independientes del catálogo, la configuración, billing y el examen', async () => {
     const catalogComponent = await routes[0].loadComponent?.();
     const generatedConfigComponent = await routes
       .find((route) => route.path === 'generated')
+      ?.loadComponent?.();
+    const billingComponent = await routes
+      .find((route) => route.path === 'billing')
       ?.loadComponent?.();
     const examComponent = await routes
       .find((route) => route.path === 'exam/:examId')
@@ -22,12 +25,14 @@ describe('app routes', () => {
 
     expect(catalogComponent).toBeDefined();
     expect(generatedConfigComponent).toBeDefined();
+    expect(billingComponent).toBeDefined();
     expect(examComponent).toBeDefined();
     expect(catalogComponent).not.toBe(generatedConfigComponent);
-    expect(generatedConfigComponent).not.toBe(examComponent);
+    expect(generatedConfigComponent).not.toBe(billingComponent);
+    expect(billingComponent).not.toBe(examComponent);
   });
 
-  it('protege el runner y la facturación y ofrece rutas de autenticación', () => {
+  it('protege el runner y billing, incluye retornos de Checkout y ofrece autenticación', () => {
     const examRoute = routes.find((route) => route.path === 'exam/:examId');
     const billingRoute = routes.find((route) => route.path === 'billing');
     const successRoute = routes.find((route) => route.path === 'billing/success');

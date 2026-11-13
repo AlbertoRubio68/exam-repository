@@ -1,10 +1,20 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { signal } from '@angular/core';
-import { provideRouter } from '@angular/router';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ActivatedRoute, provideRouter } from '@angular/router';
 import { vi } from 'vitest';
 import { AuthService } from '../../services/auth.service';
 import { BillingService } from '../../services/billing.service';
 import { BillingComponent } from './billing';
+
+function deferred<T>() {
+  let resolve!: (value: T) => void;
+  let reject!: (reason?: unknown) => void;
+  const promise = new Promise<T>((resolvePromise, rejectPromise) => {
+    resolve = resolvePromise;
+    reject = rejectPromise;
+  });
+  return { promise, resolve, reject };
+}
 
 describe('BillingComponent', () => {
   let fixture: ComponentFixture<BillingComponent>;
@@ -12,27 +22,19 @@ describe('BillingComponent', () => {
   let billing: {
     createCheckoutSession: ReturnType<typeof vi.fn>;
     createBillingPortalSession: ReturnType<typeof vi.fn>;
-    loadActiveEntitlements: ReturnType<typeof vi.fn>;
   };
-  let auth: { session: ReturnType<typeof signal>; whenReady: ReturnType<typeof vi.fn> };
 
-  async function createComponent(session: unknown = null): Promise<void> {
-    auth = {
+  async function createComponent(
+    session: unknown = null,
+    routeData: Record<string, unknown> = {},
+  ): Promise<void> {
+    const auth = {
       session: signal(session),
       whenReady: vi.fn().mockResolvedValue(session),
     };
     billing = {
-      createCheckoutSession: vi.fn().mockResolvedValue({ url: 'https://checkout.test' }),
-      createBillingPortalSession: vi.fn().mockResolvedValue({ url: 'https://portal.test' }),
-      loadActiveEntitlements: vi.fn().mockResolvedValue([
-        {
-          id: 'entitlement-1',
-          examId: 'premium-exam',
-          source: 'subscription',
-          validFrom: new Date(0).toISOString(),
-          validUntil: null,
-        },
-      ]),
+      createCheckoutSession: vi.fn().mockResolvedValue('https://checkout.test/session'),
+      createBillingPortalSession: vi.fn().mockResolvedValue('https://portal.test/session'),
     };
 
     await TestBed.configureTestingModule({
@@ -41,40 +43,83 @@ describe('BillingComponent', () => {
         provideRouter([]),
         { provide: AuthService, useValue: auth },
         { provide: BillingService, useValue: billing },
+        { provide: ActivatedRoute, useValue: { snapshot: { data: routeData } } },
       ],
     }).compileComponents();
     fixture = TestBed.createComponent(BillingComponent);
     element = fixture.nativeElement as HTMLElement;
     fixture.detectChanges();
     await fixture.whenStable();
-    await new Promise((resolve) => setTimeout(resolve, 0));
     fixture.detectChanges();
   }
 
-  it('ofrece iniciar sesión a visitantes y no consulta suscripción', async () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+    TestBed.resetTestingModule();
+  });
+
+  it('presenta un estado claro a visitantes y no llama a operaciones protegidas', async () => {
     await createComponent();
 
     expect(element.textContent).toContain('Inicia sessió per comprar un pla');
+    expect(element.textContent).toContain('Inicia sessió per consultar el teu accés');
     expect(element.querySelector('a[routerlink="/auth/login"]')).not.toBeNull();
-    expect(billing.loadActiveEntitlements).not.toHaveBeenCalled();
+    expect(billing.createCheckoutSession).not.toHaveBeenCalled();
+    expect(billing.createBillingPortalSession).not.toHaveBeenCalled();
   });
 
-  it('muestra el acceso activo y permite solicitar Checkout', async () => {
+  it('redirige a Checkout, muestra la carga y bloquea envíos duplicados', async () => {
     await createComponent({ user: { id: 'user-1' } });
-
-    expect(element.textContent).toContain('Accés actiu');
     const checkout = element.querySelector<HTMLButtonElement>('[data-testid="checkout-button"]');
-    expect(checkout?.disabled).toBe(false);
-    vi.spyOn(window, 'open').mockImplementation(() => null);
+    const open = vi.spyOn(window, 'open').mockImplementation(() => null);
+    const pending = deferred<string>();
+    billing.createCheckoutSession.mockReturnValueOnce(pending.promise);
+
     checkout?.click();
+    checkout?.click();
+    fixture.detectChanges();
+
+    expect(billing.createCheckoutSession).toHaveBeenCalledTimes(1);
+    expect(checkout?.disabled).toBe(true);
+    expect(element.textContent).toContain('Obrint Checkout…');
+    expect(element.querySelector<HTMLButtonElement>('[data-testid="portal-button"]')?.disabled).toBe(true);
+
+    pending.resolve('https://checkout.test/pending-session');
     await fixture.whenStable();
+    fixture.detectChanges();
 
     expect(billing.createCheckoutSession).toHaveBeenCalledWith('premium');
+    expect(open).toHaveBeenCalledWith('https://checkout.test/pending-session', '_self');
+    expect(checkout?.disabled).toBe(false);
   });
 
-  it('muestra el error de Checkout y permite reintentarlo', async () => {
+  it('redirige al portal, muestra la carga y bloquea Checkout mientras carga', async () => {
     await createComponent({ user: { id: 'user-1' } });
-    billing.createCheckoutSession.mockRejectedValue(new Error('Checkout no disponible'));
+    const portal = element.querySelector<HTMLButtonElement>('[data-testid="portal-button"]');
+    const open = vi.spyOn(window, 'open').mockImplementation(() => null);
+    const pending = deferred<string>();
+    billing.createBillingPortalSession.mockReturnValueOnce(pending.promise);
+
+    portal?.click();
+    portal?.click();
+    fixture.detectChanges();
+
+    expect(billing.createBillingPortalSession).toHaveBeenCalledTimes(1);
+    expect(portal?.disabled).toBe(true);
+    expect(element.textContent).toContain('Obrint el portal…');
+    expect(element.querySelector<HTMLButtonElement>('[data-testid="checkout-button"]')?.disabled).toBe(true);
+
+    pending.resolve('https://portal.test/pending-session');
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(open).toHaveBeenCalledWith('https://portal.test/pending-session', '_self');
+    expect(portal?.disabled).toBe(false);
+  });
+
+  it('muestra el error de Checkout y deja la acción disponible para reintentar', async () => {
+    await createComponent({ user: { id: 'user-1' } });
+    billing.createCheckoutSession.mockRejectedValueOnce(new Error('Checkout no disponible'));
 
     element.querySelector<HTMLButtonElement>('[data-testid="checkout-button"]')?.click();
     await fixture.whenStable();
@@ -86,17 +131,47 @@ describe('BillingComponent', () => {
     );
   });
 
-  it('muestra el error del portal y conserva el estado accionable', async () => {
+  it('redirige al portal y muestra los errores del portal', async () => {
     await createComponent({ user: { id: 'user-1' } });
-    billing.createBillingPortalSession.mockRejectedValue(new Error('No hi ha cap subscripció'));
+    const portal = element.querySelector<HTMLButtonElement>('[data-testid="portal-button"]');
+    const open = vi.spyOn(window, 'open').mockImplementation(() => null);
 
-    element.querySelector<HTMLButtonElement>('[data-testid="portal-button"]')?.click();
+    portal?.click();
     await fixture.whenStable();
     fixture.detectChanges();
 
-    expect(element.textContent).toContain('No hi ha cap subscripció');
-    expect(element.querySelector<HTMLButtonElement>('[data-testid="portal-button"]')?.disabled).toBe(
-      false,
-    );
+    expect(billing.createBillingPortalSession).toHaveBeenCalledOnce();
+    expect(open).toHaveBeenCalledWith('https://portal.test/session', '_self');
+
+    billing.createBillingPortalSession.mockRejectedValueOnce(new Error('Portal no disponible'));
+    portal?.click();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(element.textContent).toContain('Portal no disponible');
+    expect(portal?.disabled).toBe(false);
+  });
+
+  it('renderiza el estado de acceso confirmado por servidor sin concederlo desde el cliente', async () => {
+    await createComponent({ user: { id: 'user-1' } });
+
+    expect(element.textContent).toContain('L’accés s’actualitzarà quan el servidor confirme el pagament');
+    expect(element.textContent).not.toContain('Accés actiu');
+    expect(billing.createCheckoutSession).not.toHaveBeenCalled();
+    expect(billing.createBillingPortalSession).not.toHaveBeenCalled();
+  });
+
+  it('muestra el retorno de Checkout sin conceder acceso desde el cliente', async () => {
+    await createComponent({ user: { id: 'user-1' } }, { billingStatus: 'success' });
+
+    expect(element.textContent).toContain('Hem tornat de Checkout');
+    expect(element.textContent).toContain('servidor confirmarà el pagament');
+    expect(element.textContent).not.toContain('Accés actiu');
+  });
+
+  it('informa cuando el visitante cancela Checkout', async () => {
+    await createComponent({ user: { id: 'user-1' } }, { billingStatus: 'cancel' });
+
+    expect(element.textContent).toContain('No s’ha completat el pagament');
   });
 });

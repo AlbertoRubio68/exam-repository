@@ -20,7 +20,7 @@
     </p>
   }
   @if (errorMessage(); as error) {
-    <p class="feedback feedback--error" role="alert">{{ error }}</p>
+    <p class="feedback feedback--error" role="alert" aria-live="assertive">{{ error }}</p>
   }
 
   <section class="billing-grid" aria-labelledby="product-title">
@@ -33,7 +33,7 @@
       <mat-card-content>
         <p class="price" aria-label="Preu del pla">{{ product.price }}</p>
         <p>Una única subscripció per preparar-te amb tranquil·litat.</p>
-        <ul class="benefits">
+        <ul class="benefits" aria-label="Beneficis del pla">
           @for (benefit of product.benefits; track benefit) {
             <li><mat-icon aria-hidden="true">check</mat-icon>{{ benefit }}</li>
           }
@@ -53,7 +53,12 @@
             {{ checkoutLoading() ? 'Obrint Checkout…' : 'Comprar el pla' }}
           </button>
         } @else {
-          <a mat-flat-button color="primary" routerLink="/auth/login" [queryParams]="{ redirect: '/billing' }">
+          <a
+            mat-flat-button
+            color="primary"
+            routerLink="/auth/login"
+            [queryParams]="{ redirect: '/billing' }"
+          >
             <mat-icon aria-hidden="true">login</mat-icon>
             Inicia sessió per comprar un pla
           </a>
@@ -67,20 +72,16 @@
         <mat-card-subtitle>Estat confirmat pel servidor</mat-card-subtitle>
       </mat-card-header>
       <mat-card-content aria-live="polite">
-        @if (entitlementLoading()) {
-          <p class="access-state">Comprovant l’accés…</p>
-        } @else if (!authenticated()) {
-          <p class="access-state">Inicia sessió per consultar el teu accés.</p>
-        } @else {
-          <p class="access-state" [class.access-state--active]="entitlements().length > 0">
-            <mat-icon aria-hidden="true">{{ entitlements().length > 0 ? 'verified' : 'info' }}</mat-icon>
-            {{ entitlementLabel() }}
+        @if (!authenticated()) {
+          <p class="access-state">
+            <mat-icon aria-hidden="true">lock</mat-icon>
+            Inicia sessió per consultar el teu accés.
           </p>
-          @if (entitlements().length > 0) {
-            <p class="access-detail">
-              Tens {{ entitlements().length }} accés{{ entitlements().length === 1 ? '' : 's' }} disponible{{ entitlements().length === 1 ? '' : 's' }}.
-            </p>
-          }
+        } @else {
+          <p class="access-state">
+            <mat-icon aria-hidden="true">verified_user</mat-icon>
+            L’accés s’actualitzarà quan el servidor confirme el pagament.
+          </p>
         }
       </mat-card-content>
       <mat-card-actions>
