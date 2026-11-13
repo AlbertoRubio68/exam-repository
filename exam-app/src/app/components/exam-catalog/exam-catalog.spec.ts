@@ -80,14 +80,14 @@ describe('ExamCatalogComponent', () => {
     const element = fixture.nativeElement as HTMLElement;
 
     expect(element.querySelector('a[href="/auth/login"]')).toBeNull();
-    expect(element.querySelector('.hero-actions [role="status"]')?.textContent).toContain(
-      'Comprovant la sessió',
-    );
+    expect(
+      element.querySelector('.hero-actions [role="status"]')?.getAttribute('aria-label'),
+    ).toBe('Comprovant la sessió');
     restore({ data: { session }, error: null });
     await TestBed.inject(AuthService).whenReady();
     await fixture.whenStable();
     fixture.detectChanges();
-    expect(element.querySelector('.account-button')).not.toBeNull();
+    expect(element.querySelector('.account-menu-trigger')).not.toBeNull();
     expect(element.querySelector('a[href="/billing"]')).not.toBeNull();
     expect(element.querySelector('.hero-actions [role="status"]')).toBeNull();
   });
@@ -99,11 +99,11 @@ describe('ExamCatalogComponent', () => {
     const element = fixture.nativeElement as HTMLElement;
 
     expect(element.querySelector('a[href="/auth/login"]')).toBeNull();
-    const account = element.querySelector('button[aria-label="Compte: sessió iniciada"]');
+    const account = element.querySelector('button[aria-label="Menú de cuenta"]');
     expect(account).not.toBeNull();
     const tooltip = fixture.debugElement.query(By.directive(MatTooltip));
-    expect(tooltip.injector.get(MatTooltip).message).toBe('Compte: sessió iniciada');
-    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Planes y pago');
+    expect(tooltip.injector.get(MatTooltip).message).toBe('Menú de cuenta');
+    expect(element.querySelector('a[href="/billing"]')?.textContent).toContain('Plans i pagament');
     expect(element.outerHTML).not.toContain(session.user.email);
     expect(element.outerHTML).not.toContain(session.access_token);
     expect(element.outerHTML).not.toContain(session.refresh_token);
@@ -114,7 +114,7 @@ describe('ExamCatalogComponent', () => {
     const element = fixture.nativeElement as HTMLElement;
     expect(element.querySelector('a[href="/auth/login"]')?.textContent).toContain('Iniciar sessió');
     expect(element.querySelector('a[href="/billing"]')).toBeNull();
-    expect(element.querySelector('.account-button')).toBeNull();
+    expect(element.querySelector('.account-menu-trigger')).toBeNull();
 
     authChange('SIGNED_IN', session);
     fixture.detectChanges();
@@ -124,14 +124,14 @@ describe('ExamCatalogComponent', () => {
     fixture.detectChanges();
     expect(element.querySelector('a[href="/auth/login"]')).not.toBeNull();
     expect(element.querySelector('a[href="/billing"]')).toBeNull();
-    expect(element.querySelector('.account-button')).toBeNull();
+    expect(element.querySelector('.account-menu-trigger')).toBeNull();
   });
 
   it('abre el menú de cuenta con acceso al cierre de sesión existente', async () => {
     await createCatalog();
     authChange('SIGNED_IN', session);
     fixture.detectChanges();
-    const account = fixture.nativeElement.querySelector('.account-button') as HTMLButtonElement;
+    const account = fixture.nativeElement.querySelector('.account-menu-trigger') as HTMLButtonElement;
     account.click();
     fixture.detectChanges();
     await fixture.whenStable();
@@ -171,7 +171,7 @@ describe('ExamCatalogComponent', () => {
 
     await harness.navigateByUrl('/catalog');
     const account = harness.routeNativeElement?.querySelector(
-      '.account-button',
+      '.account-menu-trigger',
     ) as HTMLButtonElement;
     account.click();
     await harness.fixture.whenStable();
@@ -186,7 +186,7 @@ describe('ExamCatalogComponent', () => {
 
     await harness.navigateByUrl('/catalog');
     expect(harness.routeNativeElement?.querySelector('a[href="/auth/login"]')).not.toBeNull();
-    expect(harness.routeNativeElement?.querySelector('.account-button')).toBeNull();
+    expect(harness.routeNativeElement?.querySelector('.account-menu-trigger')).toBeNull();
   });
 
   it('muestra el catálogo en las secciones oficiales, por temas y autogenerados', async () => {

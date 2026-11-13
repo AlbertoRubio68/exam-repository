@@ -7,24 +7,35 @@
         Tria una convocatòria oficial, practica per temes o prepara el teu examen personalitzat.
       </p>
       <nav class="hero-actions" aria-label="Accions del catàleg">
-        @if (auth.isLoading()) {
-          <span role="status">Comprovant la sessió…</span>
-        } @else if (auth.user()) {
-          <a mat-stroked-button class="billing-link" routerLink="/billing">
+        @if (authLoading()) {
+          <span class="auth-status" role="status" aria-label="Comprovant la sessió">
+            <mat-icon aria-hidden="true">hourglass_empty</mat-icon>
+          </span>
+        } @else if (authenticated()) {
+          <a
+            mat-stroked-button
+            class="billing-link"
+            routerLink="/billing"
+            aria-label="Plans i pagament"
+          >
             <mat-icon aria-hidden="true">workspace_premium</mat-icon>
-            Planes y pago
+            Plans i pagament
           </a>
           <button
             mat-icon-button
-            type="button"
-            class="account-button"
-            aria-label="Compte: sessió iniciada"
-            matTooltip="Compte: sessió iniciada"
+            class="account-menu-trigger"
             [matMenuTriggerFor]="accountMenu"
+            aria-label="Menú de cuenta"
+            matTooltip="Menú de cuenta"
+            type="button"
           >
             <mat-icon aria-hidden="true">account_circle</mat-icon>
           </button>
           <mat-menu #accountMenu="matMenu">
+            <a mat-menu-item routerLink="/billing">
+              <mat-icon aria-hidden="true">workspace_premium</mat-icon>
+              Plans i pagament
+            </a>
             <a mat-menu-item routerLink="/auth/logout">
               <mat-icon aria-hidden="true">logout</mat-icon>
               Tancar sessió

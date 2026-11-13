@@ -9,8 +9,8 @@ import { MatTabsModule } from '@angular/material/tabs';
 import { MatTooltipModule } from '@angular/material/tooltip';
 import { RouterLink } from '@angular/router';
 import { ExamCatalogCategory, ExamCatalogItem } from '../../models/exam-catalog.model';
-import { ExamCatalogService } from '../../services/exam-catalog.service';
 import { AuthService } from '../../services/auth.service';
+import { ExamCatalogService } from '../../services/exam-catalog.service';
 
 /** Hub principal de selección de exámenes. */
 @Component({
@@ -31,9 +31,11 @@ import { AuthService } from '../../services/auth.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ExamCatalogComponent {
+  private readonly auth = inject(AuthService);
   private readonly catalogService = inject(ExamCatalogService);
-  readonly auth = inject(AuthService);
 
+  readonly authLoading = this.auth.isLoading;
+  readonly authenticated = computed(() => Boolean(this.auth.session()));
   readonly exams = this.catalogService.catalog;
   readonly loading = signal(true);
   readonly loadError = signal(false);
