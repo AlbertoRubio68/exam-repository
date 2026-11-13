@@ -22,10 +22,8 @@ defaults:
 
 jobs:
   preview:
-    name: Preview de PR
-    if: >-
-      github.event_name == 'pull_request' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+    name: Preview de PR (deshabilitado)
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
