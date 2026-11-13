@@ -53,6 +53,19 @@ Las rutas `/auth/login`, `/auth/register`, `/auth/confirm`, `/auth/recovery` y
 `/exam/:examId` requiere una sesión restaurada mediante `authGuard`; los visitantes sin sesión
 son enviados al login conservando la URL de destino.
 
+### Cabecera del catálogo
+
+En `/` y `/catalog`, la cabecera observa las señales de `AuthService` con detección
+`OnPush`. Mientras se restaura la sesión muestra un indicador con nombre accesible
+«Comprovant la sessió»; para visitantes ofrece «Iniciar sessió». Con sesión activa muestra
+«Plans i pagament» (`/billing`) y un botón de cuenta con nombre accesible y tooltip.
+Su menú conserva el acceso a pagos y permite «Tancar sessió» mediante el
+flujo existente `/auth/logout`. No se muestran correos, identificadores ni tokens.
+
+El enlace no sustituye la autorización: `/billing`, `/billing/success` y `/billing/cancel`
+siguen protegidos por `authGuard`. Las pruebas del catálogo cubren restauración, cambios
+de sesión, menú, navegación a pagos y redirecciones anónimas, sin acceder a Supabase real.
+
 ## Estructura
 
 ```
