@@ -86,6 +86,20 @@ describe('AuthService', () => {
     expect(service.errorMessage()).toBeNull();
   });
 
+  it('actualiza la sesión inmediatamente al completar un login correcto', async () => {
+    const fake = createAuthClient();
+    TestBed.configureTestingModule({
+      providers: [{ provide: AUTH_CLIENT, useValue: fake.client }],
+    });
+    const service = TestBed.inject(AuthService);
+
+    await service.whenReady();
+    await service.signIn('user@example.com', 'correct-password');
+
+    expect(service.session()).toBe(fake.session);
+    expect(service.user()).toBe(fake.user);
+  });
+
   it('envía el enlace de recuperación a la ruta pública de recuperación', async () => {
     const fake = createAuthClient();
     TestBed.configureTestingModule({
