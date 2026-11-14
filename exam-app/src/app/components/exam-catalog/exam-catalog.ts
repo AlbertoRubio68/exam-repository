@@ -64,6 +64,10 @@ export class ExamCatalogComponent {
   }
 
   private byCategory(category: ExamCatalogCategory): readonly ExamCatalogItem[] {
-    return this.exams().filter((item) => item.category === category);
+    return this.exams()
+      .filter((item: ExamCatalogItem) => item.category === category)
+      .sort((a: ExamCatalogItem, b: ExamCatalogItem) =>
+        a.id.localeCompare(b.id, undefined, { numeric: true }),
+      );
   }
 }

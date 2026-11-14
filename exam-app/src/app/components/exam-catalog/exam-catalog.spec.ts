@@ -37,6 +37,87 @@ describe('ExamCatalogComponent', () => {
       duration_minutes: 45,
       available: false,
     },
+    {
+      id: 'tema-especific-1',
+      title: 'Tema 1',
+      subtitle: 'Pròximament',
+      category: 'topic',
+      question_count: 30,
+      duration_minutes: 45,
+      available: false,
+    },
+    {
+      id: 'tema-especific-2',
+      title: 'Tema 2',
+      subtitle: 'Pròximament',
+      category: 'topic',
+      question_count: 30,
+      duration_minutes: 45,
+      available: false,
+    },
+    {
+      id: 'tema-especific-10',
+      title: 'Tema 10',
+      subtitle: 'Pròximament',
+      category: 'topic',
+      question_count: 30,
+      duration_minutes: 45,
+      available: false,
+    },
+    {
+      id: 'tema-especific-11',
+      title: 'Tema 11',
+      subtitle: 'Pròximament',
+      category: 'topic',
+      question_count: 30,
+      duration_minutes: 45,
+      available: false,
+    },
+    {
+      id: 'tema-especific-21',
+      title: 'Tema 21',
+      subtitle: 'Pròximament',
+      category: 'topic',
+      question_count: 30,
+      duration_minutes: 45,
+      available: false,
+    },
+    {
+      id: 'official-b',
+      title: 'Convocatòria 01/23 · Model B',
+      subtitle: 'Qüestionari oficial',
+      category: 'official',
+      question_count: 80,
+      duration_minutes: 90,
+      available: true,
+    },
+    {
+      id: 'generated-1',
+      title: 'Generat 1',
+      subtitle: 'Generat',
+      category: 'generated',
+      question_count: 10,
+      duration_minutes: 30,
+      available: false,
+    },
+    {
+      id: 'generated-2',
+      title: 'Generat 2',
+      subtitle: 'Generat',
+      category: 'generated',
+      question_count: 10,
+      duration_minutes: 30,
+      available: false,
+    },
+    {
+      id: 'generated-10',
+      title: 'Generat 10',
+      subtitle: 'Generat',
+      category: 'generated',
+      question_count: 10,
+      duration_minutes: 30,
+      available: false,
+    },
   ];
 
   beforeEach(async () => {
@@ -207,8 +288,10 @@ describe('ExamCatalogComponent', () => {
     tabs[2].click();
     fixture.detectChanges();
     await fixture.whenStable();
-    expect(element.textContent ?? '').toContain('Generador intel·ligent');
     expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
+    expect(element.textContent ?? '').toContain('Generat 1');
+    expect(element.textContent ?? '').toContain('Generat 2');
+    expect(element.textContent ?? '').toContain('Generat 10');
     expect(element.textContent ?? '').toContain('En desenvolupament');
   });
 
@@ -223,5 +306,38 @@ describe('ExamCatalogComponent', () => {
     await fixture.whenStable();
     expect(element.querySelector('button[disabled]')).not.toBeNull();
     expect(element.querySelectorAll('mat-card').length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('ordena los exámenes por tema de forma alfanumérica por id', async () => {
+    await createCatalog();
+    const component = fixture.componentRef.instance;
+
+    expect(component.officialExams().map((item) => item.id)).toEqual([
+      'official-a',
+      'official-b',
+    ]);
+    expect(component.topicExams().map((item) => item.id)).toEqual([
+      'tema-especific-1',
+      'tema-especific-2',
+      'tema-especific-10',
+      'tema-especific-11',
+      'tema-especific-21',
+      'topic-general',
+    ]);
+  });
+
+  it('no afecta el orden de los exámenes oficiales ni de los autogenerados', async () => {
+    await createCatalog();
+    const component = fixture.componentRef.instance;
+
+    expect(component.officialExams().map((item) => item.id)).toEqual([
+      'official-a',
+      'official-b',
+    ]);
+    expect(component.generatedExams().map((item) => item.id)).toEqual([
+      'generated-1',
+      'generated-2',
+      'generated-10',
+    ]);
   });
 });
