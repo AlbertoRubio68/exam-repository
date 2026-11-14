@@ -5,7 +5,9 @@
     "label": "Guia d'estudi · pàgina 410",
     "anchor": "L’article 149 de la Constitució espanyola de 1978 estableix que l’Estat té la competència exclusiva sobre la legislació bàsica sobre protecció del medi ambient, sens perjudici de les facultats de les comunitats autònomes per a l’establiment de normes addicionals de protecció. L’article 144 de l’E",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 410; términos de control: competencia, generalitat, catalunya, sobre, espais, naturals, protegits, article."
+    "evidence": "Coincidència literal en el anchor de la pàgina 410; términos de control: competencia, generalitat, catalunya, sobre, espais, naturals, protegits, article.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 2,
@@ -13,7 +15,9 @@
     "label": "Guia d'estudi · pàgina 53",
     "anchor": "stimació per silenci administratiu. 3. Si el termini es fixa en mesos o anys, aquests es computen a partir de l’endemà del dia en què tingui lloc la notificació o publicació de l’acte de què es tracti, o des del següent a aquell en què es produeixi l’estimació o la desestimació per silenci admini",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 53; términos de control: computen, terminis, expressats, mesos, article, llei, procediment, administratiu."
+    "evidence": "Coincidència literal en el anchor de la pàgina 53; términos de control: computen, terminis, expressats, mesos, article, llei, procediment, administratiu.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 3,
@@ -21,7 +25,8 @@
     "label": "Guia d'estudi · pàgina 440",
     "anchor": "ment de Catalunya l’any 1995). D’aquesta manera, les seves determinacions tenen caràcter vinculant per a tots els altres instruments de planificació física del territori.",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 440; términos de control: espais, interes, natural, pein, caracter, vinculant."
+    "evidence": "Coincidència literal en el anchor de la pàgina 440; términos de control: espais, interes, natural, pein, caracter, vinculant.",
+    "status": "verified"
   },
   {
     "id": 4,
@@ -29,7 +34,9 @@
     "label": "Guia d'estudi · pàgina 366",
     "anchor": "ls vocals i pel secretari o per la secretària, que és el director gerent. Els vocals són nomenats pel conseller o per la conselle- ra, 5 en representació de diversos departaments de la Generalitat, un dels quals és el titular de la direcció general competent en matèria de forests, i 5 en represen",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 366; términos de control: nomena, director, directora, govern, generalitat, proposta, president, consell."
+    "evidence": "Coincidència literal en el anchor de la pàgina 366; términos de control: nomena, director, directora, govern, generalitat, proposta, president, consell.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 5,
@@ -37,7 +44,8 @@
     "label": "Guia d'estudi · pàgina 435",
     "anchor": "Pedraforca (no és inclòs al Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 435; términos de control: catalunya, paratge, natural, interes, nacional, serra, rodes."
+    "evidence": "Coincidència literal en el anchor de la pàgina 435; términos de control: catalunya, paratge, natural, interes, nacional, serra, rodes.",
+    "status": "verified"
   },
   {
     "id": 6,
@@ -45,7 +53,8 @@
     "label": "Guia d'estudi · pàgina 65",
     "anchor": "’Estat, que configura el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP), com la norma fonamental d’estructuració i consolidació de la funció pública catalana",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 65; términos de control: funcionari, presta, serveis, generalitat, article, decret, legislatiu, aprova."
+    "evidence": "Coincidència literal en el anchor de la pàgina 65; términos de control: funcionari, presta, serveis, generalitat, article, decret, legislatiu, aprova.",
+    "status": "verified"
   },
   {
     "id": 7,
@@ -53,7 +62,8 @@
     "label": "Guia d'estudi · pàgina 254",
     "anchor": "torització dels qui en tenen la potestat o la custòdia. d) Fer donació d’un animal com a premi o recompensa. e) Transportar animals incomplint els requisits establerts. f) No dur identificats els gats, els gossos i les fures i els altres animals que s’hagin d’identificar d’acord amb el reglament",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 254; términos de control: decret, legislatiu, aprova, text, refos, llei, proteccio, animals."
+    "evidence": "Coincidència literal en el anchor de la pàgina 254; términos de control: decret, legislatiu, aprova, text, refos, llei, proteccio, animals.",
+    "status": "verified"
   },
   {
     "id": 8,
@@ -61,7 +71,9 @@
     "label": "Guia d'estudi · pàgina 192",
     "anchor": "rament, encara que per al seu acabament total faltin encara altres operacions. 21. Arma semiautomàtica: arma de foc que després de cada disparament es recarrega auto- màticament i amb la qual només és possible efectuar un tret en accionar el disparador cada vegada. 22. Armer/a: tota persona fís",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 192; términos de control: arma, semiautomatica, armes, recarrega, despres, cada, tret, disparador."
+    "evidence": "Coincidència literal en el anchor de la pàgina 192; términos de control: arma, semiautomatica, armes, recarrega, despres, cada, tret, disparador.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 9,
@@ -69,7 +81,8 @@
     "label": "Guia d'estudi · pàgina 77",
     "anchor": "eat públic (TRLEBEP), el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP) i el Decret 243/1995, de 27 de juny, pel qual s’aprova el Reglament de règim discipli",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 77; términos de control: article, decret, legislatiu, aprova, refosa, text, unic, preceptes."
+    "evidence": "Coincidència literal en el anchor de la pàgina 77; términos de control: article, decret, legislatiu, aprova, refosa, text, unic, preceptes.",
+    "status": "verified"
   },
   {
     "id": 10,
@@ -77,7 +90,8 @@
     "label": "Guia d'estudi · pàgina 484",
     "anchor": ". • Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’urbanisme. • Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei d’urbanisme. a) La manca d’intenció de: 1r cometre la infracció; 2n causar un dany tan greu com el que efectivament s",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 484; términos de control: decret, legislatiu, aprova, text, refos, llei, urbanisme, infraccio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 484; términos de control: decret, legislatiu, aprova, text, refos, llei, urbanisme, infraccio.",
+    "status": "verified"
   },
   {
     "id": 11,
@@ -85,7 +99,8 @@
     "label": "Guia d'estudi · pàgina 254",
     "anchor": "protegida, llevat dels supòsits reglamentats. o) Fer exhibició ambulant d’animals com a reclam. p) Mantenir els animals en instal·lacions inadequades des del punt de vista del seu benestar, si no els comporta un risc greu per a la salut. q) No evitar la fugida d’animals. r) Maltractar animals,",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 254; términos de control: decret, legislatiu, aprova, text, refos, llei, proteccio, animals."
+    "evidence": "Coincidència literal en el anchor de la pàgina 254; términos de control: decret, legislatiu, aprova, text, refos, llei, proteccio, animals.",
+    "status": "verified"
   },
   {
     "id": 12,
@@ -93,7 +108,8 @@
     "label": "Guia d'estudi · pàgina 140",
     "anchor": "l’autor del fet, de les mesures necessàries encaminades a restaurar l’equilibri ecològic pertorbat, així com de qualsevol altra mesura cautelar necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha repa",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 140; términos de control: article, jutges, tribunals, ordenar, carrec, autor, adopcio, mesures."
+    "evidence": "Coincidència literal en el anchor de la pàgina 140; términos de control: article, jutges, tribunals, ordenar, carrec, autor, adopcio, mesures.",
+    "status": "verified"
   },
   {
     "id": 13,
@@ -102,7 +118,8 @@
     "anchor": "l’alienació en el Registre de la Propietat. 11.1.6. Límit a la segregació de forests La unitat mínima forestal (UMF) és de 25 ha per a totes les comarques catalanes; en queden exclosos els terrenys forestals temporals. Són indivisibles, excepte per causa no imputable al propietari, les parcel·le",
     "method": "literal-match",
     "evidence": "Coincidència literal en el anchor de la pàgina 361; términos de control: unitat, minima, forestal.",
-    "needsReview": true
+    "needsReview": true,
+    "status": "verified"
   },
   {
     "id": 14,
@@ -110,7 +127,9 @@
     "label": "Guia d'estudi · pàgina 350",
     "anchor": "forestals, les capçades dels aprofitaments forestals que no siguin retirades s’hauran de trossejar o triturar i ser esteses arran del sòl. En cap cas no es podran deixar dins d’una franja de 20 metres d’amplada a banda i banda dels camins. Aquest mateix Decret estableix a l’annex els municipis qu",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 350; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, capcades, aprofitaments."
+    "evidence": "Coincidència literal en el anchor de la pàgina 350; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, capcades, aprofitaments.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 15,
@@ -118,7 +137,8 @@
     "label": "Guia d'estudi · pàgina 365",
     "anchor": "s PTGMFc que inclouen únicament terrenys privats correspon al Consell Rector del CPF. La vigència dels IOF és de 15 a 20 anys. Excepcionalment i per causes motivades, podrà arribar fins a 30 anys. Abans del termini de finalització de la vigència de l’IOF, la persona promotora pot sol·licitar-ne l",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 365; términos de control: periode, maxim, vigencia, instrument, ordenacio, forestal, anys."
+    "evidence": "Coincidència literal en el anchor de la pàgina 365; términos de control: periode, maxim, vigencia, instrument, ordenacio, forestal, anys.",
+    "status": "verified"
   },
   {
     "id": 16,
@@ -126,7 +146,8 @@
     "label": "Guia d'estudi · pàgina 122",
     "anchor": "d’Agents Rurals aprovades a partir de l’1 de gener de 2022 poden determinar el nombre de places reservades per a dones per complir l’objectiu d’equilibrar la presència de dones i homes en les diferents categories. El nombre de places reservades per a dones ha d’ésser proporcional als objectius pe",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 122; términos de control: disposicio, agents, rurals, percentatge, maxim, places, dones, convocatories."
+    "evidence": "Coincidència literal en el anchor de la pàgina 122; términos de control: disposicio, agents, rurals, percentatge, maxim, places, dones, convocatories.",
+    "status": "verified"
   },
   {
     "id": 17,
@@ -134,7 +155,8 @@
     "label": "Guia d'estudi · pàgina 213",
     "anchor": "ategoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 5 5.1.6.3. Variació de cabals circulants: Tota variació del cabal d’un curs fluvial motivada per qualsevol tipus de concessió o aprofitament hidràulic que impliqui un augment sobtat del nivell de calat o del volum d’aigua s’ha d’ef",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 213; términos de control: reduccio, cabal, curs, aigua, licitant, autoritzacio, presentar, salvament."
+    "evidence": "Coincidència literal en el anchor de la pàgina 213; términos de control: reduccio, cabal, curs, aigua, licitant, autoritzacio, presentar, salvament.",
+    "status": "verified"
   },
   {
     "id": 18,
@@ -142,7 +164,9 @@
     "label": "Guia d'estudi · pàgina 317",
     "anchor": "closes al Catàleg que siguin extrets de la natura per qualsevol procediment no poden ser tornats al medi natural. Aquesta prohibició pot quedar sense efecte en els supòsits de recerca, salut o seguretat de les persones, autoritzada prèviament per l’au- toritat competent en medi ambient. En cap c",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 317; términos de control: cataleg, especies, exemplars, animals, vegetals, siguin, extrets, natura."
+    "evidence": "Coincidència literal en el anchor de la pàgina 317; términos de control: cataleg, especies, exemplars, animals, vegetals, siguin, extrets, natura.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 19,
@@ -150,7 +174,9 @@
     "label": "Guia d'estudi · pàgina 454",
     "anchor": "rovocades per l’ésser humà, especialment durant l’època de reproducció: a) Espècies poc sensibles, que són aquelles espècies que figuren a l’annex 3 del Decret 148/1992, de 9 de juny, pel qual es regulen les activitats fotogràfiques, científiques i espor- tives que poden afectar les espècies de",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 454; términos de control: annex, decret, activitats, fotografiques, cientifiques, esportives, especies, sensibles."
+    "evidence": "Coincidència literal en el anchor de la pàgina 454; términos de control: annex, decret, activitats, fotografiques, cientifiques, esportives, especies, sensibles.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 20,
@@ -158,7 +184,9 @@
     "label": "Guia d'estudi · pàgina 52",
     "anchor": "responsabilitat de les quals es tramitin els procediments. d) A no presentar documents originals llevat que, de manera excepcional, la normativa regu- ladora aplicable estableixi el contrari. En cas que, excepcionalment, hagin de presentar un document original, tenen dret a obtenir-ne una còpia",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 52; términos de control: dret, interessats, article, llei, procediment, administratiu, administracions, publiques."
+    "evidence": "Coincidència literal en el anchor de la pàgina 52; términos de control: dret, interessats, article, llei, procediment, administratiu, administracions, publiques.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 21,
@@ -166,7 +194,8 @@
     "label": "Guia d'estudi · pàgina 345",
     "anchor": "ada any, a les àrees d’influència o franja de 500 metres que envolta les carreteres, les autovies i les autopistes de Catalunya, sigui quina sigui la seva titularitat, que transcorrin per terrenys que són forestals segons l’article 2 de la Llei 6/1988, de 30 de març, forestal de Catalunya, inclos",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 345; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, arees, influencia."
+    "evidence": "Coincidència literal en el anchor de la pàgina 345; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, arees, influencia.",
+    "status": "verified"
   },
   {
     "id": 22,
@@ -174,7 +203,9 @@
     "label": "Guia d'estudi · pàgina 198",
     "anchor": "cia de les llicències B, D i E, regulades als articles 99 a 104 del Re- glament d’armes, documenta les armes de les categories 1a, 2a i 3a de propietat privada del personal dels cossos específics dels exèrcits, dels cossos comuns de les Forces Armades, de les forces i els cossos de seguretat i de",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 198; términos de control: llicencia, documenta, armes, concurs, esportiu, afiliats, federacions."
+    "evidence": "Coincidència literal en el anchor de la pàgina 198; términos de control: llicencia, documenta, armes, concurs, esportiu, afiliats, federacions.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 23,
@@ -182,7 +213,9 @@
     "label": "Guia d'estudi · pàgina 194",
     "anchor": "o bé ratllades, sempre que l’energia cinètica del projectil a la boca excedeixi els 24,2 joules. • 4a categoria: 1. Carrabines i pistoles, de tir semiautomàtic i de repetició, i revòlvers de doble acció, ac- cionades per aire o un altre gas comprimit no assimilades a escopetes. 2. Carrabines i",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 194; términos de control: categoria, caracteristiques, armes, accionades, aire, energia, joules."
+    "evidence": "Coincidència literal en el anchor de la pàgina 194; términos de control: categoria, caracteristiques, armes, accionades, aire, energia, joules.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 24,
@@ -190,7 +223,8 @@
     "label": "Guia d'estudi · pàgina 140",
     "anchor": "necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha reparat voluntàriament el dany causat, els jutges i tribunals li han d’imposar la pena inferior en grau a les previstes respectivament. professió",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 140; términos de control: article, culpable, qualsevol, fets, tipificats, titol, recursos, reparat."
+    "evidence": "Coincidència literal en el anchor de la pàgina 140; términos de control: article, culpable, qualsevol, fets, tipificats, titol, recursos, reparat.",
+    "status": "verified"
   },
   {
     "id": 25,
@@ -198,7 +232,8 @@
     "label": "Guia d'estudi · pàgina 55",
     "anchor": "recedents o del dictamen d’òrgans consultius. d. Els acords de suspensió d’actes, sigui quin sigui el motiu de la suspensió, així com l’adopció de mesures provisionals. e. Els acords d’aplicació de la tramitació d’urgència, d’ampliació de terminis i de realització d’actuacions complementàries.",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 55; términos de control: article, procediment, administratiu, administracions, publiques, quin, termini, maxim."
+    "evidence": "Coincidència literal en el anchor de la pàgina 55; términos de control: article, procediment, administratiu, administracions, publiques, quin, termini, maxim.",
+    "status": "verified"
   },
   {
     "id": 26,
@@ -206,7 +241,9 @@
     "label": "Guia d'estudi · pàgina 284",
     "anchor": "xtinció”. • Un pla de conservació, en el cas d’espècies i subespècies catalogades com a “vulnerables”. Els plans de recuperació i els plans de conservació s’han d’aprovar, respectivament, en un termini mà- xim de tres i de cinc anys des de la inclusió de l’espècie o subespècie en el Catàleg. S’ha",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 284; términos de control: decret, cataleg, fauna, salvatge, autoctona, amenacada, termini, aprovar."
+    "evidence": "Coincidència literal en el anchor de la pàgina 284; términos de control: decret, cataleg, fauna, salvatge, autoctona, amenacada, termini, aprovar.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 27,
@@ -214,7 +251,9 @@
     "label": "Guia d'estudi · pàgina 407",
     "anchor": "bre de Nadal els arbres de les espècies i varietats botàniques dels gèneres següents: • Picea abies (= Picea excelsa) • Abies alba (= Abies pectinata) • Abies nordmanniana • Abies masjoani • Abies concolor • Abies nobilis • Abies pinsapo • Pseudotsuga menziesii (= Pseudotsuga douglasii) El",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 407; términos de control: nadal, agents, rurals, especies, arbre, picea, abies."
+    "evidence": "Coincidència literal en el anchor de la pàgina 407; términos de control: nadal, agents, rurals, especies, arbre, picea, abies.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 28,
@@ -222,7 +261,9 @@
     "label": "Guia d'estudi · pàgina 28",
     "anchor": "l rei (article 67). • En el capítol tercer es regula el Govern, com a òrgan superior col·legiat que dirigeix l’acció política i l’Administració de la Generalitat, i exerceix la funció executiva i la potestat regla- mentària. Està compost pel president de la Generalitat, el conseller primer o la c",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 28; términos de control: article, llei, drets, quin, organ, legiat, consultiu, assessorament."
+    "evidence": "Coincidència literal en el anchor de la pàgina 28; términos de control: article, llei, drets, quin, organ, legiat, consultiu, assessorament.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 29,
@@ -230,7 +271,9 @@
     "label": "Guia d'estudi · pàgina 187",
     "anchor": "s cinegèti- ques. kk. Falsejar les dades a la sol·licitud de la llicència de caça. ll. Caçar no tenint contractada i vigent l’assegurança obligatòria de responsabilitat civil de la persona caçadora. 3.5.2. Sancions D’acord amb la Llei 5/2020, del 29 d’abril, de mesures fiscals, financeres, adm",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 187; términos de control: decret, aprova, reglament, execucio, llei, caca, infraccio, administrativa."
+    "evidence": "Coincidència literal en el anchor de la pàgina 187; términos de control: decret, aprova, reglament, execucio, llei, caca, infraccio, administrativa.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 30,
@@ -238,7 +281,8 @@
     "label": "Guia d'estudi · pàgina 38",
     "anchor": "ó, la modificació, la supressió, l’agrupació, la divisió i el canvi de denominació de la secretaria general adjunta, de les secretaries sectorials i de les direccions generals s’acorden per un decret del Govern (article 11 de la Llei 13/1989). b. Conseller. Sense perjudici de les facultats que l",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 38; términos de control: llei, organitzacio, juridic, generalitat, segona, autoritat, departament, despres."
+    "evidence": "Coincidència literal en el anchor de la pàgina 38; términos de control: llei, organitzacio, juridic, generalitat, segona, autoritat, departament, despres.",
+    "status": "verified"
   },
   {
     "id": 31,
@@ -246,7 +290,9 @@
     "label": "Guia d'estudi · pàgina 263",
     "anchor": "ha al davant del nom determina la categoria de cadascuna de les espècies als efectes de valoració econòmica d’acord amb l’article 48 del Text Refós de la Llei de Protecció dels Animals: ESPÈCIES AMENAÇADES (Annex 1 Decret 172/2022) Espècies i subespècies “en perill d’extinció” a) Vertebrats M",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 263; términos de control: acord, decret, legislatiu, text, refos, llei, proteccio, animals."
+    "evidence": "Coincidència literal en el anchor de la pàgina 263; términos de control: acord, decret, legislatiu, text, refos, llei, proteccio, animals.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 32,
@@ -254,7 +300,9 @@
     "label": "Guia d'estudi · pàgina 172",
     "anchor": "r aquestes àrees privades de caça són, quan pertanyin a una sola persona titular, de 250 hectàrees, si l’objecte principal de l’aprofitament cinegè- tic és la caça menor, i de 500 hectàrees, si es tracta de caça major. Quan aquestes àrees privades de caça siguin constituïdes per terrenys de diver",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 172; términos de control: acord, llei, caca, superficie, minima, constituir, area, privada."
+    "evidence": "Coincidència literal en el anchor de la pàgina 172; términos de control: acord, llei, caca, superficie, minima, constituir, area, privada.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 33,
@@ -262,7 +310,8 @@
     "label": "Guia d'estudi · pàgina 337",
     "anchor": "tervenció, del Grup d’Ordre i del Grup d’Avaluació dels Incendis Forestals i dels Riscos Associats. 9.3.7. Centres i altres elements definits en el Pla INFOCAT • Centre de Comandament Avançat (CCA): aquest centre s’ubica en un lloc segur i proper a l’emergència i és des d’on es coordinen in situ",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 337; términos de control: emergencies, incendis, forestals, catalunya, infocat, estructura, grups, grup."
+    "evidence": "Coincidència literal en el anchor de la pàgina 337; términos de control: emergencies, incendis, forestals, catalunya, infocat, estructura, grups, grup.",
+    "status": "verified"
   },
   {
     "id": 34,
@@ -270,7 +319,9 @@
     "label": "Guia d'estudi · pàgina 228",
     "anchor": "i de mesures de protecció i de conservació de la fauna salvatge autòctona protegida, la Madrilla (Parac- hondrostoma miegii) passa a ser espècies protegida i, per tant, deixa de figurar com espècies pescable. 5.3.1.2. Espècies pescables Les espècies pescables són les que poden tenir un aprofita",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 228; términos de control: especie, protegida, especies, pescables, decret, cataleg, fauna, salvatge."
+    "evidence": "Coincidència literal en el anchor de la pàgina 228; términos de control: especie, protegida, especies, pescables, decret, cataleg, fauna, salvatge.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 35,
@@ -278,7 +329,9 @@
     "label": "Guia d'estudi · pàgina 419",
     "anchor": "rrestre. Els espais naturals protegits catalans que formen part de la Xarxa Natura 2000 ocupen un total d’1.062.371 ha, de les quals 977.230 ha són terrestres i 85.141 ha són marines. Actualment a Catalunya existeixen 117 espais Na- tura 2000, dels quals 115 estan declarats com a zones d’espe",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 419; términos de control: total, ocupen, espais, naturals, protegits, catalans, formen, part."
+    "evidence": "Coincidència literal en el anchor de la pàgina 419; términos de control: total, ocupen, espais, naturals, protegits, catalans, formen, part.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 36,
@@ -286,7 +339,9 @@
     "label": "Guia d'estudi · pàgina 464",
     "anchor": "vials. b) Circular fora dels límits horaris autorit- zats. c) La circulació en grup no organitzada, superant els límits establerts. 15.3.7.2. Infraccions greus a) Deteriorar, destruir, sostreure o retirar els elements de senyalització de la circulació motoritzada al medi natural. b) Circular",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 464; términos de control: llei, acces, medi, natural, circular, manera, organitzada, grup."
+    "evidence": "Coincidència literal en el anchor de la pàgina 464; términos de control: llei, acces, medi, natural, circular, manera, organitzada, grup.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 37,
@@ -294,7 +349,9 @@
     "label": "Guia d'estudi · pàgina 285",
     "anchor": "e 13 de juny, d’espais naturals, va crear la figura de les reserves naturals, parcials i integrals. Són reserves naturals els espais naturals d’extensió reduïda i d’interès científic considerable que són objecte d’aquesta declaració per aconse- guir de preservar íntegrament el conjunt d’ecosistem",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 285; términos de control: llei, espais, naturals, proteccio, reserva, natural, integral."
+    "evidence": "Coincidència literal en el anchor de la pàgina 285; términos de control: llei, espais, naturals, proteccio, reserva, natural, integral.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 38,
@@ -302,7 +359,8 @@
     "label": "Guia d'estudi · pàgina 345",
     "anchor": "resentin plans o projectes de noves urbanitzacions han d’incorporar al projecte el pla d’autoprotecció contra incendis corresponent, la previsió de xarxa d’hidrants i els estatuts reguladors de l’òrgan de gestió o de la junta, que, independentment del sistema d’actuació urbanística, han d’establi",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 345; términos de control: acord, normativa, proteccio, catalunya, autoproteccio, contra, incendis, forestals."
+    "evidence": "Coincidència literal en el anchor de la pàgina 345; términos de control: acord, normativa, proteccio, catalunya, autoproteccio, contra, incendis, forestals.",
+    "status": "verified"
   },
   {
     "id": 39,
@@ -310,7 +368,8 @@
     "label": "Guia d'estudi · pàgina 365",
     "anchor": "a persona promotora pot sol·licitar-ne la pròrroga com a màxim per la meitat del període inicial de la seva aprovació. La sol·licitud de pròrroga ha de ser valorada per l’òrgan competent. L’aprovació o denegació de la pròrroga ha de ser motivada i comunicada dins del termini de vigència. L’inici",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 365; términos de control: ordenacio, forestal, termini, comunicar, inici, aprofitaments, fusta, instrument."
+    "evidence": "Coincidència literal en el anchor de la pàgina 365; términos de control: ordenacio, forestal, termini, comunicar, inici, aprofitaments, fusta, instrument.",
+    "status": "verified"
   },
   {
     "id": 40,
@@ -318,7 +377,9 @@
     "label": "Guia d'estudi · pàgina 97",
     "anchor": "re, de denominació i determinació de l’àmbit de compe- tència dels departaments en què s’organitza el Govern i l’Administració de la Generalitat de Catalunya. • Decret 12/2023, de 24 de gener, de reestructuració del Departament d’Interior.. 1.3. Normativa bàsica reguladora del Cos d’Agents Rural",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 97; términos de control: departament, competencies, sobre, muntanya, decret, creacio, denominacio, determinacio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 97; términos de control: departament, competencies, sobre, muntanya, decret, creacio, denominacio, determinacio.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 41,
@@ -326,7 +387,9 @@
     "label": "Guia d'estudi · pàgina 375",
     "anchor": "its següents: a) Les que siguin essencials per a la protecció del sòl davant processos d’erosió. b) Les situades en capçaleres de conques hidrogràfiques i les altres que contribueixin deci- sivament a la regulació del règim hidrològic, incloent-hi les que siguin en els perímetres de protecció de",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 375; términos de control: forests, essencials, proteccio, contra, processos, erosio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 375; términos de control: forests, essencials, proteccio, contra, processos, erosio.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 42,
@@ -334,7 +397,9 @@
     "label": "Guia d'estudi · pàgina 227",
     "anchor": "23, estableix que cada zona de pesca controlada disposa d’una matrícula. Els dos primers dígits indiquen la conca hidrogràfica a la qual pertany. Els dos següents, separats per un guionet, indiquen el número de la zona de pesca controlada. Finalment, s’hi pot afegir la lletra A indicant que el tr",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 227; términos de control: matricula, zona, pesca, controlada, lletra, digits, tram, sense."
+    "evidence": "Coincidència literal en el anchor de la pàgina 227; términos de control: matricula, zona, pesca, controlada, lletra, digits, tram, sense.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 43,
@@ -342,7 +407,8 @@
     "label": "Guia d'estudi · pàgina 133",
     "anchor": "ndependentment de la denominació corporativa específica, s’han de limitar a efectuar les primeres diligències de prevenció, d’acord amb el que preveu la normativa reguladora de la policia judicial. Segons estableix la Llei d’enjudiciament criminal, les diligències de prevenció consisteixen a: —",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 133; términos de control: article, llei, enjudiciament, criminal, reial, decret, setembre, diligencies."
+    "evidence": "Coincidència literal en el anchor de la pàgina 133; términos de control: article, llei, enjudiciament, criminal, reial, decret, setembre, diligencies.",
+    "status": "verified"
   },
   {
     "id": 44,
@@ -350,7 +416,9 @@
     "label": "Guia d'estudi · pàgina 148",
     "anchor": "fereixi una peça de caça major o menor en terrenys on li sigui permès de caçar té dret a cobrar-la. Quan el predi aliè estigui tancat o sotmès a règim ci- negètic especial, necessita permís del titular de la finca, del titular de l’aprofitament o de la persona que els representi, els quals han d’",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 148; términos de control: llei, caca, peca, menor, terrenys, permes, cacar, sotmes."
+    "evidence": "Coincidència literal en el anchor de la pàgina 148; términos de control: llei, caca, peca, menor, terrenys, permes, cacar, sotmes.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 45,
@@ -358,7 +426,9 @@
     "label": "Guia d'estudi · pàgina 350",
     "anchor": "abocadors han de tenir una zona de seguretat de 10 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres. Els abo-",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 350; términos de control: acord, decret, estableixen, mesures, prevencio, incendis, forestals, tots."
+    "evidence": "Coincidència literal en el anchor de la pàgina 350; términos de control: acord, decret, estableixen, mesures, prevencio, incendis, forestals, tots.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 46,
@@ -366,7 +436,9 @@
     "label": "Guia d'estudi · pàgina 406",
     "anchor": "ent l’entorn de manera que es pro- voquin danys als exemplars d’oliveres. b) Arrencar o trasplantar les oliveres o els oliverars protegits, i també tenir exemplars arren- cats i comerciar o fer transaccions amb aquests. 2. Són infraccions administratives greus: a) Instal·lar plataformes, object",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 406; términos de control: llei, proteccio, conservacio, oliveres, oliverars, monumentals, infraccions, administratives."
+    "evidence": "Coincidència literal en el anchor de la pàgina 406; términos de control: llei, proteccio, conservacio, oliveres, oliverars, monumentals, infraccions, administratives.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 47,
@@ -374,7 +446,8 @@
     "label": "Guia d'estudi · pàgina 568",
     "anchor": "es d’acompanyament de vehicles o subministraments que es considerin bàsics. — Dirigir i organitzar, si cal, l’evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones. — Coordinar les seves actuacions amb els altres grups a través del CCA. — Exercir les funcio",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 568; términos de control: grup, dirigir, organitzar, evacuacio, poblacio, qualsevol, altra, impliqui."
+    "evidence": "Coincidència literal en el anchor de la pàgina 568; términos de control: grup, dirigir, organitzar, evacuacio, poblacio, qualsevol, altra, impliqui.",
+    "status": "verified"
   },
   {
     "id": 48,
@@ -382,7 +455,8 @@
     "label": "Guia d'estudi · pàgina 168",
     "anchor": "ració entre cartells contigus excedeixi els 100 metres. Quan intervinguin circumstàncies topogràfiques o orogràfiques especials, el departament competent en matèria d’activitats cinegètiques, a petició de part interessada, pot autoritzar la col·locació de cartells la separació dels quals no s’aju",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 168; términos de control: llei, caca, distancia, cartells, indicadors, contigus, regim, cinegetic."
+    "evidence": "Coincidència literal en el anchor de la pàgina 168; términos de control: llei, caca, distancia, cartells, indicadors, contigus, regim, cinegetic.",
+    "status": "verified"
   },
   {
     "id": 49,
@@ -390,7 +464,8 @@
     "label": "Guia d'estudi · pàgina 603",
     "anchor": "n la posició d’un altre punt homòleg sobre una superfície plana. La projecció universal transversa de Mercator (UTM) és un sistema de projecció molt utilitzat, que conserva els angles (tall paral·lels/meridians). S’hi fa una projecció cilíndrica amb l’eix paral·lel a l’equador. Té poca deformaci",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 603; términos de control: informacio, sobre, sistemes, projeccio, caracteristica, universal, transversa, mercator."
+    "evidence": "Coincidència literal en el anchor de la pàgina 603; términos de control: informacio, sobre, sistemes, projeccio, caracteristica, universal, transversa, mercator.",
+    "status": "verified"
   },
   {
     "id": 50,
@@ -398,7 +473,8 @@
     "label": "Guia d'estudi · pàgina 470",
     "anchor": "ls d’interès local correspon al ple de l’ajuntament, en els municipis de més de cinc mil habitants, i al ple del consell comarcal, en els municipis de fins a cinc mil habitants. La declaració s’ha de dur a terme amb la tramitació prèvia de l’expedient administratiu corresponent, en el qual ha de",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 470; términos de control: competencia, declarar, cultural, interes, local, municipis, habitants, consell."
+    "evidence": "Coincidència literal en el anchor de la pàgina 470; términos de control: competencia, declarar, cultural, interes, local, municipis, habitants, consell.",
+    "status": "verified"
   },
   {
     "id": 51,
@@ -406,7 +482,8 @@
     "label": "Guia d'estudi · pàgina 508",
     "anchor": "n en el seu àmbit territorial. Queden exclosos de l’aplicació d’aquesta Llei els residus radioactius, els residus resultants de la prospecció, l’extracció, el tractament i l’emmagatzematge de recursos minerals i de l’explotació de pedreres, els residus d’explotacions agrícoles i ramaderes que no",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 508; términos de control: decret, legislatiu, residus, aplicacio, llei, catalana, radioactius, aigues."
+    "evidence": "Coincidència literal en el anchor de la pàgina 508; términos de control: decret, legislatiu, residus, aplicacio, llei, catalana, radioactius, aigues.",
+    "status": "verified"
   },
   {
     "id": 52,
@@ -414,7 +491,9 @@
     "label": "Guia d'estudi · pàgina 337",
     "anchor": "da i de les característiques de l’emergència, es pot esta- blir més d’un CCA. La persona coordinadora del Grup d’Intervenció (màxim comandament dels Bombers present a l’incendi, de manera habitual) és també qui coordina el CCA i les actuacions de tots els altres grups al lloc de l’emergència. •",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 337; términos de control: coordina, centre, comandament, avancat, territorial, proteccio, civil, catalunya."
+    "evidence": "Coincidència literal en el anchor de la pàgina 337; términos de control: coordina, centre, comandament, avancat, territorial, proteccio, civil, catalunya.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 53,
@@ -422,7 +501,8 @@
     "label": "Guia d'estudi · pàgina 407",
     "anchor": "adal es classifiquen en dues úniques categories: • Categoria 1a: integrada per arbres de conicitat compresa entre el 50% i el 60%, abundància de brancatge i fullatge i color propi de l’espècie. No poden tenir cap dels defectes assenyalats a l’article 3 de la mateixa Ordre de 2 de juliol de 1990.",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 407; términos de control: arbre, nadal, categoria, conicitat, defectes."
+    "evidence": "Coincidència literal en el anchor de la pàgina 407; términos de control: arbre, nadal, categoria, conicitat, defectes.",
+    "status": "verified"
   },
   {
     "id": 54,
@@ -430,7 +510,9 @@
     "label": "Guia d'estudi · pàgina 330",
     "anchor": "tanya de les comarques de l’Alta Ribagorça, l’Alt Empordà, l’Alt Urgell, el Berguedà, la Cerdanya, la Garrotxa, el Pallars Jussà, el Pallars Sobirà, el Ripollès, el Solsonès i Era Val d’Aran. • El període hàbil establert per al seva realització serà entre l’1 d’octubre i el 30 d’abril, prorroga-",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 330; términos de control: ordre, juny, sobre, cremes, controlades, zones, alta, muntanya."
+    "evidence": "Coincidència literal en el anchor de la pàgina 330; términos de control: ordre, juny, sobre, cremes, controlades, zones, alta, muntanya.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 55,
@@ -438,7 +520,9 @@
     "label": "Guia d'estudi · pàgina 484",
     "anchor": "d’obres i/o el requeriment de legalització incoats en un procediment de protecció de la legalitat urbanística amb relació als actes d’edificació o d’ús del sòl i del subsol fets sense un títol administratiu habilitador (llicència o comuni- cació) o bé incomplint-los, i no s’hagi sol·licitat el t",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 484; términos de control: decret, aprova, reglament, sobre, proteccio, legalitat, urbanistica, responsabilitat."
+    "evidence": "Coincidència literal en el anchor de la pàgina 484; términos de control: decret, aprova, reglament, sobre, proteccio, legalitat, urbanistica, responsabilitat.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 56,
@@ -446,7 +530,9 @@
     "label": "Guia d'estudi · pàgina 328",
     "anchor": "de maig, pel qual s’estableixen mesures de prevenció d’incendis forestals en les àrees d’influència de carreteres Vegeu el tema 10 de la present guia d’estudi. 9.1.8. Decret 268/1996, de 23 de juliol, pel qual s’estableixen mesures de tallada pe- riòdica i selectiva de vegetació en la zona d’inf",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 328; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, arees, influencia."
+    "evidence": "Coincidència literal en el anchor de la pàgina 328; términos de control: decret, estableixen, mesures, prevencio, incendis, forestals, arees, influencia.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 57,
@@ -454,7 +540,8 @@
     "label": "Guia d'estudi · pàgina 348",
     "anchor": "diferents fases i el neutre d’un circuit, recoberts amb una funda protectora aïllant. — Traça: línia trencada que uneix els punts mitjans de les bases dels suports d’una línia. — Corredor: zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels cond",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 348; términos de control: corredor, linies, electriques, decret, estableixen, mesures, tallada, periodica."
+    "evidence": "Coincidència literal en el anchor de la pàgina 348; términos de control: corredor, linies, electriques, decret, estableixen, mesures, tallada, periodica.",
+    "status": "verified"
   },
   {
     "id": 58,
@@ -462,7 +549,8 @@
     "label": "Guia d'estudi · pàgina 302",
     "anchor": "ionada • Ordre de 16 de juliol de 1990, per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia. • Ordre de 3 d’octubre de 1990, per la qual es regula la pràctica de la falconeria. • Resolució MAB/3275/2002, de 28 d’octubre, per la qual es disp",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 302; términos de control: ordre, juliol, regulen, registre, tallers, taxidermistes, questions, relatives."
+    "evidence": "Coincidència literal en el anchor de la pàgina 302; términos de control: ordre, juliol, regulen, registre, tallers, taxidermistes, questions, relatives.",
+    "status": "verified"
   },
   {
     "id": 59,
@@ -470,7 +558,8 @@
     "label": "Guia d'estudi · pàgina 118",
     "anchor": "d’Agents Rurals tenen dret a una revisió mèdica anual, en la qual cal tenir en compte l’especialitat i la problemàtica de les condicions de treball del col·lectiu.",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 118; términos de control: acord, article, reglament, agents, rurals, requisit, area, especialitzacio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 118; términos de control: acord, article, reglament, agents, rurals, requisit, area, especialitzacio.",
+    "status": "verified"
   },
   {
     "id": 60,
@@ -478,7 +567,9 @@
     "label": "Guia d'estudi · pàgina 495",
     "anchor": "rius, dels llacs, de les llacunes o dels embassaments on no fos prohibit expressament el bany, no caldrà cap tipus de declaració responsable per a l’ús de mitjans de flotació que, per la seva mida i característiques, puguin ser considerats complementaris del bany. Les declaracions responsables p",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 495; términos de control: domini, public, hidraulic, quin, organisme, responsable, classificacio, llacs."
+    "evidence": "Coincidència literal en el anchor de la pàgina 495; términos de control: domini, public, hidraulic, quin, organisme, responsable, classificacio, llacs.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 61,
@@ -486,7 +577,8 @@
     "label": "Guia d'estudi · pàgina 318",
     "anchor": "al decret, poden continuar sent mantinguts pels seus propietaris, localitzats en recintes enjardinats, amb límits definits, i sempre que els exemplars no es propaguin fora d’aquests límits. En aquest cas, els posseïdors han d’adoptar mesures de prevenció adequades per evitar la propagació d’aquest",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 318; términos de control: reial, decret, regula, cataleg, espanyol, especies, exotiques, invasores."
+    "evidence": "Coincidència literal en el anchor de la pàgina 318; términos de control: reial, decret, regula, cataleg, espanyol, especies, exotiques, invasores.",
+    "status": "verified"
   },
   {
     "id": 62,
@@ -494,7 +586,9 @@
     "label": "Guia d'estudi · pàgina 224",
     "anchor": "s’han d’establir per reglament. 5.1.15. Altres regulacions 5.1.15.1. Prohibició d’ús de soles de feltre Per evitar la propagació d’espècies exòtiques com el musclo zebrat (Dreissena polymorpha), l’alga moc (Didymosphenia geminata), la cloïssa asiàtica (Corbicula fluminea) o la nàiada asiàtica (S",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 224; términos de control: acord, article, pesca, aigues, continentals, catalunya, evitar, propagacio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 224; términos de control: acord, article, pesca, aigues, continentals, catalunya, evitar, propagacio.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 63,
@@ -502,7 +596,8 @@
     "label": "Guia d'estudi · pàgina 121",
     "anchor": ", especialment les disposicions sobre els drets fonamentals i les llibertats públiques. Faltes greus Són faltes greus, a més de les tipificades per la legislació general de Catalunya en matèria de funció pública, les següents: a) Incórrer en actes i conductes que atemptin contra la dignitat del",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 121; términos de control: agents, rurals, sancions, faltes, molt, greus, conseller, consellera."
+    "evidence": "Coincidència literal en el anchor de la pàgina 121; términos de control: agents, rurals, sancions, faltes, molt, greus, conseller, consellera.",
+    "status": "verified"
   },
   {
     "id": 64,
@@ -510,7 +605,9 @@
     "label": "Guia d'estudi · pàgina 545",
     "anchor": "ió administrativa de l’autoritat minera. A Catalunya, l’autoritat minera compe- tent per expedir aquesta autorització és el departament competent en matèria de mines (Departament d’Empresa i Treball). La Llei 20/2009 estableix de manera expressa que les activitats extractives s’han de sotmetre al",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 545; términos de control: departament, competent, expedir, autoritzacio, administrativa, aprofitament, recursos, minerals."
+    "evidence": "Coincidència literal en el anchor de la pàgina 545; términos de control: departament, competent, expedir, autoritzacio, administrativa, aprofitament, recursos, minerals.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 65,
@@ -518,7 +615,8 @@
     "label": "Guia d'estudi · pàgina 590",
     "anchor": "travessen pertanyen al vessant mediterrani. Aquesta afirmació, però, té una excepció: la Garona, que neix a la Vall d’Aran, i que acaba desguassant al vessant atlàntic. La xarxa hidrogràfica catalana és integrada per dues conques hidrogràfiques importants, la de l’Ebre (gestionada per la Confede",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 590; términos de control: diferents, xarxes, hidrografiques, catalunya, sobre, garona, xarxa, atlantica."
+    "evidence": "Coincidència literal en el anchor de la pàgina 590; términos de control: diferents, xarxes, hidrografiques, catalunya, sobre, garona, xarxa, atlantica.",
+    "status": "verified"
   },
   {
     "id": 66,
@@ -526,7 +624,9 @@
     "label": "Guia d'estudi · pàgina 512",
     "anchor": "et estatal. 18.1.10. Gestió agrícola dels efluents produïts en cellers i almàsseres Les vinasses i les aigües del processament de les olives ja no es consideren residus. El celler i/o l’al- màssera té l’obligació de presentar una comunicació prèvia i anotar en un registre l’aplicació al sòl de l",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 512; términos de control: acord, decret, gestio, agricola, efluents, produits, cellers, almasseres."
+    "evidence": "Coincidència literal en el anchor de la pàgina 512; términos de control: acord, decret, gestio, agricola, efluents, produits, cellers, almasseres.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 67,
@@ -534,7 +634,8 @@
     "label": "Guia d'estudi · pàgina 547",
     "anchor": "Treball), caldrà una autorització de l’autoritat hidràulica competent (l’ACA, en conques internes, i la CHE, a la conca de l’Ebre). El seguiment i el control d’aquestes activitats extractives continuarà essent competència de la inspecció minera del departament competent en matèria de mines (Depar",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 547; términos de control: llei, aigues, reglament, organisme, autoritat, hidraulica, competent, activitats."
+    "evidence": "Coincidència literal en el anchor de la pàgina 547; términos de control: llei, aigues, reglament, organisme, autoritat, hidraulica, competent, activitats.",
+    "status": "verified"
   },
   {
     "id": 68,
@@ -542,7 +643,9 @@
     "label": "Guia d'estudi · pàgina 502",
     "anchor": "uè es refereix el text refós de la Llei d’aigües, en els supòsits en què no donen lloc a caducitat o revocació d’aquestes. c) L’execució sense l’autorització administrativa deguda o sense la presentació de la corres- ponent declaració responsable d’obres, treballs, sembres o plantacions a les vie",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 502; términos de control: reial, decret, reglament, domini, public, hidraulic, incompliment, condicions."
+    "evidence": "Coincidència literal en el anchor de la pàgina 502; términos de control: reial, decret, reglament, domini, public, hidraulic, incompliment, condicions.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 69,
@@ -550,7 +653,9 @@
     "label": "Guia d'estudi · pàgina 604",
     "anchor": "Utilitza la lletra C (de Catalunya) per a les carreteres a càrrec de la Generalitat i dos dígits: • El primer dígit classifica les carreteres en 6 tipus segons la direcció dominant i la seva situ- ació: - 1 sud - nord - 2 oest - est - 3 sud-oest - nord-est (paral·leles a la costa) - 4 sud-est",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 604; términos de control: carreteres, catalunya, primer, digit, carretera, direccio, dominant, oest."
+    "evidence": "Coincidència literal en el anchor de la pàgina 604; términos de control: carreteres, catalunya, primer, digit, carretera, direccio, dominant, oest.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 70,
@@ -558,7 +663,9 @@
     "label": "Guia d'estudi · pàgina 520",
     "anchor": "ra en una obra de construcció o demolició. • Residu inert: el residu no perillós que no experimenta transformacions físiques, químiques o biològiques significatives, no és soluble ni combustible, ni reacciona físicament ni quími- cament ni de cap altra manera, no és biodegradable, no afecta nega",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 520; términos de control: residu, inert, decret, legislatiu, aprova, text, refos, llei."
+    "evidence": "Coincidència literal en el anchor de la pàgina 520; términos de control: residu, inert, decret, legislatiu, aprova, text, refos, llei.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 71,
@@ -566,7 +673,8 @@
     "label": "Guia d'estudi · pàgina 561",
     "anchor": "na fuita tòxica, la vulnerabilitat d’un ecosistema davant d’un incendi forestal, etc. • Simulacre: consisteix en l’alerta programada del personal i dels mitjans adscrits al Pla. Es planteja una situació inclosa en l’àmbit d’actuació del Pla, i els destinataris del simulacre han d’executar les ac",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 561; términos de control: defineix, alerta, programada, personal, mitjans, adscrits, planteja, situacio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 561; términos de control: defineix, alerta, programada, personal, mitjans, adscrits, planteja, situacio.",
+    "status": "verified"
   },
   {
     "id": 72,
@@ -574,7 +682,9 @@
     "label": "Guia d'estudi · pàgina 318",
     "anchor": "ormar sobre aquesta possessió les autoritats competents. Fins a l’1 de gener de 2022 es podia declarar la tinença d’espècies invasores sempre que s’hagin ad- quirit amb anterioritat a la seva incorporació en el Catàleg, o sigui, abans del 2 d’agost de 2013 —per a les tortugues de Florida (Trache",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 318; términos de control: acord, reial, decret, especies, exotiques, invasores, regula, cataleg."
+    "evidence": "Coincidència literal en el anchor de la pàgina 318; términos de control: acord, reial, decret, especies, exotiques, invasores, regula, cataleg.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 73,
@@ -582,7 +692,9 @@
     "label": "Guia d'estudi · pàgina 411",
     "anchor": "biodiversitat. 13.1.2.1. Inventari espanyol del patrimoni natural i de la biodiversitat Creat per la Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, l’Inventari espanyol del patrimoni natural i de la biodiversitat és desplegat pel Reial decret 556/2011, de 20",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 411; términos de control: habitats, estar, cataleg, espanyol, perill, desaparicio, creat, llei."
+    "evidence": "Coincidència literal en el anchor de la pàgina 411; términos de control: habitats, estar, cataleg, espanyol, perill, desaparicio, creat, llei.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 74,
@@ -590,7 +702,9 @@
     "label": "Guia d'estudi · pàgina 422",
     "anchor": "rcialització dels procediments per a la captura o la mort d’animals i modes de transport prohibits per la Unió Europea, que s’enumeren a les lletres a i b de l’annex VII de la Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, respectivament. Sempre que no hi h",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 422; términos de control: acord, relacio, procediments, annex, llei, patrimoni, natural, biodiversitat."
+    "evidence": "Coincidència literal en el anchor de la pàgina 422; términos de control: acord, relacio, procediments, annex, llei, patrimoni, natural, biodiversitat.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 75,
@@ -598,7 +712,8 @@
     "label": "Guia d'estudi · pàgina 456",
     "anchor": "ones de caça controlada caldrà una autorització prèvia per a la realització d’escalada, espeleologia, vol i descens per l’aire i aterratge d’ultralleugers, parapent, ala delta i altres aparells, tripulats o no, i la navegació amb embarcacions o altres aparells nàutics, bicicleta tot terreny i",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 456; términos de control: decret, regulen, activitats, fotografiques, cientifiques, esportives, afectar, especies."
+    "evidence": "Coincidència literal en el anchor de la pàgina 456; términos de control: decret, regulen, activitats, fotografiques, cientifiques, esportives, afectar, especies.",
+    "status": "verified"
   },
   {
     "id": 76,
@@ -606,7 +721,8 @@
     "label": "Guia d'estudi · pàgina 435",
     "anchor": "Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals Són reserves naturals els e",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 435; términos de control: espais, naturals, paratges, interes, nacional, parc, natural, creus."
+    "evidence": "Coincidència literal en el anchor de la pàgina 435; términos de control: espais, naturals, paratges, interes, nacional, parc, natural, creus.",
+    "status": "verified"
   },
   {
     "id": 77,
@@ -614,7 +730,8 @@
     "label": "Guia d'estudi · pàgina 534",
     "anchor": "t màxima de nitrogen que procedeixi de les dejeccions ramaderes i d’altres fertilitzants orgànics a aplicar anualment és la que figura a l’annex 12 del Decret 153/2019. El càlcul del nitrogen aportat per les dejeccions ramaderes s’ha d’efectuar d’acord amb els criteris establerts a l’annex 14 del",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 534; términos de control: decret, quantitat, maxima, nitrogen, procedent, dejeccions, ramaderes, fertilitzants."
+    "evidence": "Coincidència literal en el anchor de la pàgina 534; términos de control: decret, quantitat, maxima, nitrogen, procedent, dejeccions, ramaderes, fertilitzants.",
+    "status": "verified"
   },
   {
     "id": 78,
@@ -622,7 +739,9 @@
     "label": "Guia d'estudi · pàgina 547",
     "anchor": "t (l’ACA, en conques internes, i la CHE, a la conca de l’Ebre). • Extraccions que tenen exclusivitat d’un tram del riu (ús privatiu) Les extraccions d’àrids en DPH amb exclusivitat d’un tram de riu (art. 136 de l’RD 849/1986, d’11 d’abril) requereixen una concessió administrativa. El promotor de",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 547; términos de control: reglament, domini, public, hidraulic, termini, maxim, concessions, extraccio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 547; términos de control: reglament, domini, public, hidraulic, termini, maxim, concessions, extraccio.",
+    "status": "unmapped",
+    "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
   },
   {
     "id": 79,
@@ -630,7 +749,8 @@
     "label": "Guia d'estudi · pàgina 463",
     "anchor": "ció impossible o difícil. 15.3.6.4. Retirada de material i reparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 463; términos de control: agents, rurals, competicio, circulacio, motoritzada, interes, natural, termini."
+    "evidence": "Coincidència literal en el anchor de la pàgina 463; términos de control: agents, rurals, competicio, circulacio, motoritzada, interes, natural, termini.",
+    "status": "verified"
   },
   {
     "id": 80,
@@ -638,6 +758,7 @@
     "label": "Guia d'estudi · pàgina 426",
     "anchor": ", l’òrgan competent de la comunitat autònoma podrà reduir les distàncies anteriors. Els salvaocells o senyalitzadors seran de la mida mínima següent: Espirals: amb 30 cm de diàmetre × 1 metre de longitud. De 2 tires en X: de 5 × 35 cm. Es pot utilitzar un altre tipus de senyalitzadors, sempre q",
     "method": "literal-match",
-    "evidence": "Coincidència literal en el anchor de la pàgina 426; términos de control: reial, decret, mesures, proteccio, avifauna, contra, lisio, electrocucio."
+    "evidence": "Coincidència literal en el anchor de la pàgina 426; términos de control: reial, decret, mesures, proteccio, avifauna, contra, lisio, electrocucio.",
+    "status": "verified"
   }
 ]

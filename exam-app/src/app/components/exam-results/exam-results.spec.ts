@@ -130,6 +130,29 @@ describe('ExamResults', () => {
     expect(jumped).toEqual([{ document: 'study', page: 102 }]);
   });
 
+  it('no publica ni navega a la guía cuando la referencia está bloqueada', () => {
+    const questions = [makeQuestion({
+      id: 1,
+      studyReference: {
+        status: 'unmapped',
+        page: 0,
+        label: 'No mapeada',
+        reason: 'Anchor no localizado en la página declarada',
+      },
+    })];
+    fixture.componentRef.setInput('questions', questions);
+    fixture.componentRef.setInput('serverResult', gradeExam(questions, new Map([[1, 0]])));
+    fixture.detectChanges();
+    const goToStudyPage = vi.spyOn(pdfNavigation, 'goToStudyPage');
+
+    expect(element().querySelector('[data-testid="result-study-link"]')).toBeNull();
+    expect(element().querySelector('[data-testid="result-study-link-blocked"]')).not.toBeNull();
+    fixture.componentInstance.openStudyReference(
+      fixture.componentInstance.visibleQuestions()[0],
+    );
+    expect(goToStudyPage).not.toHaveBeenCalled();
+  });
+
   it('mantiene el enlace histórico al cuadernillo del cuestionario', () => {
     const goToQuestionnairePage = vi.spyOn(pdfNavigation, 'goToQuestionnairePage');
     const open = vi.spyOn(window, 'open').mockReturnValue(null);

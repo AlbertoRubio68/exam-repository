@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   parseCorrections,
   parseQuestions,
+  toExam,
   validateExam,
 } from "./official-exam-extraction.mjs";
 
@@ -63,6 +64,34 @@ describe("official exam extraction", () => {
       [3, { letter: "B", annulled: false, page: 2 }],
       [49, { letter: "C", annulled: true, page: 3 }],
     ]));
+  });
+
+  it("no publica un anchor cuando la referencia está bloqueada", () => {
+    const exam = toExam({
+      examId: "exam-1",
+      title: "Examen",
+      pdfUrl: "documents/exam-1.pdf",
+      questions: [{ id: 1, page: 3, question: "Q", options: ["A", "B", "C", "D"] }],
+      answers: new Map([[1, { letter: "A", annulled: false, page: 2 }]]),
+      references: new Map([[
+        1,
+        {
+          id: 1,
+          status: "unmapped",
+          page: 316,
+          label: "Guía · página 316",
+          anchor: "anchor no localizado",
+          reason: "Revisión editorial pendiente",
+        },
+      ]]),
+    });
+
+    assert.deepEqual(exam.questions[0].studyReference, {
+      status: "unmapped",
+      page: 0,
+      label: "No mapeada · revisión editorial pendiente",
+      reason: "Revisión editorial pendiente",
+    });
   });
 
   it("rechaza conteo, opciones y respuesta fuera de rango", () => {

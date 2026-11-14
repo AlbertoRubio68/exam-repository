@@ -8,6 +8,7 @@
 import { readdir, readFile, stat } from "node:fs/promises";
 import { dirname, isAbsolute, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { verifyStudyReferences } from "./study-reference-validation.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_SOURCE_ROOT = join(ROOT, "content-source");
@@ -121,6 +122,10 @@ if (
   } else {
     try {
       await verifyBundle({ bundleRoot });
+      const studyReferences = await verifyStudyReferences();
+      console.log(
+        `OK: ${studyReferences.summary.verified} referencias verificadas y ${studyReferences.summary.unmapped} bloqueadas`,
+      );
       console.log(
         `OK: el build no contiene preguntas ni respuestas completas (${resolve(bundleRoot)})`,
       );

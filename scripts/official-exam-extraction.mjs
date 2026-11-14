@@ -193,14 +193,24 @@ export function toExam({ examId, title, pdfUrl, questions, answers, references, 
         label: `Qüestionari Model A · pregunta ${question.id} · pàgina ${question.page}`,
       },
       ...(reference
-        ? {
-            studyReference: {
-              page: reference.page,
-              label: reference.label,
-              anchor: reference.anchor,
-              ...(reference.needsReview ? { needsReview: true } : {}),
-            },
-          }
+        ? reference.status === "unmapped"
+          ? {
+              studyReference: {
+                status: "unmapped",
+                page: 0,
+                label: "No mapeada · revisión editorial pendiente",
+                reason: reference.reason ?? "Revisión editorial pendiente",
+              },
+            }
+          : {
+              studyReference: {
+                status: "verified",
+                page: reference.page,
+                label: reference.label,
+                anchor: reference.anchor,
+                ...(reference.needsReview ? { needsReview: true } : {}),
+              },
+            }
         : {}),
       explanation: annulled
         ? "Pregunta anul·lada segons la plantilla oficial de correcció Model A: no puntua."

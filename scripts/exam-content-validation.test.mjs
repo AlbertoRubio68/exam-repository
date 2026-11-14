@@ -61,6 +61,35 @@ describe("exam content validation", () => {
     );
   });
 
+  it("acepta una pregunta explícitamente bloqueada sin referencia trazable", () => {
+    assert.doesNotThrow(() => validateExamConfig(exam({
+      questions: [{
+        ...exam().questions[0],
+        studyReference: {
+          status: "unmapped",
+          page: 0,
+          label: "No mapeada",
+          reason: "Anchor no localizado en la página declarada",
+        },
+      }],
+    }), item()));
+  });
+
+  it("rechaza una pregunta bloqueada que conserve un anchor publicable", () => {
+    assert.throws(() => validateExamConfig(exam({
+      questions: [{
+        ...exam().questions[0],
+        studyReference: {
+          status: "unmapped",
+          page: 0,
+          label: "No mapeada",
+          anchor: "texto que no debe publicarse",
+          reason: "Anchor no localizado",
+        },
+      }],
+    }), item()), /bloqueada.*anchor|anchor.*bloqueada/i);
+  });
+
   it("acepta un examen completo con respuesta nula anulada", () => {
     assert.doesNotThrow(() => validateExamConfig(exam({
       questions: [{ ...exam().questions[0], correctAnswer: null, annulled: true }],
@@ -72,6 +101,26 @@ describe("exam content validation", () => {
       () => validateExamConfig(exam({ pdfUrl: "content-source/documents/exam-1.pdf" }), item()),
       /pdfUrl.*canónica/i,
     );
+  });
+
+  it("valida estructuralmente los tres JSON Model A desde el catálogo", async () => {
+    const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+    const sourceRoot = join(root, "content-source");
+    const catalog = JSON.parse(
+      await readFile(join(sourceRoot, "data/exam-catalog.json"), "utf8"),
+    );
+    const officialIds = new Set([
+      "agents-rurals-01-20-model-a",
+      "agents-rurals-04-22-model-a",
+      "agents-rurals-01-24-model-a",
+    ]);
+    const official = catalog.filter((item) => officialIds.has(item.id));
+
+    assert.deepEqual(official.map((item) => item.questionCount), [80, 80, 80]);
+    for (const item of official) {
+      const exam = await validateCatalogItem(item, sourceRoot);
+      assert.doesNotThrow(() => validateExamConfig(exam, item));
+    }
   });
 
   it("preserva las unidades oficiales y las rutas canónicas de los tres Model A", async () => {
@@ -111,7 +160,7 @@ describe("exam content validation", () => {
     assert.equal(
       exams.flatMap((current) => current.questions)
         .filter((question) => question.studyReference?.needsReview === true).length,
-      7,
+      6,
     );
     assert.deepEqual(
       exams.map((current) => current.pdfUrl),
