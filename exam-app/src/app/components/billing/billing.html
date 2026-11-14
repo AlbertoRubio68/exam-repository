@@ -31,7 +31,7 @@
         <mat-card-subtitle>Subscripció mensual · Stripe Test</mat-card-subtitle>
       </mat-card-header>
       <mat-card-content>
-        <p class="price" aria-label="Preu del pla">{{ product.price }}</p>
+        <p class="price" [attr.aria-label]="'Preu del pla: ' + product.price">{{ product.price }}</p>
         <p>Una única subscripció per preparar-te amb tranquil·litat.</p>
         <ul class="benefits" aria-label="Beneficis del pla">
           @for (benefit of product.benefits; track benefit) {

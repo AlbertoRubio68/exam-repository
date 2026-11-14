@@ -10,7 +10,7 @@ import { BillingService } from '../../services/billing.service';
 const BILLING_PRODUCT = {
   code: 'premium',
   name: 'Pla Premium',
-  price: '9,99 € / mes',
+  price: '30,00 € / mes',
   benefits: [
     'Accés als exàmens premium disponibles',
     'Progrés i intents associats al teu compte',
