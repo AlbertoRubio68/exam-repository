@@ -11,6 +11,7 @@ function buildClient() {
     functions: {
       invoke: vi.fn(),
     },
+    from: vi.fn(),
   } as unknown as SupabaseClient;
 }
 
@@ -23,12 +24,16 @@ function buildAuthService(authenticated = true) {
 
 describe('BillingService', () => {
   let service: BillingService;
-  let client: SupabaseClient & { functions: { invoke: ReturnType<typeof vi.fn> } };
+  let client: SupabaseClient & {
+    functions: { invoke: ReturnType<typeof vi.fn> };
+    from: ReturnType<typeof vi.fn>;
+  };
   let auth: AuthService;
 
   beforeEach(() => {
     client = buildClient() as SupabaseClient & {
       functions: { invoke: ReturnType<typeof vi.fn> };
+      from: ReturnType<typeof vi.fn>;
     };
     auth = buildAuthService();
     TestBed.configureTestingModule({
@@ -42,6 +47,45 @@ describe('BillingService', () => {
 
   afterEach(() => {
     TestBed.resetTestingModule();
+  });
+
+  it('carga los entitlements activos del usuario y adapta sus nombres de columna', async () => {
+    const query = {
+      select: vi.fn(),
+      lte: vi.fn(),
+      or: vi.fn(),
+      order: vi.fn(),
+    };
+    query.select.mockReturnValue(query);
+    query.lte.mockReturnValue(query);
+    query.or.mockReturnValue(query);
+    query.order.mockResolvedValue({
+      data: [
+        {
+          id: 'entitlement-1',
+          exam_id: 'premium',
+          source: 'subscription',
+          valid_from: '2026-11-01T00:00:00.000Z',
+          valid_until: null,
+        },
+      ],
+      error: null,
+    });
+    client.from.mockReturnValue(query);
+
+    await expect(service.loadActiveEntitlements()).resolves.toEqual([
+      {
+        id: 'entitlement-1',
+        examId: 'premium',
+        source: 'subscription',
+        validFrom: '2026-11-01T00:00:00.000Z',
+        validUntil: null,
+      },
+    ]);
+    expect(client.from).toHaveBeenCalledWith('entitlements');
+    expect(query.select).toHaveBeenCalledWith('id,exam_id,source,valid_from,valid_until');
+    expect(query.lte).toHaveBeenCalledWith('valid_from', expect.any(String));
+    expect(query.or).toHaveBeenCalledWith(expect.stringContaining('valid_until.is.null'));
   });
 
   it('inicia Checkout con el código de producto y devuelve su URL', async () => {
