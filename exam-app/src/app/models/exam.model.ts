@@ -35,6 +35,22 @@ export interface StudyReference {
   needsReview?: boolean;
 }
 
+/** Procedencia del origen oficial que alimenta un banco por tema. */
+export interface QuestionProvenance {
+  examId: string;
+  questionId: number;
+}
+
+/** Evidencia documental usada para clasificar una pregunta por tema. */
+export interface TopicReference extends QuestionProvenance {
+  source: string;
+  document: string;
+  page: number;
+  label: string;
+  heading: string;
+  status: 'verified' | 'unmapped';
+}
+
 /** Pregunta de tipo test con una única respuesta correcta. */
 export interface ExamQuestion {
   /** Identificador de la pregunta. Único dentro del examen. */
@@ -56,6 +72,10 @@ export interface ExamQuestion {
   explanation: string;
   /** `true` si la plantilla oficial de corrección anula la pregunta (no puntúa). */
   annulled?: boolean;
+  /** Orígenes oficiales conservados al deduplicar preguntas entre convocatorias. */
+  provenance?: QuestionProvenance[];
+  /** Encabezado y página que justifican la clasificación curricular. */
+  topicReferences?: TopicReference[];
 }
 
 /** Configuración completa de un examen. */

@@ -1,0 +1,193 @@
+{
+  "generatedFrom": "content-source/documents/guia-estudi-agentrural.pdf headers + content-source/references/*-study-references.json page",
+  "sourceExams": [
+    "agents-rurals-01-20-model-a",
+    "agents-rurals-04-22-model-a",
+    "agents-rurals-01-24-model-a"
+  ],
+  "totals": {
+    "sourceQuestions": 240,
+    "classified": 240,
+    "excluded": 0,
+    "duplicates": 1,
+    "added": 239
+  },
+  "byTopic": {
+    "tema-especific-1": {
+      "sourceQuestions": 15,
+      "classified": 15,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 15
+    },
+    "tema-especific-10": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 1,
+      "added": 9
+    },
+    "tema-especific-11": {
+      "sourceQuestions": 13,
+      "classified": 13,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 13
+    },
+    "tema-especific-12": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 10
+    },
+    "tema-especific-13": {
+      "sourceQuestions": 8,
+      "classified": 8,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 8
+    },
+    "tema-especific-14": {
+      "sourceQuestions": 8,
+      "classified": 8,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 8
+    },
+    "tema-especific-15": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 10
+    },
+    "tema-especific-16": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 10
+    },
+    "tema-especific-17": {
+      "sourceQuestions": 6,
+      "classified": 6,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 6
+    },
+    "tema-especific-18": {
+      "sourceQuestions": 11,
+      "classified": 11,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 11
+    },
+    "tema-especific-19": {
+      "sourceQuestions": 8,
+      "classified": 8,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 8
+    },
+    "tema-especific-2": {
+      "sourceQuestions": 6,
+      "classified": 6,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 6
+    },
+    "tema-especific-20": {
+      "sourceQuestions": 5,
+      "classified": 5,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 5
+    },
+    "tema-especific-21": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 10
+    },
+    "tema-especific-3": {
+      "sourceQuestions": 14,
+      "classified": 14,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 14
+    },
+    "tema-especific-4": {
+      "sourceQuestions": 9,
+      "classified": 9,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 9
+    },
+    "tema-especific-5": {
+      "sourceQuestions": 10,
+      "classified": 10,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 10
+    },
+    "tema-especific-6": {
+      "sourceQuestions": 5,
+      "classified": 5,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 5
+    },
+    "tema-especific-7": {
+      "sourceQuestions": 9,
+      "classified": 9,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 9
+    },
+    "tema-especific-8": {
+      "sourceQuestions": 11,
+      "classified": 11,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 11
+    },
+    "tema-especific-9": {
+      "sourceQuestions": 9,
+      "classified": 9,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 9
+    },
+    "tema-general-1": {
+      "sourceQuestions": 13,
+      "classified": 13,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 13
+    },
+    "tema-general-2": {
+      "sourceQuestions": 7,
+      "classified": 7,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 7
+    },
+    "tema-general-3": {
+      "sourceQuestions": 11,
+      "classified": 11,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 11
+    },
+    "tema-general-4": {
+      "sourceQuestions": 12,
+      "classified": 12,
+      "excluded": 0,
+      "duplicates": 0,
+      "added": 12
+    }
+  },
+  "excluded": 0
+}

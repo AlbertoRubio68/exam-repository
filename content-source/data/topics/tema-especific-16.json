@@ -66,6 +66,406 @@
         "label": "Temari específic · Tema 16 · 16.1 Protecció del patrimoni cultural en el medi natural: normativa i regulació aplicable a Catalunya",
         "anchor": "enació per l’ésser humà d’elements naturals i que pot incloure estructures de fàbrica. d) Lloc històric: paratge natural on es produeix un agrupament de béns immobles que formen part d’una unitat coherent per raons històriques i culturals a la qual es vinculen esdeveniment"
       }
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona un habitatge residencial en sòl no urbanitzable inclòs en un Espai d’Interès Natural. La persona propietària del terreny va contractar una arquitecta per dirigir les obres de construcció. El constructor va executar les obres seguint les instruccions de l’arquitecta. Les obres disposaven de la llicència urbanística corresponent per a la construcció d’un magatzem agrícola, amb l’informe favorable del tècnic municipal, i d’acord amb la solꞏlicitud presentada per la persona propietària del terreny. Quina és l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb els articles 319.1 i 320 del Codi Penal, amb la persona propietària del terreny, el constructor i el tècnic municipal com a únics responsables.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb l’article 319.2 del Codi Penal, amb l’arquitecta que va dirigir l’obra com a única responsable.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb els articles 319.2 i 320 del Codi Penal, amb la persona propietària del terreny i el tècnic municipal com a únics responsables.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb l’article 319.1 del Codi Penal, amb la persona propietària del terreny, l’arquitecta i el constructor com a únics responsables."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 2
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 2,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 479,
+          "label": "Guia d'estudi · pàgina 479",
+          "heading": "Tema 16",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Indiqueu quina afirmació és incorrecta en relació amb els contractes menors, d’acord amb l’article 118 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic:",
+      "options": [
+        "El valor estimat dels contractes de serveis ha de ser inferior a 15.000 euros.",
+        "Els contractes menors no poden tenir una durada superior a un any ni es poden prorrogar.",
+        "El valor estimat dels contractes de subministraments ha de ser inferior a 10.000 euros.",
+        "El valor estimat dels contractes d’obres ha de ser inferior a 40.000 euros."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 479,
+        "label": "Guia d'estudi · pàgina 479",
+        "anchor": "ue exigeixi el pla especial o l’acord d’aprovació del projecte, respecte a l’obtenció de subministraments, l’assoliment de nivells de sanejament adequats o altres serveis. d) Costejar i, si s’escau, executar les mesures correctores que determini el pla especial o l’acord d’aprovació del projecte",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 42
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 42,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 479,
+          "label": "Guia d'estudi · pàgina 479",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals detecta un habitatge d’ús residencial de nova construcció. Durant la investigació, esbrina que està construït en Sòl No Urbanitzable (SNU), dintre d’un Espai Natural de Protecció Especial (ENPE), que disposa d’una llicència urbanística municipal per construir un magatzem agrícola de 40 m , i que les obres van finalitzar fa 8 anys. Què han de fer els agents rurals?",
+      "options": [
+        "Cal tramitar un atestat per la via penal, en ser un delicte previst a l’article 319.1 del Codi Penal, atès que és una construcció no autoritzable en un SNU protegit i encara no han passat els 10 anys de prescripció.",
+        "Cal tramitar un informe perquè, tot i que els fets han prescrit quant a responsabilitat penal i administrativa, s’ha de restaurar la legalitat urbanística.",
+        "Cal tramitar una denúncia administrativa perquè, en ser una infracció molt greu en SNU protegit, no ha prescrit l’acció sancionadora ni la de restaurar la realitat física alterada.",
+        "Cal tramitar una fitxa informativa a efectes estadístics, ja que, en haver passat 8 anys des de la finalització de l’obra, ha prescrit la responsabilitat penal i la responsabilitat administrativa."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 484,
+        "label": "Guia d'estudi · pàgina 484",
+        "anchor": "anitzable d’especial protecció, no prescriuen. 16.2.9. Restauració de la realitat física alterada Un cop transcorregut el termini de dos mesos després de la suspensió d’obres i/o el requeriment de legalització incoats en un procediment de protecció de la legalitat urbanística amb relació als acte",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 79
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 79,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 484,
+          "label": "Guia d'estudi · pàgina 484",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona els treballs de construcció d’un magatzem per a activitats apícoles en sòl no urbanitzable, dintre d’un Espai Natural de Protecció Especial, sense cap autorització. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Tramitar un atestat per delicte contra l’ordenació del territori, d’acord amb l’article 319.2 del Codi Penal.",
+        "Ordenar l’aturada immediata de les obres i tramitar un atestat per delicte contra l’ordenació del territori, d’acord amb l’article 319.1 del Codi Penal.",
+        "Ordenar l’aturada immediata de les obres i tramitar una denúncia administrativa dels fets davant de l’Ajuntament del municipi corresponent.",
+        "Tramitar una denúncia administrativa dels fets davant de l’Ajuntament del municipi corresponent."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 23"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 80
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 80,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 479,
+          "label": "Guia d'estudi · pàgina 479",
+          "heading": "Tema 16",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 9/1993,de 30 de setembre, del Patrimoni Cultural Català, l’espai delimitat que és fruit de l'ordenació per l’ésser humà d'elements naturals i que pot incloure estructures de fàbrica s'anomena:",
+      "options": [
+        "Zona arqueològica.",
+        "Zona d'interès etnològic.",
+        "Jardí històric.",
+        "Lloc històric."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 469,
+        "label": "Guia d'estudi · pàgina 469",
+        "anchor": "n individualment no tingui valors rellevants. c) Jardí històric: espai delimitat que és fruit de l’ordenació per l’ésser humà d’elements naturals i que pot incloure estructures de fàbrica. d) Lloc històric: paratge natural on es produeix un agrupament de béns immobles que formen part d’una unit",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 37
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 37,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 469,
+          "label": "Guia d'estudi · pàgina 469",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 9/1993, del 30 de setembre, del Patrimoni Cultural Català, és una infracció molt greu:",
+      "options": [
+        "L'incompliment de la suspensió d'obres amb motiu del descobriment de restes arqueològiques i de les suspensions d'obres acordades per l'administració competent.",
+        "L'atorgament pels ajuntaments de llicències urbanístiques de desplaçament d'immobles incomplint l’obligació d’obtenir informe favorable previ del Departament competent en matèria de patrimoni cultural, quan sigui necessària.",
+        "La disgregació, sense l'autorització del Departament de Cultura, de col·leccions declarades d'interès nacional o catalogades, i la separació de béns mobles vinculats a béns immobles d'interès nacional.",
+        "L'incompliment del deure d'informació a les administracions competents sobre l'existència i la utilització de béns integrants del patrimoni cultural i l'obstrucció de les inspeccions de les administracions competents."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 473,
+        "label": "Guia d'estudi · pàgina 473",
+        "anchor": "al o de béns catalogats. c) L’atorgament pels ajuntaments de llicències urbanístiques de desplaçament d’immobles incomplint l’obligació d’obtenir un informe favorable previ del departament competent en matèria de patrimoni cultural, quan sigui necessària.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 40
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 40,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 473,
+          "label": "Guia d'estudi · pàgina 473",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Pel que fa a la recerca de restes arqueològiques amb l’ús de detectors de metalls:",
+      "options": [
+        "És una activitat prohibida com a afició.",
+        "És una activitat permesa com a afició sempre que s'informi dels descobriments les autoritats pertinents.",
+        "La recerca de restes arqueològiques amb l’ús de detectors de metall és una activitat permesa a tothom.",
+        "És una activitat prohibida com a afició, excepte en zones arqueològiques autoritzades."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 66
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 66,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 472,
+          "label": "Guia d'estudi · pàgina 472",
+          "heading": "Tema 16",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret legislatiu 1/2010, pel qual s'aprova el text refós de la Llei d'urbanisme, quin tipus d'infracció urbanística es considera molt greu en el sòl no urbanitzable de protecció especial?",
+      "options": [
+        "La tala d'arbres sense desaparició de l'espai boscós.",
+        "La divisió o la segregació de terrenys.",
+        "La rehabilitació d'una casa rural sense un informe tècnic.",
+        "La construcció d'elements auxiliars sense llicència."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 484,
+        "label": "Guia d'estudi · pàgina 484",
+        "anchor": ". • Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’urbanisme. • Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei d’urbanisme. a) La manca d’intenció de: 1r cometre la infracció; 2n causar un dany tan greu com el que efectivament s",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 10
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 10,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 484,
+          "label": "Guia d'estudi · pàgina 484",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin organisme té la competència per declarar un bé cultural d'interès local en municipis de menys de 5.000 habitants?",
+      "options": [
+        "El Ple del consell comarcal.",
+        "El Govern de la Generalitat.",
+        "El Departament de Cultura.",
+        "L'ajuntament del municipi afectat."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 470,
+        "label": "Guia d'estudi · pàgina 470",
+        "anchor": "ls d’interès local correspon al ple de l’ajuntament, en els municipis de més de cinc mil habitants, i al ple del consell comarcal, en els municipis de fins a cinc mil habitants. La declaració s’ha de dur a terme amb la tramitació prèvia de l’expedient administratiu corresponent, en el qual ha de",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 50
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 50,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 470,
+          "label": "Guia d'estudi · pàgina 470",
+          "heading": "Tema 16",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 64/2014, pel qual s'aprova el Reglament sobre protecció de la legalitat urbanística, quina circumstància agreuja la responsabilitat en una infracció urbanística?",
+      "options": [
+        "Sol·licitar una llicència amb retard.",
+        "Incomplir una ordre de suspensió d'obres prèvia.",
+        "Rehabilitar una construcció amb materials tradicionals.",
+        "Realitzar obres en sòl urbà consolidat."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 55
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 55,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 484,
+          "label": "Guia d'estudi · pàgina 484",
+          "heading": "Tema 16",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

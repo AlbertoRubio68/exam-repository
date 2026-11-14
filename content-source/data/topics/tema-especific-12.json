@@ -67,6 +67,406 @@
         "label": "Temari específic · Tema 12 · 12.4 Arbres monumentals i verd nadalenc",
         "anchor": "cer. b) Oliverar monumental: recinte agrícola d’oliveres que té una densitat mínima de 20 oliveres monumentals per hectàrea. Les oliveres i els oliverars poden ser declarats monumentals d’ofici amb la seva inclusió al Catàleg, Els titulars de les oliveres i els oliverars monument"
       }
+    },
+    {
+      "question": "D’acord amb Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’espècies silvestres en règim de protecció especial i del Catàleg espanyol d’espècies amenaçades, les espècies declarades Amenaçades es classifiquen en:",
+      "options": [
+        "Molt sensibles i sensibles.",
+        "Protecció especial i classificades en el Llistat.",
+        "Protegides i amenaçades.",
+        "Perill d’extinció i vulnerables."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 399,
+        "label": "Guia d'estudi · pàgina 399",
+        "anchor": "mentada d’acord amb el Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’Espècies Silvestres en Règim de Protecció Especial i del Catàleg Espanyol d’Espècies Amenaçades, passaran a formar part d’aquest Catàleg amb una categoria equivalent a la que tinguin a escala estata",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 5
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 5,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 399,
+          "label": "Guia d'estudi · pàgina 399",
+          "heading": "Tema 12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 5.3 del Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’espècies silvestres en règim de protecció especial i del Catàleg espanyol d’espècies amenaçades, aquest Llistat i aquest Catàleg són:",
+      "options": [
+        "Estratègies de conservació d’espècies amenaçades, amb una relació de les causes d’amenaça que van motivar-ne la inclusió.",
+        "Relacions d’espècies amenaçades elaborades per la Unió Internacional per a la Conservació de la Natura.",
+        "Registres públics de caràcter administratiu i d’àmbit estatal.",
+        "Documents científics que detallen les espècies incloses al Catàleg i les causes d’amenaça que van motivar-ne la inclusió."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 399,
+        "label": "Guia d'estudi · pàgina 399",
+        "anchor": "mentada d’acord amb el Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’Espècies Silvestres en Règim de Protecció Especial i del Catàleg Espanyol d’Espècies Amenaçades, passaran a formar part d’aquest Catàleg amb una categoria equivalent a la que tinguin a escala estata",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 17
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 17,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 399,
+          "label": "Guia d'estudi · pàgina 399",
+          "heading": "Tema 12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El Decret 214/1987, de 9 de juny, sobre la declaració d’arbres monumentals, considera els arbres declarats monumentals:",
+      "options": [
+        "Vulnerables.",
+        "Protegits.",
+        "En perill d’extinció.",
+        "Amenaçats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 31
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 31,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 403,
+          "label": "Guia d'estudi · pàgina 403",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina espècie de la flora correspon a la descripció següent? Arbret o arbust dioic, d’escorça grisenca; fulles alternes, ovato-elꞏlíptiques, curtament peciolades, molt coriàcies, glabres, de color verd fosc i molt lluents a l’anvers, pàlꞏlides al revers, fortament ondulades i ordinàriament espinoses al marge; flors blanques; baia vermella i esfèrica.",
+      "options": [
+        "Galzeran (Ruscus aculeatus).",
+        "Arç blanc (Crataegus monogyna).",
+        "Teix (Taxus baccata).",
+        "Grèvol (Ilex aquifolium)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 59
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 59,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 395,
+          "label": "Guia d'estudi · pàgina 395",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "L’Ordre de 5 de novembre de 1984, sobre la protecció de plantes de la flora autòctona amenaçada a Catalunya, declara protegit a tot el territori de Catalunya el:",
+      "options": [
+        "Saüc ( Sambucus nigra)",
+        "Pi negre ( Pinus uncinata)",
+        "Margalló ( Chamaerops humilis)",
+        "Teix ( Taxus baccata)"
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 28
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 28,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 395,
+          "label": "Guia d'estudi · pàgina 395",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Als efectes de la Llei 6/2020, del 18 de juny, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals, què s'entén per olivera monumental?",
+      "options": [
+        "L’olivera que té un perímetre de tronc igual o superior a 300 centímetres mesurat a una altura de 120 centímetres del sòl, o que té una edat igual o superior a 300 anys. En el cas d'oliveres amb un tronc fragmentat, el perímetre és el total obtingut reconstruint la forma teòrica del tronc sencer.",
+        "L’olivera que té un perímetre de tronc igual o superior a 350 centímetres mesurat a una altura de 130 centímetres del sòl, o que té una edat igual o superior a 350 anys. En el cas d'oliveres amb un tronc fragmentat, el perímetre és el total obtingut reconstruint la forma teòrica del tronc sencer.",
+        "L’olivera que té un perímetre de tronc igual o superior a 350 centímetres mesurat a una altura de 130 centímetres del sòl, o que té una edat igual o superior a 350 anys. En el cas d'oliveres amb un tronc fragmentat, el perímetre és el prorrateig de cadascun dels troncs.",
+        "L’olivera de tronc sencer, que té un perímetre de tronc igual o superior a 300 centímetres mesurat a una altura de 120 centímetres del sòl, o que té una edat igual o superior a 300 anys."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 405,
+        "label": "Guia d'estudi · pàgina 405",
+        "anchor": "nt del Cos d’Agents Rurals Temari Específic - Tema 12 En el cas d’oliveres amb un tronc fragmentat, el perímetre és el total obtingut reconstruint la forma teòrica del tronc sencer. b) Oliverar monumental: recinte agrícola d’oliveres que té una densitat mínima de 20 oliveres monumentals per hec",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 61
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 61,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 405,
+          "label": "Guia d'estudi · pàgina 405",
+          "heading": "Tema 12",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina competència té la Generalitat de Catalunya sobre els espais naturals protegits segons l'article 144 de l'Estatut d'autonomia de Catalunya?",
+      "options": [
+        "Competència exclusiva per declarar-los i gestionar-los.",
+        "Competència compartida amb l'Administració local en legislació bàsica.",
+        "Competència executiva sota supervisió estatal.",
+        "Competència delegada per la UE."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 1
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 1,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 410,
+          "label": "Guia d'estudi · pàgina 410",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Durant una inspecció a una fira de Nadal una unitat d'agents rurals identifica les espècies següents, quina pot ser comercialitzada com a arbre de Nadal?:",
+      "options": [
+        "El teix (Taxus baccata) amb pa de terra amb possibilitat de viure.",
+        "El pi roig (Pinus sylvestris) d'arrel nua.",
+        "La pícea (Picea abies) tallada.",
+        "La pícea oriental (Picea orientalis) amb pa de terra reduït."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 27
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 27,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 407,
+          "label": "Guia d'estudi · pàgina 407",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 6/2020, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals, quina de les infraccions administratives següents es considera molt greu?",
+      "options": [
+        "No permetre l'accés als tècnics i el personal de l'Administració degudament acreditats, als agents mediambientals i als membres dels cossos de seguretat amb funcions de vigilància mediambiental.",
+        "Trasplantar les oliveres o els oliverars protegits.",
+        "Instal·lar plataformes, objectes o cartells que puguin danyar significativament les soques, branques o arrels de les oliveres i els oliverars monumentals.",
+        "Modificar significativament el paisatge agrari dels oliverars monumentals o malmetre elements patrimonials relacionats amb l'activitat agrària tradicional sense l'autorització de la Comissió Tècnica per a la Protecció de les Oliveres i els Oliverars monumentals."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 46
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 46,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 406,
+          "label": "Guia d'estudi · pàgina 406",
+          "heading": "Tema 12",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quin criteri classifica un arbre de Nadal en la 1a categoria?",
+      "options": [
+        "La conicitat del 30-50% i dues anomalies.",
+        "L'alçària superior a 2 metres.",
+        "La presència de líquens en <10%.",
+        "La conicitat del 50-60% sense defectes."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 407,
+        "label": "Guia d'estudi · pàgina 407",
+        "anchor": "adal es classifiquen en dues úniques categories: • Categoria 1a: integrada per arbres de conicitat compresa entre el 50% i el 60%, abundància de brancatge i fullatge i color propi de l’espècie. No poden tenir cap dels defectes assenyalats a l’article 3 de la mateixa Ordre de 2 de juliol de 1990.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 53
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 53,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 407,
+          "label": "Guia d'estudi · pàgina 407",
+          "heading": "Tema 12",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

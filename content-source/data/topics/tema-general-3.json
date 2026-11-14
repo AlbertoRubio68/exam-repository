@@ -44,6 +44,447 @@
         "label": "Temari general · Tema 3 · 3.4 Els actes administratius",
         "anchor": "pública quan exerceix les seves potestats administratives, i podem definir-lo com a tota manifestació de voluntat, desig, judici o coneixement de l’Administració en l’exercici d’una potestat administrativa diferent de la reglamentària. La característica principal és que aquesta mani"
       }
+    },
+    {
+      "question": "Assenyaleu la resposta incorrecta en relació amb el còmput de terminis establert a la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Quan un dia sigui hàbil en el municipi o la comunitat autònoma en què resideix l’interessat, i inhàbil a la seu de l’òrgan administratiu, o al revés, es considera inhàbil en tot cas.",
+        "El calendari de dies inhàbils als efectes de còmput de terminis aprovat per les comunitats autònomes ha de comprendre els dies inhàbils de les entitats locals corresponents al seu àmbit territorial, a les quals és aplicable.",
+        "Si el termini es fixa en mesos o anys, aquests es computen a partir de l’endemà d’aquell en què tingui lloc la notificació o publicació de l’acte de què es tracti, o des del següent a aquell en què es produeixi l’estimació o la desestimació per silenci administratiu.",
+        "Quan els terminis s’assenyalin per dies, s’entén que aquests dies són hàbils, i només se n’exclouen del còmput els diumenges i els declarats festius."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 5"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 7
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 7,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 53,
+          "label": "Guia d'estudi · pàgina 53",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Assenyaleu la resposta incorrecta en relació amb la declaració de lesivitat dels actes anulꞏ lables que estableix la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Si, un cop transcorregut el termini de sis mesos des de la iniciació del procediment, no s’ha declarat la lesivitat, es produeix la caducitat del procediment.",
+        "Les administracions públiques poden impugnar davant l’ordre jurisdiccional contenciós administratiu els actes desfavorables per als interessats que siguin anulꞏlables amb la seva declaració prèvia de lesivitat per a l’interès públic.",
+        "Si l’acte prové de l’Administració general de l’Estat o de les comunitats autònomes, la declaració de lesivitat l’ha d’adoptar l’òrgan de cada Administració competent en la matèria.",
+        "Si l’acte prové de les entitats que integren l’Administració local, la declaració de lesivitat l’ha d’adoptar el ple de la corporació o, si no, l’òrgan colꞏlegiat superior de l’entitat."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 58,
+        "label": "Guia d'estudi · pàgina 58",
+        "anchor": "t de ple dret que preveu la mateixa normativa (article 106 LPACAP). b. La declaració de lesivitat d’actes favorables que siguin anul·lables per, posteriorment, demanar-ne l’anul·lació als tribunals contenciosos administratius (article 107 LPACAP). c. La revocació d’actes desfavorables o de grava",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 8
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 8,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 58,
+          "label": "Guia d'estudi · pàgina 58",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 4 de la Llei 29/2010, del 3 d'agost, de l'ús dels mitjans electrònics al sector públic de Catalunya, la incorporació dels mitjans electrònics en les actuacions del sector públic de Catalunya ha d’ésser informada per uns principis. Assenyaleu la resposta incorrecta:",
+      "options": [
+        "Neutralitat tecnològica, cooperació i colꞏlaboració.",
+        "Proporcionalitat, transparència i participació.",
+        "Qualitat, seguretat i publicitat.",
+        "Proximitat, accessibilitat i legalitat."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 53,
+        "label": "Guia d'estudi · pàgina 53",
+        "anchor": "cle 22). c) Dret a un servei públic de qualitat (article 23). d) Dret a l’ús de mitjans electrònics (article 24). e) Dret a la presentació de sol·licituds, comunicacions i altres documents (article 25). 3.3. Els terminis El termini és el període de temps dins del qual s’ha de realitzar un acte",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 14
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 14,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 53,
+          "label": "Guia d'estudi · pàgina 53",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Indiqueu la resposta correcta en relació amb els actes de tràmit regulats a la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Els interessats podran interposar recurs d’alçada i potestatiu de reposició contra els actes de tràmit quan l’òrgan competent per resoldre hagi suspès prèviament l’execució de l’acte, d’ofici o a solꞏlicitud de l’interessat, perquè la seva execució pot causar perjudicis d’impossible o difícil reparació.",
+        "Els interessats podran oposar-se a tots els actes de tràmit només mitjançant alꞏlegacions que es tindran en consideració en la resolució que posi fi al procediment, on podran solꞏ licitar la pràctica de proves per a l’acreditació dels fets rellevants per a la decisió del procediment.",
+        "Els interessats podran interposar recurs extraordinari de revisió contra els actes de tràmit quan no decideixen directament o indirectament el fons de l’assumpte, no determinen la impossibilitat de continuar el procediment, no produeixen indefensió o produeixen perjudicis reparables a drets i interessos legítims.",
+        "Els interessats podran interposar recurs d’alçada i potestatiu de reposició contra els actes de tràmit quan decideixen directament o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procediment, produeixen indefensió o perjudici irreparable a drets i interessos legítims."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 57,
+        "label": "Guia d'estudi · pàgina 57",
+        "anchor": "nistratiu, llevat del recurs extraordinari de revisió (article 122 LPACAP). • El recurs potestatiu de reposició. Contra els actes administratius que posin fi a la via administrativa s’hi pot recórrer potestativament en reposició davant el mateix òrgan que els hagi dictat o poden ser impugnats di",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 41
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 41,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 57,
+          "label": "Guia d'estudi · pàgina 57",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin dels complements retributius de comandament següents està regulat al VIè Conveni colꞏlectiu únic del personal laboral de la Generalitat de Catalunya per a determinat personal laboral adscrit al Departament d’Agricultura, Ramaderia, Pesca i Alimentació?",
+      "options": [
+        "El de director/a de Parc Natural.",
+        "El de director/a de Serveis Educatius.",
+        "El de cap de Sala Xarxa de Comunicacions.",
+        "El de cap de Sala de Gestió d’Emergències."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 64,
+        "label": "Guia d'estudi · pàgina 64",
+        "anchor": "règim jurídic del personal eventual al servei de l’Administració de la Generalitat està regulat en el Decret 2/2005, d’11 de gener, sobre el règim jurídic del personal eventual de l’Administració de la Generalitat de Catalunya. • Personal interí. És el que presta serveis amb caràcter transitori",
+        "status": "verified"
+      },
+      "explanation": "Pregunta anul·lada segons la plantilla oficial de correcció Model A: no puntua.",
+      "annulled": true,
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 49
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 49,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 64,
+          "label": "Guia d'estudi · pàgina 64",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El període de temps dins del qual s’ha de realitzar un acte administratiu s’anomena:",
+      "options": [
+        "Dies hàbils.",
+        "Còmput administratiu.",
+        "Notificació.",
+        "Termini."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 53,
+        "label": "Guia d'estudi · pàgina 53",
+        "anchor": "icació i signatura electrònica que preveu aquesta Llei. h) A la protecció de dades de caràcter personal, i en particular a la seguretat i confidencialitat de les dades que figurin als fitxers, als sistemes i a les aplicacions de les administracions públiques. i) Qualssevol altres que els reconeg",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 20
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 20,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 53,
+          "label": "Guia d'estudi · pàgina 53",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 125 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, en quina circumstància NO es pot interposar un recurs extraordinari de revisió davant l'òrgan administratiu que el va dictar?",
+      "options": [
+        "Quan les persones interessades volen recórrer potestativament en reposició o impugnar directament davant l'ordre jurisdiccional contenciós administratiu.",
+        "Quan en dictar-los s'hagi incorregut en error de fet, que resulti dels mateixos documents incorporats a l'expedient.",
+        "Quan la resolució s'hagi dictat com a conseqüència de prevaricació, suborn, violència, maquinació fraudulenta o una altra conducta punible i s'hagi declarat així en virtut d'una sentència judicial ferma.",
+        "Quan en la resolució hagin influït essencialment documents o testimonis declarats falsos per una sentència judicial ferma, anterior o posterior a aquella resolució."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 57,
+        "label": "Guia d'estudi · pàgina 57",
+        "anchor": ". Contra els actes administratius que posin fi a la via administrativa s’hi pot recórrer potestativament en reposició davant el mateix òrgan que els hagi dictat o poden ser impugnats directament davant l’ordre jurisdiccional contenciós administratiu (article 123 LPACAP). El termini per interposa",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 65
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 65,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 57,
+          "label": "Guia d'estudi · pàgina 57",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El Decret legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, en el seu article 10 classifica el personal al servei de l’Administració de la Generalitat en:",
+      "options": [
+        "Funcionaris, personal eventual, personal interí i personal laboral.",
+        "Funcionaris, personal interí i personal laboral.",
+        "Funcionaris, personal eventual, personal interí, personal laboral i personal extern.",
+        "Personal laboral fix, personal laboral per temps indefinit i personal laboral temporal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 64,
+        "label": "Guia d'estudi · pàgina 64",
+        "anchor": "uncions. L’article 1 del Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP) defineix la funció pública com el conjunt de persones que treballen a l’Administració",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 77
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 77,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 64,
+          "label": "Guia d'estudi · pàgina 64",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Com es computen els terminis expressats en mesos segons l'article 30 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "options": [
+        "A partir del mateix dia de la notificació.",
+        "A partir de l'endemà d'aquell en què tingui lloc la notificació o la publicació de l'acte de què es tracti.",
+        "Per dies naturals, no incloent festius.",
+        "Si el mes de venciment no hi ha un dia equivalent a aquell en què comença el còmput, s'entén que el termini expira el primer dia del mes següent."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 2
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 2,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 53,
+          "label": "Guia d'estudi · pàgina 53",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quin dret tenen els interessats segons l’article 53 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "options": [
+        "A no presentar documents originals llevat que, de manera excepcional, la normativa reguladora aplicable estableixi el contrari.",
+        "A no presentar dades i documents exigits per les normes aplicables al procediment de què es tracti.",
+        "A iniciar procediments sancionadors.",
+        "A evitar tota notificació electrònica."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 20
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 20,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 52,
+          "label": "Guia d'estudi · pàgina 52",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 21 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques, quin és el termini màxim per resoldre un procediment administratiu quan la seva normativa reguladora no ho especifiqui?",
+      "options": [
+        "1 mes.",
+        "3 mesos.",
+        "6 mesos.",
+        "1 any."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 55,
+        "label": "Guia d'estudi · pàgina 55",
+        "anchor": "recedents o del dictamen d’òrgans consultius. d. Els acords de suspensió d’actes, sigui quin sigui el motiu de la suspensió, així com l’adopció de mesures provisionals. e. Els acords d’aplicació de la tramitació d’urgència, d’ampliació de terminis i de realització d’actuacions complementàries.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 25
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 25,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 55,
+          "label": "Guia d'estudi · pàgina 55",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

@@ -65,6 +65,406 @@
         "label": "Temari específic · Tema 15 · 15.3 Regulació sobre l’accés motoritzat al medi natural",
         "anchor": "oritzada en grup, no organitzada, de més de set motoci- cletes o ciclomotors, o de més de quatre automòbils o similars, en els espais naturals declarats de protecció especial. Es prohibeixen les concentracions de més de quinze vehicles en la resta d’espais inclosos en el Pla d"
       }
+    },
+    {
+      "question": "D’acord amb la Llei 9/1995, de 27 de juliol, de regulació de l’accés motoritzat al medi natural, està tipificat com a infracció greu:",
+      "options": [
+        "Ocasionar danys a béns, instalꞏlacions o materials agrícoles, ramaders o forestals.",
+        "Fer competicions esportives sense autorització o incomplint les condicions que s’imposin.",
+        "Superar els límits de velocitat establerts per aquesta Llei o per la normativa que la desenvolupa.",
+        "Circular de nit, si és prohibit."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 27
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 27,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 464,
+          "label": "Guia d'estudi · pàgina 464",
+          "heading": "Tema 15",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "De quin termini màxim disposen els promotors d’una competició esportiva per retirar el material de senyalització i de protecció que s’hagi instalꞏlat per fer la prova un cop finalitzada, d’acord amb el Decret 166/1998, de 8 de juliol, de regulació de l’accés motoritzat al medi natural?",
+      "options": [
+        "10 dies.",
+        "15 dies.",
+        "7 dies.",
+        "1 dia."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 463,
+        "label": "Guia d'estudi · pàgina 463",
+        "anchor": "ció impossible o difícil. 15.3.6.4. Retirada de material i reparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 29
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 29,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 463,
+          "label": "Guia d'estudi · pàgina 463",
+          "heading": "Tema 15",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 9/1995, de 27 de juliol, de regulació de l'accés motoritzat al medi natural, en els espais naturals declarats de protecció especial, es prohibeix la circulació motoritzada en grup, no organitzada, de més de:",
+      "options": [
+        "Deu motocicletes o ciclomotors, o de més de cinc automòbils o similars.",
+        "Set automòbils o similars, o de més de vuit motocicletes o ciclomotors.",
+        "Més de quinze vehicles en total.",
+        "Set motocicletes o ciclomotors, o de més de quatre automòbils o similars."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 5
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 5,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 461,
+          "label": "Guia d'estudi · pàgina 461",
+          "heading": "Tema 15",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Una Unitat d’Agents Rurals inspecciona un camí de muntanya on fa 10 dies es va realitzar una cursa de motocicletes tot terreny. Troben material de senyalització de la cursa sense retirar. D'acord amb el Decret 166/1998, de 8 de juliol, de regulació de l’accés motoritzat al medi natural, quina ha de ser l’actuació correcta per part del agents rurals?",
+      "options": [
+        "No cal fer res, ja que els ajuntaments són els encarregats, en un termini màxim de quinze dies, de retirar el material de senyalització i de protecció.",
+        "Cal denunciar les persones o entitats promotores per una infracció greu ja que, un cop finalitzada, el termini màxim per retirar tot el material de senyalització i de protecció que s'hagi instal·lat per fer la prova és de set dies.",
+        "No cal fer res, ja que els promotors o persones que han organitzat la cursa tenen fins a 20 dies per retirar el material de senyalització i de protecció.",
+        "Cal denunciar per una infracció molt greu les persones o entitats promotores, ja que tot el material de senyalització i de protecció que s'hagi instal·lat per fer la prova s'ha de retirar immediatament després que s'acabi."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 463,
+        "label": "Guia d'estudi · pàgina 463",
+        "anchor": "eparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat per fer la prova. Els ajuntaments respectius controlaran la r",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 21
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 21,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 463,
+          "label": "Guia d'estudi · pàgina 463",
+          "heading": "Tema 15",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Als espais naturals inclosos al Pla d'Espais d'Interès Natural, d’acord amb el que disposa la normativa sobre navegació aèria, a quants metres com a mínim per sobre del terra està permès volar?",
+      "options": [
+        "200 metres.",
+        "300 metres.",
+        "400 metres.",
+        "250 metres."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 51
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 51,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 456,
+          "label": "Guia d'estudi · pàgina 456",
+          "heading": "Tema 15",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret 166/1998, de 8 de juliol, de regulació de l’accés motoritzat al medi natural, les vies de terra o pavimentades de circulació permanent que serveixen per a la gestió, la vigilància i la defensa de les forests, amb una amplada mitjana de plataforma de 4 metres i que formen la xarxa forestal bàsica s’anomenen:",
+      "options": [
+        "Pistes forestals.",
+        "Camins rurals.",
+        "Pistes de desembosc.",
+        "Camins forestals."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 457,
+        "label": "Guia d'estudi · pàgina 457",
+        "anchor": "’accés motoritzat al medi natural, s’entén per: a) Camins forestals, les vies de terra o pavimentades de circulació permanent que serveixen per a la gestió, la vigilància i la defensa de les forests, amb una amplada mitjana de plataforma de 4 metres, que formen la xarxa forestal bàsica. b) Piste",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 78
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 78,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 457,
+          "label": "Guia d'estudi · pàgina 457",
+          "heading": "Tema 15",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "En quin annex del Decret 148/1992, pel qual es regules les activitats fotogràfiques, científiques i esportives, es descriuen les espècies sensibles?",
+      "options": [
+        "A l'annex 1.",
+        "A l'annex 2.",
+        "A l'annex 3 i també els mamífers no inclosos en els annexos 1 i 2.",
+        "A l'annex 3."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 19
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 19,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 454,
+          "label": "Guia d'estudi · pàgina 454",
+          "heading": "Tema 15",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei 9/1995, de regulació de l'accés motoritzat al medi natural, quantes motocicletes poden circular de manera organitzada en grup per la serra del Montsec?",
+      "options": [
+        "15 com a màxim.",
+        "7 com a màxim.",
+        "4 com a màxim.",
+        "No hi ha limitació en aquest espai."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 36
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 36,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 464,
+          "label": "Guia d'estudi · pàgina 464",
+          "heading": "Tema 15",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 148/1992, pel qual es regulen les activitats fotogràfiques, científiques i esportives que poden afectar les espècies de la fauna salvatge, dins de l'espai d'interès natural de la serra d'Ensija-els rasos de Peguera cal demanar autorització per realitzar l'activitat següent:",
+      "options": [
+        "Banyar-se al riu.",
+        "Fer senderisme.",
+        "Practicar espeleologia.",
+        "Anar amb raquetes de neu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 26"
+      },
+      "studyReference": {
+        "page": 456,
+        "label": "Guia d'estudi · pàgina 456",
+        "anchor": "ones de caça controlada caldrà una autorització prèvia per a la realització d’escalada, espeleologia, vol i descens per l’aire i aterratge d’ultralleugers, parapent, ala delta i altres aparells, tripulats o no, i la navegació amb embarcacions o altres aparells nàutics, bicicleta tot terreny i",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 75
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 75,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 456,
+          "label": "Guia d'estudi · pàgina 456",
+          "heading": "Tema 15",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat dels agents rurals del Solsonès està fent una inspecció posterior a una competició de circulació motoritzada realitzada a l'espai d'interès natural de la serra del Turp i Mora Condal-Valldan. Quin termini tenen els promotors per retirar tot el material de senyalització?",
+      "options": [
+        "Un màxim de 10 dies un cop finalitzada la competició.",
+        "Un màxim de 20 dies un cop finalitzada la competició.",
+        "Un màxim de 7 dies un cop finalitzada la competició.",
+        "Un màxim de 15 dies un cop finalitzada la competició."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 27"
+      },
+      "studyReference": {
+        "page": 463,
+        "label": "Guia d'estudi · pàgina 463",
+        "anchor": "ció impossible o difícil. 15.3.6.4. Retirada de material i reparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 79
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 79,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 463,
+          "label": "Guia d'estudi · pàgina 463",
+          "heading": "Tema 15",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }
