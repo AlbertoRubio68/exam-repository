@@ -10,6 +10,16 @@ export type BillingServiceErrorCode =
   | 'FUNCTION_ERROR'
   | 'INVALID_RESPONSE';
 
+export type EntitlementSource = 'purchase' | 'subscription' | 'grant';
+
+export interface ActiveEntitlement {
+  id: string;
+  examId: string;
+  source: EntitlementSource;
+  validFrom: string;
+  validUntil: string | null;
+}
+
 /** Error normalizado de las operaciones de Checkout y portal. */
 export class BillingServiceError extends Error {
   constructor(
@@ -52,6 +62,51 @@ export class BillingService {
   /** Crea una sesión del portal de facturación del usuario autenticado. */
   createBillingPortalSession(): Promise<string> {
     return this.createSession('create-billing-portal-session');
+  }
+
+  /**
+   * Carga los derechos vigentes del usuario desde la tabla protegida por RLS.
+   * Las fechas se filtran en Supabase para que la UI solo reciba accesos activos.
+   */
+  async loadActiveEntitlements(): Promise<readonly ActiveEntitlement[]> {
+    await this.requireAuthenticatedSession();
+    const now = new Date().toISOString();
+
+    let response: {
+      data: unknown[] | null;
+      error: unknown;
+    };
+    try {
+      response = await this.client
+        .from('entitlements')
+        .select('id,exam_id,source,valid_from,valid_until')
+        .lte('valid_from', now)
+        .or(`valid_until.is.null,valid_until.gt.${now}`)
+        .order('valid_from', { ascending: false });
+    } catch (error) {
+      throw this.functionError(error);
+    }
+
+    if (response.error) {
+      throw this.functionError(response.error);
+    }
+
+    return (response.data ?? []).map((row) => {
+      const entitlement = row as {
+        id: string;
+        exam_id: string;
+        source: EntitlementSource;
+        valid_from: string;
+        valid_until: string | null;
+      };
+      return {
+        id: entitlement.id,
+        examId: entitlement.exam_id,
+        source: entitlement.source,
+        validFrom: entitlement.valid_from,
+        validUntil: entitlement.valid_until,
+      };
+    });
   }
 
   private async createSession(

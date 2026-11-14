@@ -22,11 +22,13 @@ describe('BillingComponent', () => {
   let billing: {
     createCheckoutSession: ReturnType<typeof vi.fn>;
     createBillingPortalSession: ReturnType<typeof vi.fn>;
+    loadActiveEntitlements: ReturnType<typeof vi.fn>;
   };
 
   async function createComponent(
     session: unknown = null,
     routeData: Record<string, unknown> = {},
+    activeEntitlements: readonly unknown[] = [],
   ): Promise<void> {
     const auth = {
       session: signal(session),
@@ -35,6 +37,7 @@ describe('BillingComponent', () => {
     billing = {
       createCheckoutSession: vi.fn().mockResolvedValue('https://checkout.test/session'),
       createBillingPortalSession: vi.fn().mockResolvedValue('https://portal.test/session'),
+      loadActiveEntitlements: vi.fn().mockResolvedValue(activeEntitlements),
     };
 
     await TestBed.configureTestingModule({
@@ -49,6 +52,7 @@ describe('BillingComponent', () => {
     fixture = TestBed.createComponent(BillingComponent);
     element = fixture.nativeElement as HTMLElement;
     fixture.detectChanges();
+    await fixture.whenStable();
     await fixture.whenStable();
     fixture.detectChanges();
   }
@@ -66,6 +70,22 @@ describe('BillingComponent', () => {
     expect(element.querySelector('a[routerlink="/auth/login"]')).not.toBeNull();
     expect(billing.createCheckoutSession).not.toHaveBeenCalled();
     expect(billing.createBillingPortalSession).not.toHaveBeenCalled();
+    expect(billing.loadActiveEntitlements).not.toHaveBeenCalled();
+  });
+
+  it('oculta Checkout cuando el usuario tiene un entitlement activo', async () => {
+    await createComponent({ user: { id: 'user-1' } }, {}, [{ id: 'entitlement-1', examId: 'premium' }]);
+
+    expect(billing.loadActiveEntitlements).toHaveBeenCalledOnce();
+    expect(element.querySelector('[data-testid="checkout-button"]')).toBeNull();
+    expect(element.textContent).toContain('Accés actiu');
+  });
+
+  it('mantiene visible Checkout cuando el usuario no tiene entitlements activos', async () => {
+    await createComponent({ user: { id: 'user-1' } });
+
+    expect(billing.loadActiveEntitlements).toHaveBeenCalledOnce();
+    expect(element.querySelector('[data-testid="checkout-button"]')).not.toBeNull();
   });
 
   it('redirige a Checkout, muestra la carga y bloquea envíos duplicados', async () => {
