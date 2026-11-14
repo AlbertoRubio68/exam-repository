@@ -96,6 +96,16 @@ supabase secrets set \
   STRIPE_PRODUCT_CATALOG='{"mock-exam":{"priceId":"price_test_...","mode":"payment"},"premium":{"priceId":"price_test_...","mode":"subscription"}}'
 ```
 
+For `premium`, the Test Price referenced by `STRIPE_PRODUCT_CATALOG` must be an
+active recurring Price with currency `eur`, `unit_amount` `3000` (30,00 EUR),
+interval `month`, and interval count `1`. The checkout Edge Function retrieves
+that Price server-side and rejects any other currency, amount, or period before
+creating a customer or Checkout Session. Checkout also explicitly disables
+Adaptive Pricing so Stripe cannot localize the amount to USD. Update the secret
+only through the Supabase project secret store; the Price ID itself is not a
+credential and may be recorded as a non-sensitive deployment reference, but it
+must not be committed to this repository.
+
 Deploy and run the Deno tests with the Supabase CLI/runtime:
 
 ```sh

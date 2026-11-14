@@ -1,3 +1,5 @@
+import type { StripePrice } from "./product-catalog.ts";
+
 export interface StripeGateway {
   createCustomer(params: {
     email: string;
@@ -12,6 +14,7 @@ export interface StripeGateway {
     successUrl: string;
     cancelUrl: string;
   }): Promise<{ id: string; url: string | null }>;
+  retrievePrice(priceId: string): Promise<StripePrice>;
   createBillingPortalSession(params: {
     customerId: string;
     returnUrl: string;
@@ -56,6 +59,7 @@ export function createStripeGateway(
           customer: params.customerId,
           "line_items[0][price]": params.priceId,
           "line_items[0][quantity]": "1",
+          "adaptive_pricing[enabled]": "false",
           success_url: params.successUrl,
           cancel_url: params.cancelUrl,
           client_reference_id: params.userId,
@@ -63,16 +67,22 @@ export function createStripeGateway(
           "metadata[product_code]": params.productCode,
           ...(params.mode === "subscription"
             ? {
-                "subscription_data[metadata][user_id]": params.userId,
-                "subscription_data[metadata][product_code]": params.productCode,
-              }
+              "subscription_data[metadata][user_id]": params.userId,
+              "subscription_data[metadata][product_code]": params.productCode,
+            }
             : {
-                "payment_intent_data[metadata][user_id]": params.userId,
-                "payment_intent_data[metadata][product_code]":
-                  params.productCode,
-              }),
+              "payment_intent_data[metadata][user_id]": params.userId,
+              "payment_intent_data[metadata][product_code]": params.productCode,
+            }),
         },
         secret,
+      ),
+    retrievePrice: (priceId) =>
+      stripeRequest<StripePrice>(
+        `prices/${encodeURIComponent(priceId)}`,
+        {},
+        secret,
+        "GET",
       ),
     createBillingPortalSession: (params) =>
       stripeRequest<{ id: string; url: string }>(
@@ -90,14 +100,15 @@ async function stripeRequest<T extends StripeResponse>(
   path: string,
   params: Record<string, string>,
   secret: string,
+  method: "GET" | "POST" = "POST",
 ): Promise<T> {
   const response = await fetch(`https://api.stripe.com/v1/${path}`, {
-    method: "POST",
+    method,
     headers: {
       authorization: `Bearer ${secret}`,
       "content-type": "application/x-www-form-urlencoded",
     },
-    body: new URLSearchParams(params),
+    ...(method === "POST" ? { body: new URLSearchParams(params) } : {}),
   });
   const payload = (await response.json()) as T;
   if (!response.ok) {
