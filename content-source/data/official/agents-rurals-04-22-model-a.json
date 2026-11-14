@@ -1,7 +1,7 @@
 {
   "examId": "agents-rurals-04-22-model-a",
   "title": "Convocatòria 04/22 · Model A",
-  "pdfUrl": "content-source/documents/official/agents-rurals-04-22-model-a-questionari.pdf",
+  "pdfUrl": "documents/official/agents-rurals-04-22-model-a-questionari.pdf",
   "questions": [
     {
       "id": 1,
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 60,
-      "question": "Catalunya té una extensió de 32.108 km i, físicament, està delimitada:",
+      "question": "Catalunya té una extensió de 32.108 km² i, físicament, està delimitada:",
       "options": [
         "Al nord amb Andorra i l’estat francès, a l’oest amb l’Aragó i al sud amb el País Valencià.",
         "Al nord per la serralada dels Pirineus, al sud i a l’est per la mar Mediterrània i a l’oest per la depressió de l’Ebre.",

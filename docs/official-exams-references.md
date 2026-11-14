@@ -12,7 +12,7 @@ normalizado únicamente en espacios para tolerar saltos de línea del PDF.
 | Convocatòria 01/24 · Model A | 80 | 80 | 0 |
 | **Total** | **240** | **240** | **0** |
 
-Vuit referències tenen `needsReview: true`: la pàgina i l’anchor són literals i
+Set referències tenen `needsReview: true`: la pàgina i l’anchor són literals i
 comprovables, però la correlació automàtica és aproximada i queda identificada
 per a revisió editorial abans d’una publicació remota.
 
