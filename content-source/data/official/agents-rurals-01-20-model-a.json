@@ -1,7 +1,7 @@
 {
   "examId": "agents-rurals-01-20-model-a",
   "title": "Convocatòria 01/20 · Model A",
-  "pdfUrl": "content-source/documents/official/agents-rurals-01-20-model-a-questionari.pdf",
+  "pdfUrl": "documents/official/agents-rurals-01-20-model-a-questionari.pdf",
   "questions": [
     {
       "id": 1,
@@ -955,7 +955,7 @@
       "question": "L’article 9 bis del Reial decret 849/1986, d’11 d’abril, pel qual s’aprova el Reglament del Domini Públic Hidràulic (DPH), que desenvolupa els títols preliminar, I, IV, V, VI, VII i VIII del text refós de la Llei d’aigües, aprovat pel Reial decret legislatiu 1/2001, de 20 de juliol, estableix les limitacions als usos, en la situació bàsica de sòl rural, en la zona de flux preferent. Quins d’aquests usos són permesos?",
       "options": [
         "Les instalꞏlacions permanents d’aparcaments de vehicles en superfície.",
-        "La construcció de petites edificacions destinades a usos agrícoles, de 40 m de superfície màxima, de manera excepcional.",
+        "La construcció de petites edificacions destinades a usos agrícoles, de 40 m² de superfície màxima, de manera excepcional.",
         "Les granges d’animals que s’han d’incloure en el Registre d’Explotacions Ramaderes.",
         "Les acampades, les zones destinades a l’allotjament en els càmpings i els edificis d’usos vinculats."
       ],
@@ -1399,10 +1399,10 @@
       "id": 67,
       "question": "Segons la Llei 6/1988, de 30 de març, forestal de Catalunya, en els terrenys forestals, la manca de resolució expressa d’una rompuda de terrenys per a l’establiment d’activitats agropecuàries:",
       "options": [
-        "Té efectes estimatoris per a les rompudes en superfícies majors de 1.000 m en zones incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes en superfícies majors de 1.000 m² en zones incloses en la xarxa Natura 2000.",
         "Té efectes estimatoris per a les rompudes en superfícies que afecten espais naturals de protecció especial.",
-        "Té efectes estimatoris per a les rompudes de fins a 1.000 m en zones no incloses en la xarxa Natura 2000.",
-        "Té efectes estimatoris per a les rompudes de fins a 1.000 m en zones incloses en la xarxa Natura 2000."
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones no incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones incloses en la xarxa Natura 2000."
       ],
       "correctAnswer": 2,
       "pdfReference": {

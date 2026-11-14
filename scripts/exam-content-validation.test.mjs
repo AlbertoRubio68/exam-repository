@@ -1,5 +1,6 @@
-import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
@@ -19,6 +20,7 @@ function item(overrides = {}) {
 function exam(overrides = {}) {
   return {
     examId: "exam-1",
+    pdfUrl: "documents/exam-1.pdf",
     questions: [
       {
         id: 1,
@@ -63,5 +65,57 @@ describe("exam content validation", () => {
     assert.doesNotThrow(() => validateExamConfig(exam({
       questions: [{ ...exam().questions[0], correctAnswer: null, annulled: true }],
     }), item()));
+  });
+
+  it("rechaza pdfUrl que no use la ruta relativa canónica", () => {
+    assert.throws(
+      () => validateExamConfig(exam({ pdfUrl: "content-source/documents/exam-1.pdf" }), item()),
+      /pdfUrl.*canónica/i,
+    );
+  });
+
+  it("preserva las unidades oficiales y las rutas canónicas de los tres Model A", async () => {
+    const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+    const files = [
+      "agents-rurals-01-20-model-a.json",
+      "agents-rurals-04-22-model-a.json",
+      "agents-rurals-01-24-model-a.json",
+    ];
+    const exams = await Promise.all(files.map(async (file) =>
+      JSON.parse(await readFile(join(root, "content-source/data/official", file), "utf8"))));
+    const exam0120 = exams[0];
+    const exam0422 = exams[1];
+
+    assert.deepEqual(exam0120.questions[45].options, [
+      "Les instalꞏlacions permanents d’aparcaments de vehicles en superfície.",
+      "La construcció de petites edificacions destinades a usos agrícoles, de 40 m² de superfície màxima, de manera excepcional.",
+      "Les granges d’animals que s’han d’incloure en el Registre d’Explotacions Ramaderes.",
+      "Les acampades, les zones destinades a l’allotjament en els càmpings i els edificis d’usos vinculats.",
+    ]);
+    assert.equal(
+      exam0120.questions[66].options[0],
+      "Té efectes estimatoris per a les rompudes en superfícies majors de 1.000 m² en zones incloses en la xarxa Natura 2000.",
+    );
+    assert.equal(
+      exam0120.questions[66].options[2],
+      "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones no incloses en la xarxa Natura 2000.",
+    );
+    assert.equal(
+      exam0120.questions[66].options[3],
+      "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones incloses en la xarxa Natura 2000.",
+    );
+    assert.equal(
+      exam0422.questions[59].question,
+      "Catalunya té una extensió de 32.108 km² i, físicament, està delimitada:",
+    );
+    assert.equal(
+      exams.flatMap((current) => current.questions)
+        .filter((question) => question.studyReference?.needsReview === true).length,
+      7,
+    );
+    assert.deepEqual(
+      exams.map((current) => current.pdfUrl),
+      files.map((file) => `documents/official/${file.replace(/\.json$/, "-questionari.pdf")}`),
+    );
   });
 });

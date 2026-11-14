@@ -12,6 +12,8 @@ function stableId(value) {
     .toLowerCase();
 }
 
+const CANONICAL_PDF_URL = /^documents\/(?:[A-Za-z0-9._-]+\/)*[A-Za-z0-9._-]+\.pdf$/;
+
 function sourcePath(sourceRoot, relativePath, label) {
   assertCondition(
     typeof relativePath === "string" &&
@@ -58,6 +60,10 @@ export function validateExamConfig(exam, item) {
       stableId(exam.examId) === stableId(item.id) &&
       Array.isArray(exam.questions),
     `El JSON ${item.id} no cumple el esquema ExamConfig`,
+  );
+  assertCondition(
+    typeof exam.pdfUrl === "string" && CANONICAL_PDF_URL.test(exam.pdfUrl),
+    `${item.id}: pdfUrl no usa la ruta relativa canónica documents/...pdf`,
   );
   assertCondition(
     exam.questions.length === item.questionCount,
