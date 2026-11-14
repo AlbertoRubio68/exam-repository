@@ -85,6 +85,9 @@ export class QuestionPanel {
 
   /** Pide consultar en la guía de estudio la pregunta visible. */
   openStudyReference(question: ExamQuestion): void {
+    if (question.studyReference.status === 'unmapped') {
+      return;
+    }
     this.studyReferenceRequested.emit(question.studyReference);
   }
 

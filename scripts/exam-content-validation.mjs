@@ -100,14 +100,24 @@ export function validateExamConfig(exam, item) {
       Number.isInteger(question.pdfReference?.page) && question.pdfReference.page > 0,
       `${item.id}: pregunta ${question.id} sin página de cuestionario`,
     );
+    const studyReference = question.studyReference;
+    const unmapped = studyReference?.status === "unmapped";
     assertCondition(
-      question.studyReference &&
-        Number.isInteger(question.studyReference.page) && question.studyReference.page > 0 &&
-        typeof question.studyReference.label === "string" &&
-          question.studyReference.label.trim() &&
-          typeof question.studyReference.anchor === "string" &&
-          question.studyReference.anchor.trim(),
-      `${item.id}: pregunta ${question.id} sin referencia de guía completa`,
+      studyReference &&
+        typeof studyReference.label === "string" &&
+        studyReference.label.trim() &&
+        (unmapped
+          ? typeof studyReference.reason === "string" &&
+            studyReference.reason.trim() &&
+            studyReference.page === 0 &&
+            !studyReference.anchor
+          : Number.isInteger(studyReference.page) &&
+            studyReference.page > 0 &&
+            typeof studyReference.anchor === "string" &&
+            studyReference.anchor.trim()),
+      unmapped
+        ? `${item.id}: pregunta ${question.id} bloqueada con anchor publicable o motivo ausente`
+        : `${item.id}: pregunta ${question.id} sin referencia de guía completa`,
     );
     assertCondition(
       typeof question.explanation === "string" && question.explanation.trim(),

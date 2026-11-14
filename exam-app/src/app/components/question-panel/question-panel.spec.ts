@@ -193,6 +193,29 @@ describe('QuestionPanel', () => {
     ]);
   });
 
+  it('no ofrece navegación cuando la referencia está bloqueada', () => {
+    const blocked: ExamQuestion[] = [{
+      ...questions[0],
+      studyReference: {
+        status: 'unmapped',
+        page: 0,
+        label: 'No mapeada',
+        reason: 'Anchor no localizado en la página declarada',
+      },
+    }];
+    const fixture = createPanel(0, blocked);
+    const element = fixture.nativeElement as HTMLElement;
+    const emitted: StudyReference[] = [];
+    fixture.componentInstance.studyReferenceRequested.subscribe((reference) =>
+      emitted.push(reference),
+    );
+
+    expect(element.querySelector('[data-testid="question-study-reference"]')).toBeNull();
+    expect(element.querySelector('[data-testid="question-study-reference-blocked"]')).not.toBeNull();
+    fixture.componentInstance.openStudyReference(blocked[0]);
+    expect(emitted).toEqual([]);
+  });
+
   it('muestra un aviso si el examen no tiene preguntas', () => {
     const fixture = createPanel(0, []);
     expect(text(fixture)).toContain('No hay preguntas disponibles');

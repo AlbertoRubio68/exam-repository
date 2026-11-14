@@ -18,6 +18,7 @@ import {
   validateCatalogItem,
   validateExamConfig,
 } from "./exam-content-validation.mjs";
+import { verifyStudyReferenceReport } from "./study-reference-validation.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const BUCKET = "exam-content";
@@ -167,6 +168,7 @@ async function clearCurrentVersion(url, serviceRole, examId, dryRun) {
 }
 
 const args = parseArgs(process.argv.slice(2));
+await verifyStudyReferenceReport({ sourceRoot: args.source });
 const supabaseUrl = (process.env.SUPABASE_URL ?? "").replace(/\/$/, "");
 const serviceRole = process.env.SUPABASE_SERVICE_ROLE_KEY;
 if (!supabaseUrl && !args.dryRun) throw new Error("Falta SUPABASE_URL");

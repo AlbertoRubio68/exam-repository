@@ -1,4 +1,594 @@
 {
   "generatedFrom": "content-source/documents/guia-estudi-agentrural.pdf",
-  "unmapped": []
+  "validation": "scripts/study-reference-validation.mjs",
+  "unmapped": [
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 1,
+      "page": 316,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 2,
+      "page": 479,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 6,
+      "page": 597,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 7,
+      "page": 53,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 12,
+      "page": 75,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 13,
+      "page": 412,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 16,
+      "page": 225,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 19,
+      "page": 147,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 20,
+      "page": 37,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 21,
+      "page": 37,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 23,
+      "page": 442,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 27,
+      "page": 464,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 30,
+      "page": 292,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 31,
+      "page": 403,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 33,
+      "page": 78,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 36,
+      "page": 174,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 48,
+      "page": 19,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 52,
+      "page": 372,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 59,
+      "page": 395,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 63,
+      "page": 35,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 64,
+      "page": 493,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 69,
+      "page": 327,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 72,
+      "page": 603,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 80,
+      "page": 479,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 3,
+      "page": 28,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 5,
+      "page": 461,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 6,
+      "page": 198,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 7,
+      "page": 35,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 8,
+      "page": 339,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 10,
+      "page": 148,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 13,
+      "page": 98,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 15,
+      "page": 108,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 16,
+      "page": 359,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 23,
+      "page": 72,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 26,
+      "page": 525,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 28,
+      "page": 395,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 29,
+      "page": 175,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 30,
+      "page": 20,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 31,
+      "page": 305,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 35,
+      "page": 200,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 41,
+      "page": 601,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 42,
+      "page": 172,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 43,
+      "page": 436,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 45,
+      "page": 229,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 46,
+      "page": 435,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 48,
+      "page": 262,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 51,
+      "page": 456,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 53,
+      "page": 548,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 54,
+      "page": 416,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 58,
+      "page": 192,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 63,
+      "page": 233,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 66,
+      "page": 472,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 70,
+      "page": 359,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 72,
+      "page": 291,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 74,
+      "page": 440,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 75,
+      "page": 227,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-04-22-model-a",
+      "questionId": 79,
+      "page": 308,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 1,
+      "page": 410,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 2,
+      "page": 53,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 4,
+      "page": 366,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 8,
+      "page": 192,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 14,
+      "page": 350,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 18,
+      "page": 317,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 19,
+      "page": 454,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 20,
+      "page": 52,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 22,
+      "page": 198,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 23,
+      "page": 194,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 26,
+      "page": 284,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 27,
+      "page": 407,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 28,
+      "page": 28,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 29,
+      "page": 187,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 31,
+      "page": 263,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 32,
+      "page": 172,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 34,
+      "page": 228,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 35,
+      "page": 419,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 36,
+      "page": 464,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 37,
+      "page": 285,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 40,
+      "page": 97,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 41,
+      "page": 375,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 42,
+      "page": 227,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 44,
+      "page": 148,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 45,
+      "page": 350,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 46,
+      "page": 406,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 52,
+      "page": 337,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 54,
+      "page": 330,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 55,
+      "page": 484,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 56,
+      "page": 328,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 60,
+      "page": 495,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 62,
+      "page": 224,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 64,
+      "page": 545,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 66,
+      "page": 512,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 68,
+      "page": 502,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 69,
+      "page": 604,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 70,
+      "page": 520,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 72,
+      "page": 318,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 73,
+      "page": 411,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 74,
+      "page": 422,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-24-model-a",
+      "questionId": 78,
+      "page": 547,
+      "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    }
+  ]
 }

@@ -21,12 +21,16 @@ export interface PdfReference {
  * del cuadernillo del cuestionario y no se usa para el botón «Veure a la guia».
  */
 export interface StudyReference {
-  /** Página física (1-based) del PDF de la guía de estudio. */
+  /** Estado de auditoría; `unmapped` bloquea la navegación y la publicación trazable. */
+  status?: 'verified' | 'unmapped';
+  /** Página física (1-based) del PDF de la guía de estudio. Es 0 cuando está bloqueada. */
   page: number;
   /** Tema / sección / título legible de la guía. */
   label: string;
   /** Texto de anclaje verificado en la guía, para trazabilidad. */
   anchor?: string;
+  /** Motivo obligatorio cuando la referencia está bloqueada. */
+  reason?: string;
   /** `true` cuando la asignación de página es aproximada y requiere revisión humana. */
   needsReview?: boolean;
 }
