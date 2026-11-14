@@ -1,5 +1,41 @@
 [
   {
+    "id": "agents-rurals-01-20-model-a",
+    "title": "Convocatòria 01/20 · Model A",
+    "subtitle": "Qüestionari oficial de coneixements",
+    "category": "official",
+    "questionCount": 80,
+    "durationMinutes": 90,
+    "available": true,
+    "dataFile": "data/official/agents-rurals-01-20-model-a.json",
+    "pdfFile": "documents/official/agents-rurals-01-20-model-a-questionari.pdf",
+    "correctionPdfFile": "documents/official/agents-rurals-01-20-model-a-plantilla.pdf"
+  },
+  {
+    "id": "agents-rurals-04-22-model-a",
+    "title": "Convocatòria 04/22 · Model A",
+    "subtitle": "Qüestionari oficial de coneixements",
+    "category": "official",
+    "questionCount": 80,
+    "durationMinutes": 90,
+    "available": true,
+    "dataFile": "data/official/agents-rurals-04-22-model-a.json",
+    "pdfFile": "documents/official/agents-rurals-04-22-model-a-questionari.pdf",
+    "correctionPdfFile": "documents/official/agents-rurals-04-22-model-a-plantilla.pdf"
+  },
+  {
+    "id": "agents-rurals-01-24-model-a",
+    "title": "Convocatòria 01/24 · Model A",
+    "subtitle": "Qüestionari oficial de coneixements",
+    "category": "official",
+    "questionCount": 80,
+    "durationMinutes": 90,
+    "available": true,
+    "dataFile": "data/official/agents-rurals-01-24-model-a.json",
+    "pdfFile": "documents/official/agents-rurals-01-24-model-a-questionari.pdf",
+    "correctionPdfFile": "documents/official/agents-rurals-01-24-model-a-plantilla.pdf"
+  },
+  {
     "id": "agents-rurals-01-23-model-a",
     "title": "Convocatòria 01/23 · Model A",
     "subtitle": "Qüestionari oficial de coneixements",

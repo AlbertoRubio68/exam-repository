@@ -1,0 +1,1693 @@
+{
+  "examId": "agents-rurals-01-20-model-a",
+  "title": "Convocatòria 01/20 · Model A",
+  "pdfUrl": "content-source/documents/official/agents-rurals-01-20-model-a-questionari.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona un ciutadà que ha capturat 10 kg de crancs blaus americans (Callinectes sapidus) en una cala de la Costa Daurada, que manté vius. A requeriment dels agents, mostra com a única documentació la llicència de pesca marítima recreativa en vigor. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "No cal fer res si les captures són per a consum propi i no es comercialitzen, ja que disposa de la llicència corresponent en vigor.",
+        "Cal denunciar-lo per pescar espècies exòtiques invasores i fer el comís dels exemplars i dels estris emprats.",
+        "Cal informar-lo que ha de sacrificar els exemplars capturats immediatament, atès que és una espècie declarada exòtica invasora.",
+        "Cal denunciar-lo per mariscar ilꞏlegalment i comissar tots els exemplars capturats i els estris emprats."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 316,
+        "label": "Guia d'estudi · pàgina 316",
+        "anchor": "a blanca (Blicca bjoerkna), la carpa herbívora (Ctenopharyngodon idella), el cranc blau (Callinectes sapidus), el foxí (Phoxinus bigerri, Phoxinus septimaniae i Phoxinus phoxinus) i qualsevol espècie de nova aparició que no sigui considerada autòctona legalment s’han de sacrificar en el moment de"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 2,
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona un habitatge residencial en sòl no urbanitzable inclòs en un Espai d’Interès Natural. La persona propietària del terreny va contractar una arquitecta per dirigir les obres de construcció. El constructor va executar les obres seguint les instruccions de l’arquitecta. Les obres disposaven de la llicència urbanística corresponent per a la construcció d’un magatzem agrícola, amb l’informe favorable del tècnic municipal, i d’acord amb la solꞏlicitud presentada per la persona propietària del terreny. Quina és l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb els articles 319.1 i 320 del Codi Penal, amb la persona propietària del terreny, el constructor i el tècnic municipal com a únics responsables.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb l’article 319.2 del Codi Penal, amb l’arquitecta que va dirigir l’obra com a única responsable.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb els articles 319.2 i 320 del Codi Penal, amb la persona propietària del terreny i el tècnic municipal com a únics responsables.",
+        "Cal tramitar un atestat per presumpte delicte urbanístic d’acord amb l’article 319.1 del Codi Penal, amb la persona propietària del terreny, l’arquitecta i el constructor com a únics responsables."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 479,
+        "label": "Guia d'estudi · pàgina 479",
+        "anchor": "les noves construccions o la reutilització de les existents per a destinar-les a l’ús d’habitatge familiar estan directament i justificadament asso- ciades a una explotació rústica quan concorrin les circumstàncies següents: • Que el nou habitatge familiar se situï en un municipi rural amb una p"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 3,
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona uns terrenys afectats per una activitat extractiva fora d’ús, en fase de restauració. La persona titular de l’activitat, que no és propietària dels terrenys, està reblint l’excavació amb residus de la construcció sense classificar. Aquests residus, els hi porta una empresa constructora no inclosa al Registre de Gestors de Residus. En qui recau la responsabilitat de la infracció, d’acord amb el Decret legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el text refós de la Llei reguladora dels residus?",
+      "options": [
+        "Responsabilitat de l’empresa constructora com a productora, posseïdora i responsable de la classificació en origen i gestió correcta dels residus, i com a generadora d’un dipòsit ilꞏlegal de residus.",
+        "Responsabilitat subsidiària entre la persona titular de l’activitat extractiva fora d’ús, com a promotora/gestora no autoritzada d’un dipòsit ilꞏlegal de residus, i la persona propietària dels terrenys, com a posseïdora dels residus.",
+        "Responsabilitat solidària entre l’empresa constructora, com a posseïdora, i la persona titular de l’activitat extractiva, com a posseïdora i gestora no autoritzada i com a generadora d’un dipòsit ilꞏlegal de residus, amb responsabilitat subsidiària de la persona propietària dels terrenys.",
+        "Responsabilitat solidària entre l’empresa constructora, com a productora dels residus, i la persona propietària del terreny, com a posseïdora i gestora d’un dipòsit ilꞏlegal de residus, amb responsabilitat subsidiària municipal com a Administració competent en residus."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 521,
+        "label": "Guia d'estudi · pàgina 521",
+        "anchor": "sona física o jurídica que executa l’obra de construcció o demolició, com ara la persona constructora, els o les subcontractistes o els treballadors i treballadores autònoms. En tot cas, no tenen la consideració de persona posseïdora de residus de construcció i demolició els treballadors i les t"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 4,
+      "question": "Quina espècie de flora correspon a la descripció següent? Arbre perennifoli de creixement ràpid; escorça grisenca o blanca; molt ramificat, branques anguloses i pubescents; fulles bipinnades, cadascuna dividida en 25-40 parells de folíols, amb l’anvers glabre i el revers tomentós; inflorescències en glomèruls globosos; flors grogues; fruit en llegum; floreix d’hivern a començaments de primavera.",
+      "options": [
+        "Ailant (Ailanthus altíssima).",
+        "Robínia (Robinia pseudoacacia).",
+        "Negundo (Acer negundo).",
+        "Mimosa (Acacia dealbata)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 312,
+        "label": "Guia d'estudi · pàgina 312",
+        "anchor": "kame SI, per sentència TS NO NO Womersleyella setacea SI NO SI Flora Acacia dealbata Mimosa SI NO SI Acacia melanoxylon Acàcia de fusta negra SI NO SI Acacia saligna Mimosa blava NO SI SI Agave americana Atzavara, Figuerassa SI NO SI Ailanthus altissima Ailant, arbre pudent SI SI SI Altern"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 5,
+      "question": "D’acord amb Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’espècies silvestres en règim de protecció especial i del Catàleg espanyol d’espècies amenaçades, les espècies declarades Amenaçades es classifiquen en:",
+      "options": [
+        "Molt sensibles i sensibles.",
+        "Protecció especial i classificades en el Llistat.",
+        "Protegides i amenaçades.",
+        "Perill d’extinció i vulnerables."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 399,
+        "label": "Guia d'estudi · pàgina 399",
+        "anchor": "mentada d’acord amb el Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’Espècies Silvestres en Règim de Protecció Especial i del Catàleg Espanyol d’Espècies Amenaçades, passaran a formar part d’aquest Catàleg amb una categoria equivalent a la que tinguin a escala estata"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 6,
+      "question": "Amb la brúixola orientada al nord, es comprova que el vent bufa en direcció als 135 graus. Com s’anomena aquest vent?",
+      "options": [
+        "Mestral.",
+        "Xaloc.",
+        "Garbí.",
+        "Gregal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 597,
+        "label": "Guia d'estudi · pàgina 597",
+        "anchor": "component nord: la tramuntana (que bufa del nord), especialment a l’Alt Em- pordà, i el mestral (del nord-oest), al sud de Catalunya. Les velocitats mitjanes anuals del vent (mesurades a 10 m del a la costa i a la Vall d’Aran. En canvi, les planes de ponent i els secto valls presenten registres"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 7,
+      "question": "Assenyaleu la resposta incorrecta en relació amb el còmput de terminis establert a la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Quan un dia sigui hàbil en el municipi o la comunitat autònoma en què resideix l’interessat, i inhàbil a la seu de l’òrgan administratiu, o al revés, es considera inhàbil en tot cas.",
+        "El calendari de dies inhàbils als efectes de còmput de terminis aprovat per les comunitats autònomes ha de comprendre els dies inhàbils de les entitats locals corresponents al seu àmbit territorial, a les quals és aplicable.",
+        "Si el termini es fixa en mesos o anys, aquests es computen a partir de l’endemà d’aquell en què tingui lloc la notificació o publicació de l’acte de què es tracti, o des del següent a aquell en què es produeixi l’estimació o la desestimació per silenci administratiu.",
+        "Quan els terminis s’assenyalin per dies, s’entén que aquests dies són hàbils, i només se n’exclouen del còmput els diumenges i els declarats festius."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 53,
+        "label": "Guia d'estudi · pàgina 53",
+        "anchor": "per llei o en el dret de la Unió Europea es disposi un altre còmput, quan els terminis s’assenyalin per hores, s’entén que aquestes són hàbils. Són hàbils totes les hores del dia que formin part d’un dia hàbil. Els terminis expressats per hores es compten d’hora en hora i de minut en minut des de"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 8,
+      "question": "Assenyaleu la resposta incorrecta en relació amb la declaració de lesivitat dels actes anulꞏ lables que estableix la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Si, un cop transcorregut el termini de sis mesos des de la iniciació del procediment, no s’ha declarat la lesivitat, es produeix la caducitat del procediment.",
+        "Les administracions públiques poden impugnar davant l’ordre jurisdiccional contenciós administratiu els actes desfavorables per als interessats que siguin anulꞏlables amb la seva declaració prèvia de lesivitat per a l’interès públic.",
+        "Si l’acte prové de l’Administració general de l’Estat o de les comunitats autònomes, la declaració de lesivitat l’ha d’adoptar l’òrgan de cada Administració competent en la matèria.",
+        "Si l’acte prové de les entitats que integren l’Administració local, la declaració de lesivitat l’ha d’adoptar el ple de la corporació o, si no, l’òrgan colꞏlegiat superior de l’entitat."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 58,
+        "label": "Guia d'estudi · pàgina 58",
+        "anchor": "t de ple dret que preveu la mateixa normativa (article 106 LPACAP). b. La declaració de lesivitat d’actes favorables que siguin anul·lables per, posteriorment, demanar-ne l’anul·lació als tribunals contenciosos administratius (article 107 LPACAP). c. La revocació d’actes desfavorables o de grava"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 9,
+      "question": "D’acord amb el Decret 2612/1974, de 9 d’agost, pel que es reglamenta el funcionament de les reserves nacionals de caça, aquestes són grans espais d’importants característiques naturals i de gestió pública on només hi poden caçar:",
+      "options": [
+        "Els caçadors que participen d’una subhasta o d’un concurs públic, independentment del seu origen, mitjançant el pagament d’un preu superior al valor de sortida fixat.",
+        "Els caçadors que tinguin la consideració de caçadors locals, i socis de societats de caçadors locals, autonòmics, europeus o internacionals.",
+        "Els caçadors locals o de les societats de caçadors locals i els titulars de les àrees privades de caça.",
+        "Els caçadors autoritzats excepcionalment, quan hi ha danys a les collites."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 155,
+        "label": "Guia d'estudi · pàgina 155",
+        "anchor": "n de col·locar les parades de manera que quedin sempre protegides dels trets dels altres caçadors, i s’ha de procurar aprofitar a aquest efecte els accidents del terreny. Si no n’hi ha, els llocs s’han de situar a més de 250 metres. Cada cap de colla ha d’explicar abans de començar la cacera a to"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 10,
+      "question": "D’acord amb el Decret 266/2007, de 4 de desembre, pel qual s’aprova el Reglament del Cos d’Agents Rurals, l’escala bàsica comprèn les categories següents:",
+      "options": [
+        "Agent auxiliar, agent i agent major.",
+        "Agent, agent major i inspector o inspectora.",
+        "Agent, agent major i sotsinspector o sotsinspectora.",
+        "Agent, agent major i oficial o oficiala."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 108,
+        "label": "Guia d'estudi · pàgina 108",
+        "anchor": "següents: a) Escala bàsica, que comprèn les categories d’agent, agent major i oficial o oficiala. b) Escala executiva, que comprèn la categoria de sotsinspector o sotsinspectora. c) Escala superior, que comprèn la categoria d’inspector o inspectora."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 11,
+      "question": "D’acord amb l’article 119 de l’Estatut d’Autonomia de Catalunya, la Generalitat té competència compartida en:",
+      "options": [
+        "El busseig professional.",
+        "La regulació i la gestió dels recursos pesquers i la delimitació d’espais protegits.",
+        "L’ordenació del sector pesquer.",
+        "La regulació del règim d’intervenció administrativa de la caça i la pesca."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 31,
+        "label": "Guia d'estudi · pàgina 31",
+        "anchor": "a a l’Estatut de Catalunya La competència en matèria de medi ambient és una competència compartida entre l’Estat espanyol i les comunitats autònomes, d’acord amb l’article 149.1.23 i l’article 144 de l’Estatut d’autonomia de Catalunya. En aquesta línia, l’article 149.1.23 de la Constitució espan"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 12,
+      "question": "D’acord amb l’article 131.2 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, els contractes que subscriguin les administracions públiques s’han d’adjudicar ordinàriament utilitzant una pluralitat de criteris d’adjudicació basats en el principi de:",
+      "options": [
+        "Millor relació termini d’execució-qualitat.",
+        "Millor relació cost-benefici.",
+        "Millor relació termini d’execució-preu.",
+        "Millor relació qualitat-preu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 75,
+        "label": "Guia d'estudi · pàgina 75",
+        "anchor": "ei de l’Administració de la Generalitat (LIPSAG). L’article 1 LIPSAP estableix els tres principis pels quals es regeix el règim d’incompatibilitats: 1. Principi de dedicació a un sol lloc de treball, d’acord amb el qual el personal comprès en l’àmbit d’aplicació de la Llei d’incompatibilitats no"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 13,
+      "question": "D’acord amb l’article 26 de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, la inclusió d’un hàbitat en el Catàleg d’hàbitats en perill de desaparició té els efectes següents:",
+      "options": [
+        "Una superfície adient serà inclosa en algun instrument de gestió o figura de protecció d’espais naturals, nova o ja existent, i l’Administració competent definirà i prendrà les mesures necessàries per frenar-ne la recessió i eliminar el risc de desaparició d’aquests hàbitats.",
+        "Les comunitats autònomes prohibiran totes les activitats, incloses les tradicionals, en l’àmbit dels hàbitats en perill de desaparició per frenar-ne la recessió i eliminar el risc de desaparició d’aquests hàbitats en els instruments de planificació i d’altre tipus adequats a aquestes finalitats.",
+        "Tots els terrenys naturals o espais naturals de protecció especial sense excepció que incloguin hàbitats inclosos en el Catàleg d’hàbitats en perill de desaparició hauran de ser inclosos als espais de la xarxa Natura 2000 europea.",
+        "Aquests hàbitats no podran ser alterats o ésser objecte d’un aprofitament forestal, cinegètic, piscícola o de similar naturalesa, i caldrà elaborar i aprovar el Catàleg detallat d’hàbitats amenaçats i aplicar-lo a cada espai natural de protecció especial."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 412,
+        "label": "Guia d'estudi · pàgina 412",
+        "anchor": "xistent. — L’Administració competent ha de definir i prendre les mesures necessàries per frenar la re- cessió i eliminar el risc de desaparició d’aquests hàbitats en els instruments de planificació i d’un altre tipus adequats a aquests fins. 13.1.2.4. Espais naturals protegits D’acord amb la Ll"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 14,
+      "question": "D’acord amb l’article 4 de la Llei 29/2010, del 3 d'agost, de l'ús dels mitjans electrònics al sector públic de Catalunya, la incorporació dels mitjans electrònics en les actuacions del sector públic de Catalunya ha d’ésser informada per uns principis. Assenyaleu la resposta incorrecta:",
+      "options": [
+        "Neutralitat tecnològica, cooperació i colꞏlaboració.",
+        "Proporcionalitat, transparència i participació.",
+        "Qualitat, seguretat i publicitat.",
+        "Proximitat, accessibilitat i legalitat."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 53,
+        "label": "Guia d'estudi · pàgina 53",
+        "anchor": "cle 22). c) Dret a un servei públic de qualitat (article 23). d) Dret a l’ús de mitjans electrònics (article 24). e) Dret a la presentació de sol·licituds, comunicacions i altres documents (article 25). 3.3. Els terminis El termini és el període de temps dins del qual s’ha de realitzar un acte"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 15,
+      "question": "D’acord amb l’article 42.1 de la Llei 22/2009, del 23 de desembre, d’ordenació sostenible de la pesca en aigües continentals, cal estar en possessió de la llicència de pesca i d’un permís de pesca per a pescar en:",
+      "options": [
+        "Una zona de pesca lliure.",
+        "Un vedat de pesca.",
+        "Una zona de pesca controlada.",
+        "Un refugi de pesca."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 226,
+        "label": "Guia d'estudi · pàgina 226",
+        "anchor": "- tives i de la resta d’excepcions establertes per aquesta Llei. L’únic requeriment per pescar en les zones de pesca lliure sense mort és estar en possessió de la llicència pertinent. Les zones de pesca lliure sense mort han d’ésser establertes pel Pla d’ordenació de la pesca en aigües continen"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 16,
+      "question": "D’acord amb la Resolució anual per la qual s’ordena la pesca a les aigües continentals de Catalunya, les aigües de pesca de Catalunya es classifiquen, d’acord amb les espècies que s’hi pesquen i els moments de l’any en què la pesca està autoritzada en:",
+      "options": [
+        "Aigües de salmònids, aigües de ciprínids de baixa muntanya, aigües de ciprínids d’alta muntanya i aigües de pesca professional.",
+        "Zones de pesca professional, aigües de salmònids, aigües de ciprínids i aigües de pesca lliures.",
+        "Aigües de ciprínids, aigües de salmònids de baixa muntanya, aigües de salmònids d’alta muntanya i zones intensives.",
+        "Zones intensives, aigües de pesca lliures, aigües de ciprínids de baixa muntanya i aigües de salmònids d’alta muntanya."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 225,
+        "label": "Guia d'estudi · pàgina 225",
+        "anchor": "que se subdivideixen en aigües d’alta muntanya i aigües de baixa muntanya. b) Aigües de ciprínids. El departament competent en matèria de pesca no professional en aigües continentals ha de classi- ficar les aigües continentals d’acord amb les categories a què fa referència l’apartat anterior. Aq"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 17,
+      "question": "D’acord amb l’article 5.3 del Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’espècies silvestres en règim de protecció especial i del Catàleg espanyol d’espècies amenaçades, aquest Llistat i aquest Catàleg són:",
+      "options": [
+        "Estratègies de conservació d’espècies amenaçades, amb una relació de les causes d’amenaça que van motivar-ne la inclusió.",
+        "Relacions d’espècies amenaçades elaborades per la Unió Internacional per a la Conservació de la Natura.",
+        "Registres públics de caràcter administratiu i d’àmbit estatal.",
+        "Documents científics que detallen les espècies incloses al Catàleg i les causes d’amenaça que van motivar-ne la inclusió."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 399,
+        "label": "Guia d'estudi · pàgina 399",
+        "anchor": "mentada d’acord amb el Reial decret 139/2011, de 4 de febrer, per al desenvolupament del Llistat d’Espècies Silvestres en Règim de Protecció Especial i del Catàleg Espanyol d’Espècies Amenaçades, passaran a formar part d’aquest Catàleg amb una categoria equivalent a la que tinguin a escala estata"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 18,
+      "question": "D’acord amb l’article 64.5 de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, la declaració d’una espècie com a Espècie Exòtica Invasora implica la prohibició genèrica de...",
+      "options": [
+        "El seu consum, comerç, importació i explotació d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva possessió, transport, tràfic i comerç d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva exhibició, captura, ús i aprofitament d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva caça, pesca, explotació forestal i qualsevol altre aprofitament de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 316,
+        "label": "Guia d'estudi · pàgina 316",
+        "anchor": "el risc d’accidents de trànsit que representen i el fet que està esdevenint una espècie invasora, s’autoritza les persones caçadores per a la caça del porc vietnamita ensalvatgit i dels híbrids amb el porc senglar, tant durant la temporada hàbil de caça com en l’exercici de les autoritzacions ex"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 19,
+      "question": "D’acord amb l’article 7 de la Directiva 2009/147/CE, de 30 de novembre, relativa a la conservació de les aus silvestres, les espècies incloses al seu annex II NO podran ser caçades:",
+      "options": [
+        "Durant el trajecte als seus llocs d’hivernada ni durant els diferents estats de muda i recuperació després de la reproducció.",
+        "Durant els diferents estats de reproducció i de cria, ni durant el trajecte de retorn als seus llocs de nidificació.",
+        "Durant les seves migracions ni si es tracta d’espècies amb un estat deficient de conservació.",
+        "Durant les seves migracions, tant vers els llocs de cria com els d’hivernada, ni en els llocs de descans i els llocs de concentració."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 147,
+        "label": "Guia d'estudi · pàgina 147",
+        "anchor": "la biodiversitat. La caça també està afectada per reglaments (directament aplicables als estats membres) i per directi- ves europees (part de les quals s’integren en l’ordenament jurídic estatal). Per exemple, de la Directiva d’aus (Directiva 2009/147/CE del Parlament Europeu i del Consell, de 30"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 20,
+      "question": "D’acord amb l’article 8 de la Llei 13/1989, de 14 de desembre, d’organització, procediment i règim jurídic de l’Administració de la Generalitat de Catalunya, els òrgans centrals de l’Administració de la Generalitat són:",
+      "options": [
+        "Aquells que tenen competències relacionades amb l’acció exterior.",
+        "Els òrgans consultius del Govern.",
+        "Aquells la competència dels quals s’estén a tot el territori de Catalunya.",
+        "Aquells que tenen la seva seu a la capital de Catalunya."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 37,
+        "label": "Guia d'estudi · pàgina 37",
+        "anchor": "ei 13/1989). Els òrgans administratius de la Generalitat de Catalunya es classifiquen en centrals i territorials o pe- rifèrics i en consultius i actius (article 7 de la Llei 13/1989). 1. Els òrgans centrals de la Generalitat són aquells la competència dels quals s’estén a tot el territori de Ca"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 21,
+      "question": "D’acord amb l’Estatut d’Autonomia de Catalunya, el Govern pot dictar normes amb rang de llei per:",
+      "options": [
+        "Delegació del Parlament.",
+        "Delegació del Poder Judicial.",
+        "Avocació del Parlament.",
+        "Competència pròpia."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 37,
+        "label": "Guia d'estudi · pàgina 37",
+        "anchor": "itats pressupostàries, pot crear, en el si d’un departament, secretaries sectorials, amb rang orgànic de secretaria general, si l’especificitat o la com- plexitat tècnica o organitzativa d’un àmbit material determinat ho requereix, a les quals s’han d’atribuir les funcions que siguin determinades"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 22,
+      "question": "D’acord amb la classificació econòmica de les despeses dels pressupostos de la Generalitat de Catalunya, el capítol 6 correspon a:",
+      "options": [
+        "Transferències corrents.",
+        "Despeses de béns corrents i de serveis.",
+        "Remuneracions de personal.",
+        "Inversions reals."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 20,
+        "label": "Guia d'estudi · pàgina 20",
+        "anchor": "ambé poden establir-ne i exigir-ne (article 133). Anualment, el Govern ha d’elaborar els pressupostos generals de l’Estat, on inclourà totes les despeses i tots els ingressos del sector públic estatal i l’import dels beneficis fiscals que afectin els tributs de l’Estat, i les Corts Generals els h",
+        "needsReview": true
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 23,
+      "question": "D’acord amb la Directiva 92/43/CEE del Consell, de 21 de maig, relativa a la conservació dels hàbitats naturals i de la fauna i flora silvestres, es crea una xarxa ecològica europea coherent de zones especials de conservació, anomenada Natura 2000, que inclourà:",
+      "options": [
+        "Tots els espais existents en el seu territori que incloguin els hàbitats de les espècies incloses als annexos II, IV i V d’aquesta Directiva que en garanteixin la conservació i recuperació.",
+        "Llocs suficients que seran determinats directament per la Comissió Europea mitjançant estudi i avaluació i que incloguin hàbitats de les espècies dels annexos I, II, IV i V d’aquesta Directiva.",
+        "Llocs que incloguin hàbitats naturals de l’annex I i hàbitats de les espècies de l’annex II d’aquesta Directiva, segons la seva representació en el territori, que garanteixin un estat de conservació favorable.",
+        "Tota la xarxa d’espais naturals de protecció especial existent a l’estat membre en les seves diferents modalitats, de manera que s’asseguri el manteniment de la biodiversitat."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 442,
+        "label": "Guia d'estudi · pàgina 442",
+        "anchor": "s; vegeu el punt 13.2.1) crea la xarxa ecològica europea de zones d’especial conservació anomenada Xarxa Natura 2000 amb hàbitats d’interès comunitari que requereixen ZEC (annex I de la Directiva d’hàbitats) i espècies d’interès comunitari que requereixen ZEC (annex II de la Directiva d’hàbitats)"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 24,
+      "question": "D’acord amb la Llei 17/2003, de 4 de juliol, del Cos d’Agents Rurals, el fet de denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinàries en què sigui obligada o necessària llur actuació urgent està tipificada com a falta:",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 120,
+        "label": "Guia d'estudi · pàgina 120",
+        "anchor": "ngui, i desobeir o incomplir les legítimes ordres o instruccions donades per aquests. d) Denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiter"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 25,
+      "question": "D’acord amb la Llei 3/1995, de 23 de març, de vies pecuàries, per raons d’interès públic i, de manera excepcional i motivada, per raons d’interès particular, es podran autoritzar ocupacions de caràcter temporal, sempre que aquestes ocupacions no alterin el trànsit ramader ni impedeixin els altres usos compatibles o complementaris, amb una durada màxima de:",
+      "options": [
+        "2 anys.",
+        "1 any.",
+        "5 anys.",
+        "10 anys."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 367,
+        "label": "Guia d'estudi · pàgina 367",
+        "anchor": "xcepcionalment i de manera motivada, per raons d’interès particular, es poden autoritzar ocupacions de caràcter temporal, sempre que aquestes ocupacions no alterin el trànsit ramader, ni impedeixin els altres usos compatibles o complementaris amb aquell. En tot cas, aquestes ocupacions no poden t"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 26,
+      "question": "D’acord amb la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, quan una solꞏlicitud és estimada per silenci administratiu, la resolució expressa posterior a la producció de l’acte:",
+      "options": [
+        "Només es pot dictar en cas de denegació de la solꞏlicitud.",
+        "No es pot dictar en cap cas.",
+        "Només es pot dictar si és confirmatòria.",
+        "Es pot dictar sempre i sense cap vinculació al sentit del silenci."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 387,
+        "label": "Guia d'estudi · pàgina 387",
+        "anchor": "ense que s’hagi dictat i notificat la resolució expressa legitima l’interessat a entendre estimada la seva sol·licitud per silenci administratiu. En l’autorització s’han d’especificar les condicions tècniques que han de regir els aprofitaments. La resolució de desestimació ha de ser motivada. Con"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 27,
+      "question": "D’acord amb la Llei 9/1995, de 27 de juliol, de regulació de l’accés motoritzat al medi natural, està tipificat com a infracció greu:",
+      "options": [
+        "Ocasionar danys a béns, instalꞏlacions o materials agrícoles, ramaders o forestals.",
+        "Fer competicions esportives sense autorització o incomplint les condicions que s’imposin.",
+        "Superar els límits de velocitat establerts per aquesta Llei o per la normativa que la desenvolupa.",
+        "Circular de nit, si és prohibit."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 464,
+        "label": "Guia d'estudi · pàgina 464",
+        "anchor": "es per a la circulació. d) Ocasionar danys a béns, instal·lacions o materials agrícoles, ramaders i forestals, com a conseqüència de l’ús de vehicles motoritzats. e) Participar en activitats organitzades de circulació motoritzada, sense autorització o incom- plint les condicions establertes en l"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 28,
+      "question": "De conformitat amb l’Acord GOV/25/2015, de 24 de febrer, pel qual s’aprova el Codi d’ètica de la Policia de Catalunya, la pràctica policial és:",
+      "options": [
+        "Un correcte exercici de les funcions de manera exemplar i eficient per preservar la necessària confiança amb la ciutadania.",
+        "Una predisposició a l’autodomini mental, al control emocional i a l’autoconsciència.",
+        "Un adequat desenvolupament de la funció que li correspon amb amabilitat i empatia, tot facilitant l’accessibilitat de la ciutadania.",
+        "Un servei públic que protegeix la integritat, els drets i les llibertats de les persones i que, a la vegada, vetlla per la pau i per la cohesió social."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 67,
+        "label": "Guia d'estudi · pàgina 67",
+        "anchor": "resta de l’ordenament jurídic, i han d’actuar d’acord amb els principis d’objectivitat, integritat, neutralitat, responsabilitat, imparcialitat, confidencialitat, dedicació al servei públic, transparència, exemplaritat, austeritat, accessibilitat, eficàcia, honradesa, promoció de l’entorn cultur"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 29,
+      "question": "De quin termini màxim disposen els promotors d’una competició esportiva per retirar el material de senyalització i de protecció que s’hagi instalꞏlat per fer la prova un cop finalitzada, d’acord amb el Decret 166/1998, de 8 de juliol, de regulació de l’accés motoritzat al medi natural?",
+      "options": [
+        "10 dies.",
+        "15 dies.",
+        "7 dies.",
+        "1 dia."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 463,
+        "label": "Guia d'estudi · pàgina 463",
+        "anchor": "ció impossible o difícil. 15.3.6.4. Retirada de material i reparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 30,
+      "question": "Dins de la Família dels ocells Fringílꞏlids, el pinsà, el verdum, la cadernera i el passerell són:",
+      "options": [
+        "Espècies dins del règim general de protecció de les espècies, que no poden ser capturades, excepte amb autorització excepcional per motius científics, danys a l’agricultura o d’altres de similar naturalesa.",
+        "Espècies no cinegètiques i no protegides, i, per tant, poden ser capturades per poder reposar els exemplars dels estocs reproductors dels participants en els concursos de cant oficials.",
+        "Espècies declarades protegides, però que poden ser capturades amb una autorització excepcional per poder reposar els exemplars dels estocs reproductors dels participants en els concursos de cant oficials.",
+        "Espècies cinegètiques que poden ser capturades d’acord amb el pla tècnic de gestió cinegètica de l’àrea de caça."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 292,
+        "label": "Guia d'estudi · pàgina 292",
+        "anchor": "pública d’exemplars de pinsà comú (Fringilla coelebs), cadernera (Carduelis carduelis), verdum (Carduelis chloris) i passerell (Carduelis cannabina) per a activitats tradicionals relacionades amb el cant, sempre que no comportin un detriment per a les poblacions d’aquestes espècies. • Caça sele"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 31,
+      "question": "El Decret 214/1987, de 9 de juny, sobre la declaració d’arbres monumentals, considera els arbres declarats monumentals:",
+      "options": [
+        "Vulnerables.",
+        "Protegits.",
+        "En perill d’extinció.",
+        "Amenaçats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 403,
+        "label": "Guia d'estudi · pàgina 403",
+        "anchor": "conservació. El departament competent en matèria d’espais naturals podrà declarar arbres monumentals d’acord amb el Decret 214/1987, de 9 de juny, els d’interès local o comarcal que al seu judici ho mereixin. 12.4.3. Arbredes monumentals, d’interès local o comarcal El valor monumental, històric"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 32,
+      "question": "El tractament de les dades personals d’un menor d’edat únicament es pot fonamentar en el seu consentiment quan sigui més gran de:",
+      "options": [
+        "16 anys.",
+        "17 anys.",
+        "14 anys.",
+        "12 anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 199,
+        "label": "Guia d'estudi · pàgina 199",
+        "anchor": "de figurar el número del document nacional d’identitat o document equivalent i les dades personals, quan el titular sigui una persona física, i el número del codi d’identificació, la denominació i el domicili, quan el titular sigui una persona jurídica. La vigència de les llicències, autoritzacio",
+        "needsReview": true
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 33,
+      "question": "El fet d’originar enfrontaments en els centres de treball o prendre-hi part és una falta disciplinària...",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 78,
+        "label": "Guia d'estudi · pàgina 78",
+        "anchor": "l servei de l’Adminis- tració en l’exercici de les seves funcions. 4. El fet d’originar enfrontaments en els centres de treball o de prendre-hi part. 5. La tolerància dels superiors respecte a la comissió de faltes molt greus o greus dels seus subordinats. 6. Les conductes constitutives de deli"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 34,
+      "question": "El Reglament europeu (EU) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades, estableix una prohibició general del tractament de les categories especials de dades personals que revelin:",
+      "options": [
+        "Les dades retributives i les relatives a la vida laboral i sobre els drets de previsió social.",
+        "El tractament de dades bancàries o financeres, i les dades relatives a la participació en societats civils o mercantils.",
+        "Les opinions polítiques, les conviccions religioses i l’afiliació sindical.",
+        "Les dades acadèmiques i les titulacions assolides, i les dades relacionades amb la carrera professional."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 66,
+        "label": "Guia d'estudi · pàgina 66",
+        "anchor": "orientació i identitat sexual, expressió de gènere, característiques sexuals, religió o conviccions, opinió, discapacitat, edat o qualsevol altra condició o circumstància personal o social. j. A l’adopció de mesures que afavoreixin la conciliació de la vida personal, familiar i laboral. k. A la"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 35,
+      "question": "En el mapa comarcal del Baix Llobregat d’escala 1:50.000, la distància entre els cims del Puig Madrona del Papiol i el de Sant Pere Màrtir de Sant Just Desvern és de 18 centímetres. Quina és la distància real en metres entre aquests dos cims?",
+      "options": [
+        "900 metres.",
+        "9.000 metres.",
+        "3.600 metres.",
+        "1.800 metres."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 602,
+        "label": "Guia d'estudi · pàgina 602",
+        "anchor": "ogràfic: inclinació del terreny respecte a un pla horitzontal. P = h/d*100 — h = diferència entre cotes (altura). — d = distància real (distància). 21.4.6.6. Aspectes hidrològics en els mapes topogràfics • Divisòria d’aigües: línia d’intersecció entre dues vessants que separa l’escolament de les aigües meteorològiques i que, topogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • I"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 36,
+      "question": "En quina de les respostes següents totes les espècies són cinegètiques, d’acord amb l’Ordre de 17 de juny de 1999, per la qual s'estableixen les espècies que poden ser objecte de caça a Catalunya?",
+      "options": [
+        "El cabirol, la guineu, la perdiu xerra, la llebre ibèrica i la fotja.",
+        "El porc vietnamita, el conill, el visó americà, la garsa i la griva cerdana.",
+        "L’isard, la ganga, la perdiu roja, el becadell sord i la gavina riallera.",
+        "La perdiu xerra, la merla, l’ànec fosc, la geneta i el corb."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 174,
+        "label": "Guia d'estudi · pàgina 174",
+        "anchor": "dilla. • Faisà, Phasianus colchicus, faisán. • Guatlla, Coturnix coturnix, codorniz. • Fotja vulgar, Fulica atra, focha común. • Fredeluga, Vanellus vanellus, avefría. • Becada, Scolopax rusticola, becada. • Becadell comú, Gallinago gallinago, agachadiza común. • Gavina vulgar, Larus ridibund"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 37,
+      "question": "En quina resposta totes les espècies de la fauna salvatge estan declarades protegides a Catalunya, d’acord amb l’article 30 del Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals?",
+      "options": [
+        "Perdiu xerra, ofegabous, guineu i xarxet marbrenc.",
+        "Cranc autòcton, llebre ibèrica, cigonya i geneta.",
+        "Fartet, marta, gall fer i tortuga mediterrània.",
+        "Llop, llúdriga, os bru i trencalòs."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 263,
+        "label": "Guia d'estudi · pàgina 263",
+        "anchor": "s B Morell xocolater Aythya nyroca A Ànec capblanc Oxyura leucocephala Gal·liformes A Gall fer Tetrao urogallus Procel·lariformes A Baldriga balear Puffinus mauretanicus B Ocell de tempesta Hydrobates pelagicus Ciconiformes A Bitó comú Botaurus stellaris Accipitriformes B Milà reial Milvu"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 38,
+      "question": "En quins grups d’actuació del Pla especial d’emergències per incendis forestals de Catalunya (INFOCAT) participa el Cos d’Agents Rurals?",
+      "options": [
+        "El d’intervenció, el d’ordre i el logístic.",
+        "El d’intervenció, el d’avaluació dels incendis forestals i dels riscos associats i el logístic.",
+        "El d’intervenció, el de coordinació municipal i el d’ordre.",
+        "El d’intervenció, el d’avaluació dels incendis forestals i dels riscos associats i el d’ordre."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 337,
+        "label": "Guia d'estudi · pàgina 337",
+        "anchor": "tervenció, del Grup d’Ordre i del Grup d’Avaluació dels Incendis Forestals i dels Riscos Associats. 9.3.7. Centres i altres elements definits en el Pla INFOCAT • Centre de Comandament Avançat (CCA): aquest centre s’ubica en un lloc segur i proper a l’emergència i és des d’on es coordinen in situ"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 39,
+      "question": "En relació amb l’autonomia financera de les comunitats autònomes establerta a l’article 156 de la Constitució espanyola, indiqueu quina resposta NO és correcta:",
+      "options": [
+        "Han d’exercir les seves competències d’acord amb el principi de solidaritat entre tots els espanyols.",
+        "Han d’exercir les seves competències d’acord amb el principi d’igualtat entre les diferents comunitats autònomes per a la regulació dels impostos.",
+        "Han d’exercir les seves competències d’acord amb el principi de coordinació amb la Hisenda estatal.",
+        "Han de gaudir d’autonomia financera per acomplir i exercir les seves competències."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 22,
+        "label": "Guia d'estudi · pàgina 22",
+        "anchor": "r i exercir les seves competències (article 156), i els seus recursos seran formats pels impostos cedits totalment o parcialment per l’Estat, recàrrecs sobre impostos estatals i altres participacions en els ingressos estatals, pels seus propis impostos, taxes i contribucions especials, per trans"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 40,
+      "question": "En relació amb la classificació de les armes reglamentades, a quin apartat de la categoria 7a pertanyen els arcs, segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes?",
+      "options": [
+        "7a.4",
+        "7a.5",
+        "7a.3",
+        "7a.2"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 542,
+        "label": "Guia d'estudi · pàgina 542",
+        "anchor": "ofitament i benefici de tots els jaciments minerals i d’altres recursos geològics, sigui quin sigui el seu origen i estat físic. La investigació i l’aprofitament dels hidrocarburs líquids i gasosos i la investigació i l’aprofitament de minerals radioactius es regulen per les seves pròpies normati"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 41,
+      "question": "Indiqueu la resposta correcta en relació amb els actes de tràmit regulats a la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques:",
+      "options": [
+        "Els interessats podran interposar recurs d’alçada i potestatiu de reposició contra els actes de tràmit quan l’òrgan competent per resoldre hagi suspès prèviament l’execució de l’acte, d’ofici o a solꞏlicitud de l’interessat, perquè la seva execució pot causar perjudicis d’impossible o difícil reparació.",
+        "Els interessats podran oposar-se a tots els actes de tràmit només mitjançant alꞏlegacions que es tindran en consideració en la resolució que posi fi al procediment, on podran solꞏ licitar la pràctica de proves per a l’acreditació dels fets rellevants per a la decisió del procediment.",
+        "Els interessats podran interposar recurs extraordinari de revisió contra els actes de tràmit quan no decideixen directament o indirectament el fons de l’assumpte, no determinen la impossibilitat de continuar el procediment, no produeixen indefensió o produeixen perjudicis reparables a drets i interessos legítims.",
+        "Els interessats podran interposar recurs d’alçada i potestatiu de reposició contra els actes de tràmit quan decideixen directament o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procediment, produeixen indefensió o perjudici irreparable a drets i interessos legítims."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 57,
+        "label": "Guia d'estudi · pàgina 57",
+        "anchor": "nistratiu, llevat del recurs extraordinari de revisió (article 122 LPACAP). • El recurs potestatiu de reposició. Contra els actes administratius que posin fi a la via administrativa s’hi pot recórrer potestativament en reposició davant el mateix òrgan que els hagi dictat o poden ser impugnats di"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 42,
+      "question": "Indiqueu quina afirmació és incorrecta en relació amb els contractes menors, d’acord amb l’article 118 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic:",
+      "options": [
+        "El valor estimat dels contractes de serveis ha de ser inferior a 15.000 euros.",
+        "Els contractes menors no poden tenir una durada superior a un any ni es poden prorrogar.",
+        "El valor estimat dels contractes de subministraments ha de ser inferior a 10.000 euros.",
+        "El valor estimat dels contractes d’obres ha de ser inferior a 40.000 euros."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 479,
+        "label": "Guia d'estudi · pàgina 479",
+        "anchor": "ue exigeixi el pla especial o l’acord d’aprovació del projecte, respecte a l’obtenció de subministraments, l’assoliment de nivells de sanejament adequats o altres serveis. d) Costejar i, si s’escau, executar les mesures correctores que determini el pla especial o l’acord d’aprovació del projecte"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 43,
+      "question": "Indiqueu quins dels plans següents tenen la consideració de plans especials d’emergències de Catalunya:",
+      "options": [
+        "INUNCAT, FERROCAT i VENTCAT.",
+        "PLASEQCAT, AMBIENTCAT i ALLAUCAT.",
+        "AEROCAT, CAMCAT i RADCAT.",
+        "SISMICAT, PROCICAT i NEUCAT."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 576,
+        "label": "Guia d'estudi · pàgina 576",
+        "anchor": "aigües marines (CAMCAT). — Ventades (VENTCAT). — Sismes (SISMICAT). — Accidents aeris (AEROCAT). — Accidents químics (PLASEQCAT). — Accidents radiològics no nuclears (RADCAT). — Transport de mercaderies perilloses per carretera (TRANSCAT). — Pandèmies. L’aprovació dels plans especials corres"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 44,
+      "question": "Indiqueu quins dels següents sistemes de provisió dels funcionaris són extraordinaris:",
+      "options": [
+        "L’adscripció definitiva i la permuta de llocs de treball.",
+        "La redistribució d’efectius i la mobilitat per trasllat de llocs de treball.",
+        "El trasllat interdepartamental i l’encàrrec de superior categoria.",
+        "L’acumulació de serveis i la comissió de serveis."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 73,
+        "label": "Guia d'estudi · pàgina 73",
+        "anchor": "lesa de llurs funcions així es determini en la relació de llocs de treball. 2. Sistemes extraordinaris de provisió. Els llocs de treball reservats a funcionaris també es podran proveir de forma extraordinària per alguns dels sistemes següents (article 6): a. Comissió de serveis (article 101). El"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 45,
+      "question": "L’agent rural que, en profit propi o d’un tercer, rebi o solꞏliciti, per si mateix o per una persona interposada, una donació, favor o retribució de qualsevol classe o accepti un oferiment o promesa per dur a terme en l’exercici del seu càrrec un acte contrari als deures inherents a aquest càrrec, incorre en el delicte de:",
+      "options": [
+        "Tràfic d’influències.",
+        "Frau.",
+        "Suborn.",
+        "Prevaricació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 68,
+        "label": "Guia d'estudi · pàgina 68",
+        "anchor": "s. e. Han d’administrar els recursos i béns públics amb austeritat i no utilitzar-los en profit propi o de persones pròximes. Així mateix, tenen el deure de vetllar per la seva conservació. f. Han de rebutjar qualsevol regal, favor o servei en condicions avantatjoses que vagi més enllà dels usos"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 46,
+      "question": "L’article 9 bis del Reial decret 849/1986, d’11 d’abril, pel qual s’aprova el Reglament del Domini Públic Hidràulic (DPH), que desenvolupa els títols preliminar, I, IV, V, VI, VII i VIII del text refós de la Llei d’aigües, aprovat pel Reial decret legislatiu 1/2001, de 20 de juliol, estableix les limitacions als usos, en la situació bàsica de sòl rural, en la zona de flux preferent. Quins d’aquests usos són permesos?",
+      "options": [
+        "Les instalꞏlacions permanents d’aparcaments de vehicles en superfície.",
+        "La construcció de petites edificacions destinades a usos agrícoles, de 40 m de superfície màxima, de manera excepcional.",
+        "Les granges d’animals que s’han d’incloure en el Registre d’Explotacions Ramaderes.",
+        "Les acampades, les zones destinades a l’allotjament en els càmpings i els edificis d’usos vinculats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 554,
+        "label": "Guia d'estudi · pàgina 554",
+        "anchor": "ril, pel qual s’aprova el Reglament del domini públic hidràulic, que desplega els títols preliminar I, IV, V, VI i VII de la Llei 29/1985, de 2 d’agost, d’aigües. • Reial decret 975/2009, de 12 de juny, sobre gestió dels residus de les indústries extractives i de protecció i rehabilitació de l’es"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 47,
+      "question": "L’Institut d’Estudis Catalans defineix cingle com a:",
+      "options": [
+        "Un espadat de roca al cim o en el pendent d’una muntanya.",
+        "Un espadat rocós en la línia de contacte entre terra i mar.",
+        "Un cim de muntanya molt agut.",
+        "Un coster que uneix el tàlveg i la carena o la base amb el cim d’una muntanya."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 589,
+        "label": "Guia d'estudi · pàgina 589",
+        "anchor": "xial del Prepirineu. El Pirineu axial és el sector més elevat de la serralada i es caracteritza per cims afilats, carenes desiguals, valls fondes i estanys d’origen glacial. Les altures van disminuint d’oest a est. El sector occidental és el més compacte i ocupa la Vall d’Aran i el Pallars. La pica d’Estats és, amb 3.143 m, el cim més alt de Catalunya i, juntament amb el pic Verdaguer (3.129 m), l",
+        "needsReview": true
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 48,
+      "question": "Qui declara l’estat d’alarma?",
+      "options": [
+        "El president del Govern, donant-ne compte al Consell de Ministres.",
+        "El Senat, mitjançant una llei.",
+        "El Congrés dels Diputats a iniciativa del Govern.",
+        "El Govern mitjançant un decret acordat en un Consell de Ministres."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 19,
+        "label": "Guia d'estudi · pàgina 19",
+        "anchor": "l estableix la possibilitat que, en determinats supòsits es puguin declarar els estats d’alarma, d’excepció i de setge, que s’hauran de regular per llei orgànica. Durant l’estat d’alarma no es suspèn l’exercici dels drets, sinó que només es produeixen determinades restriccions en el seu exercici,"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 49,
+      "question": "Quin dels complements retributius de comandament següents està regulat al VIè Conveni colꞏlectiu únic del personal laboral de la Generalitat de Catalunya per a determinat personal laboral adscrit al Departament d’Agricultura, Ramaderia, Pesca i Alimentació?",
+      "options": [
+        "El de director/a de Parc Natural.",
+        "El de director/a de Serveis Educatius.",
+        "El de cap de Sala Xarxa de Comunicacions.",
+        "El de cap de Sala de Gestió d’Emergències."
+      ],
+      "correctAnswer": null,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 64,
+        "label": "Guia d'estudi · pàgina 64",
+        "anchor": "règim jurídic del personal eventual al servei de l’Administració de la Generalitat està regulat en el Decret 2/2005, d’11 de gener, sobre el règim jurídic del personal eventual de l’Administració de la Generalitat de Catalunya. • Personal interí. És el que presta serveis amb caràcter transitori"
+      },
+      "explanation": "Pregunta anul·lada segons la plantilla oficial de correcció Model A: no puntua.",
+      "annulled": true
+    },
+    {
+      "id": 50,
+      "question": "Quin és el temps màxim de cessió temporal d’armes de caça per al seu ús i precisament per a caçar, segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes?",
+      "options": [
+        "2 mesos.",
+        "10 dies.",
+        "1 mes.",
+        "15 dies."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 204,
+        "label": "Guia d'estudi · pàgina 204",
+        "anchor": "a autorització escrita, datada i signada, per al seu ús durant quinze dies com a màxim i precisament per caçar. També es poden prestar, amb autorització escrita, pistoles, revòlvers i armes de concurs, per a la pràctica de tir esportiu, als quals estiguin reglamentàriament habilitats per al seu ú"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 51,
+      "question": "Quin és l’òrgan competent per al desenvolupament dels concursos específics de mèrits i capacitats?",
+      "options": [
+        "El Tribunal Qualificador.",
+        "La Junta de Mèrits i Capacitats.",
+        "L’Òrgan Tècnic de Provisió de Llocs.",
+        "La Comissió d’Avaluació."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 118,
+        "label": "Guia d'estudi · pàgina 118",
+        "anchor": "ccès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 1 Per a la provisió per concurs específic de mèrits i capacitats dels llocs de coordinador/a nacional de les àrees d’especialització, coordinador/a regional de les àrees d’especialització i cap d’àrea bàsica, a més de la categoria exigida com a requisit a la relació de llocs de treball, cal tenir una antiguitat de dos anys",
+        "needsReview": true
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 52,
+      "question": "Quin tipus d’infracció representa l’actuació forestal que comporta una alteració substancial dels terrenys forestals, sempre que hi hagi la possibilitat de reparació de la realitat física alterada, segons la Llei 6/1988, de 30 de març, forestal de Catalunya?",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 372,
+        "label": "Guia d'estudi · pàgina 372",
+        "anchor": "eus la reincidència en la comissió d’infraccions lleus i les que comporten una alteració substancial dels terrenys forestals, sempre que hi hagi la possibilitat de repara- ció de la realitat física alterada. Hi ha reincidència si, en el moment de cometre’s la infracció, no ha transcorregut un any"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 53,
+      "question": "Quina afirmació és falsa quant a les condicions que han de complir les instalꞏlacions d’emmagatzematge de dejeccions ramaderes líquides o semilíquides, d’acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d’aprovació́ del Programa d’actuació a les zones vulnerables en relació amb la contaminació per nitrats que procedeixen de fonts agràries?",
+      "options": [
+        "Els lixiviats dels ensitjats, les aigües de neteja de les instalꞏlacions ramaderes i els efluents de les àrees exteriors d’espera i exercici dels animals poden incorporar-se a les instalꞏ lacions d’emmagatzematge de dejeccions ramaderes i gestionar-se conjuntament amb les dejeccions.",
+        "Les aigües pluvials de les teulades de les instalꞏlacions no han d’entrar en contacte amb les dejeccions ramaderes i el sistema de recollida d’aquestes aigües no ha d’estar connectat a cap element del sistema d'emmagatzematge de les dejeccions.",
+        "Les explotacions ramaderes semiintensives no han de tenir cap instalꞏlació per a les dejeccions.",
+        "Les instalꞏlacions han de garantir la impermeabilitat, evitar la lixiviació, la percolació o el corrent, sense produir cap tipus d’afectació al domini públic hidràulic."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 524,
+        "label": "Guia d'estudi · pàgina 524",
+        "anchor": "itzant, i comporta problemes mediambientals com la contaminació d’aqüífers (sobretot per nitrats) o l’eutrofització d’algunes masses d’aigua. Aquesta situació afecta sobretot les zones amb una alta concentració d’explotacions porcines, que solen ser en comarques o àrees concretes, i sense una bas"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 54,
+      "question": "Quina d’aquestes atribucions dels delegats del Govern a les comunitats autònomes NO és correcta, d’acord amb la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic?",
+      "options": [
+        "Són òrgans directius amb rang de sub-director general que depenen orgànicament del president del Govern i funcionalment del ministeri competent per raó de la matèria.",
+        "Nomenen els sub-delegats del Govern a les províncies del seu àmbit d’actuació.",
+        "Dirigeixen i supervisen l’Administració general de l’Estat al territori de la respectiva comunitat autònoma.",
+        "Representen el Govern de la nació al territori de la respectiva comunitat autònoma."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 37,
+        "label": "Guia d'estudi · pàgina 37",
+        "anchor": "a de la Generalitat, dels ens locals i de la resta del sector públic de Catalunya. Depèn orgànicament del Parlament, exerceix les seves funcions per delegació d’aquest i amb plena autonomia organitzativa, funcional i pressupostària, d’acord amb les lleis (article 80 EAC). 2.2.7. El Consell de l’A"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 55,
+      "question": "Quina de les afirmacions següents NO és certa, d’acord amb la Llei orgànica 3/1981, de 6 d’abril, del defensor del Poble?",
+      "options": [
+        "El defensor del Poble serà elegit per les Corts Generals per un període de 4 anys.",
+        "El defensor del Poble no rebrà instruccions de cap Autoritat i desenvoluparà les seves funcions amb autonomia i segons el seu criteri.",
+        "Una de les funcions del defensor del Poble és defensar el drets compresos al títol I de la Constitució espanyola.",
+        "Una de les funcions del defensor del Poble és supervisar l’activitat de l’Administració."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 19,
+        "label": "Guia d'estudi · pàgina 19",
+        "anchor": "l VI regula el Poder Judicial (articles 117 a 127) i estableix que la justícia emana del poble i és administrada en nom del rei pels jutges i pels magistrats que integren el Poder Judicial, independents, inamovibles, responsables i sotmesos únicament a l’imperi de la llei (article 117.1), els qua"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 56,
+      "question": "Quina de les circumstàncies següents NO està prevista per poder nomenar personal funcionari interí, d’acord amb el Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic (EBEP)?",
+      "options": [
+        "L’existència de places vacants quan no sigui possible la seva cobertura per funcionaris de carrera.",
+        "La substitució transitòria dels titulars.",
+        "L’execució de programes de caràcter temporal, que no poden tenir una durada superior a dos anys, ampliable fins a sis mesos més per les lleis de funció pública que es dictin en desplegament de l’EBEP.",
+        "L’excés o l’acumulació de tasques per un termini màxim de sis mesos, dins d’un període de dotze mesos."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 65,
+        "label": "Guia d'estudi · pàgina 65",
+        "anchor": "i drets que són comuns a tots dos però no al personal eventual o al personal funcionari interí. En qualsevol cas, l’article 14 TRLEBEP reconeix als empleats públics els drets de caràcter individual següents: a. A la inamovibilitat en la condició de funcionari de carrera. b. A l’exercici efecti"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 57,
+      "question": "Quina és la composició del Tribunal Constitucional?",
+      "options": [
+        "Es compon de 12 membres nomenats pel Rei, dels quals tres a proposició del Congrés, quatre a proposició del Senat, un a proposició del Govern i quatre a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel president del Govern, dels quals tres a proposició del Congrés, tres a proposició del Senat, tres a proposició del Govern i tres a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel president del Govern, del quals quatre a proposició del Congrés, quatre a proposició del Senat, dos a proposició del Govern i dos a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel Rei, dels quals quatre a proposició del Congrés, quatre a proposició del Senat, dos a proposició del Govern i dos a proposició del Consell General del Poder Judicial."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 57 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 16,
+        "label": "Guia d'estudi · pàgina 16",
+        "anchor": "tjançant la denominada iniciativa legislativa popular), a través de la presentació d’una proposició de llei (article 87). La Constitució espanyola reserva a les denominades lleis orgàniques el desplegament dels drets fonamentals i de les llibertats públiques, l’aprovació dels estatuts d’autonomia"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 58,
+      "question": "Quina és la funció dels indicadors definits a les memòries d’un programa pressupostari?",
+      "options": [
+        "Permetre fer un seguiment del grau d’assoliment dels objectius.",
+        "Identificar els colꞏlectius de ciutadans a qui van adreçats els programes pressupostaris.",
+        "Els programes pressupostaris no tenen previst cap indicador.",
+        "Diagnosticar la situació o el problema en què la política pública ha d’actuar."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 96,
+        "label": "Guia d'estudi · pàgina 96",
+        "anchor": "raestructures i de TIC, la gestió de la despesa centralitzada i la gestió dels programes pressupostaris de la Direcció General. c) Dirigir i supervisar la gestió del programa pressupostari de la Direcció General, tramitant els documents de gestió econòmica ordinària i els expedients de despesa, e"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 59,
+      "question": "Quina espècie de la flora correspon a la descripció següent? Arbret o arbust dioic, d’escorça grisenca; fulles alternes, ovato-elꞏlíptiques, curtament peciolades, molt coriàcies, glabres, de color verd fosc i molt lluents a l’anvers, pàlꞏlides al revers, fortament ondulades i ordinàriament espinoses al marge; flors blanques; baia vermella i esfèrica.",
+      "options": [
+        "Galzeran (Ruscus aculeatus).",
+        "Arç blanc (Crataegus monogyna).",
+        "Teix (Taxus baccata).",
+        "Grèvol (Ilex aquifolium)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 395,
+        "label": "Guia d'estudi · pàgina 395",
+        "anchor": "verd ornamental nadalenc i es protegeix el boix grèvol, declara protegit el boix grèvol (Ilex aquifolium) a tot el territori de Catalunya. Aquesta protecció implica la prohibició de la recol·lecció, la tallada i el desarrelament d’aquesta espècie o de qualsevol de les seves parts, incloent-hi les"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 60,
+      "question": "Quina resposta és incorrecta en relació amb el concepte jurídic de cadena de custòdia?",
+      "options": [
+        "L’acreditació de la cadena de custòdia es pot fer documentalment o mitjançant testimoni directe, amb l’objectiu d’assegurar l’autenticitat, la inalterabilitat i la indemnitat de les fonts de prova.",
+        "És obligació de la Policia Judicial recollir tots els efectes, els instruments o les proves del delicte sota perill de desaparició i posar-les a disposició de l’autoritat judicial.",
+        "Garanteix que els vestigis presentats en el moment del judici, o al laboratori, són exactament els que es van recollir en la investigació i hi arriben sense cap alteració.",
+        "Un vestigi quedarà anulꞏlat automàticament com a prova de convicció si falta alguna dada bàsica en les actes que acrediten la cadena de custòdia, encara que es pugui demostrar i/o esmenar posteriorment aquesta dada."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 100,
+        "label": "Guia d'estudi · pàgina 100",
+        "anchor": "porativa específica, té encomanades, entre altres funcions, les de vigilància, policia i custòdia dels béns jurídics de naturalesa forestal i la de policia judicial en sentit genèric, tal com estableix l’apartat 6 de l’article 283 de la Llei d’enjudiciament criminal, i que actua de manera auxilia"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 61,
+      "question": "Quines d’aquestes zones humides de Catalunya estan inscrites al Conveni RAMSAR, relatiu a les zones humides d’importància internacional especialment com a hàbitat d’aus aquàtiques?",
+      "options": [
+        "El Pantà d’Utxesa i els Aiguamolls de l’Empordà.",
+        "El Delta del Llobregat i el Delta de l’Ebre.",
+        "L’Estany d’Ivars i Vila-sana, i l’Estany de Montcortès.",
+        "Aigüestortes i Estany de Sant Maurici, i l’Estany de Banyoles."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 259,
+        "label": "Guia d'estudi · pàgina 259",
+        "anchor": "gnats i ratificats per l’Estat Espanyol En aquest marc normatiu hi trobem: — Conveni de Ramsar: 02 de febrer de 1971. Conveni relatiu als aiguamolls d’importància internacional especialment com a hàbitat d’ocells aquàtics. Aquest acord internacional en matèria de medi ambient se centra en la pro"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 62,
+      "question": "Quines despeses són una excepció al principi d’anualitat del pressupost de la Generalitat de Catalunya?",
+      "options": [
+        "Les despeses pluriennals.",
+        "Les despeses d’habilitació.",
+        "Les despeses plurianuals.",
+        "Les despeses dels contractes menors."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 29,
+        "label": "Guia d'estudi · pàgina 29",
+        "anchor": "ompetència exclusiva per ordenar i regular les seves finances (article 211) a través del pressupost de la Generalitat, amb caràcter anual i únic i que inclou totes les despeses i tots els ingressos de la Generalitat, i també els dels organismes, les institucions i les empreses que en depenen. Cor",
+        "needsReview": true
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 63,
+      "question": "Quines sales formen part del Tribunal Superior de Justícia de Catalunya d’acord amb la Llei orgànica 6/1985, d’1 de juliol, del poder judicial?",
+      "options": [
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Social.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Mercantil.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala d’Apelꞏlació.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Militar."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 35,
+        "label": "Guia d'estudi · pàgina 35",
+        "anchor": "ls és el Tribunal Superior de Justícia de Catalunya, i fora del territori de Catalunya la Sala Penal del Tribunal Suprem (article 57 EAC). El Parlament gaudeix d’autonomia parlamentària, que inclou l’autonomia organitzativa, financera, ad- ministrativa i disciplinària, i gaudeix també d’autonomia"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 64,
+      "question": "Quins elements de l’àmbit hidrològic formen part del Domini Públic Hidràulic, d’acord amb el Reial decret 849/1986, d’11 d’abril, pel qual s’aprova el Reglament del Domini Públic Hidràulic, que desenvolupa els títols preliminar, I, IV, V, VI, VII i VIII del text refós de la Llei d’aigües, aprovat pel Reial decret legislatiu 1/2001, de 20 de juliol?",
+      "options": [
+        "Els terrenys coberts per les aigües, d’un corrent natural continu o discontinu, en les seves màximes crescudes ordinàries.",
+        "Els terrenys delimitats pels nivells teòrics als quals arribarien les aigües en les avingudes amb període estadístic de retorn de 50 anys.",
+        "Les lleres per les quals ocasionalment discorren aigües pluvials, encara que travessin, des del seu origen, únicament finques de domini particular.",
+        "Les aigües subterrànies renovables, amb independència del temps de renovació, i les no renovables."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 493,
+        "label": "Guia d'estudi · pàgina 493",
+        "anchor": "indepen- dència del temps de renovació. b) Les lleres de corrents naturals, continus o discontinus. c) Els llits dels llacs i de les llacunes i els dels embassaments superficials en les lleres públiques. d) Els aqüífers, als efectes dels actes de disposició o d’afecció dels recursos hidràulics."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 65,
+      "question": "Segons l’article 72 de l’Estatut d’Autonomia de Catalunya, els òrgans consultius del Govern són:",
+      "options": [
+        "El Consell de l’Audiovisual de Catalunya i la Comissió Bilateral Generalitat-Estat.",
+        "El Consell de Governs Locals i el Consell de Justícia de Catalunya.",
+        "El Consell de Treball, Econòmic i Social, i la Comissió Jurídica Assessora.",
+        "El Consell de Justícia de Catalunya i el Consell de Garanties Estatutàries."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 28,
+        "label": "Guia d'estudi · pàgina 28",
+        "anchor": "l dret (article 71). El nostre Estatut també preveu l’existència de la Comissió Jurídica Assessora, com a alt òrgan consultiu del Govern, i el Consell de Treball, Econòmic i Social de Catalunya, com a òrgan consultiu i d’assessorament del Govern en matèries socioeconòmiques, laborals i ocupacion"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 66,
+      "question": "Segons l’Estatut d’Autonomia de Catalunya, la competència sobre la regulació dels recursos naturals, de la flora i la fauna, de la biodiversitat, del medi ambient marí i aquàtic si no té per finalitat la preservació dels recursos pesquers marítims és:",
+      "options": [
+        "Exclusiva de la Generalitat.",
+        "Concurrent.",
+        "Exclusiva de l’Estat.",
+        "Compartida."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 32,
+        "label": "Guia d'estudi · pàgina 32",
+        "anchor": "tat, del medi ambient marí i aquàtic si no té per finalitat la preservació dels recursos pesquers marítims. 4. La regulació sobre prevenció en la producció d’envasos i embalatges en tot llur cicle de vida, des que es generen fins que passen a ésser residus. 5. La regulació sobre prevenció i corr"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 67,
+      "question": "Segons la Llei 6/1988, de 30 de març, forestal de Catalunya, en els terrenys forestals, la manca de resolució expressa d’una rompuda de terrenys per a l’establiment d’activitats agropecuàries:",
+      "options": [
+        "Té efectes estimatoris per a les rompudes en superfícies majors de 1.000 m en zones incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes en superfícies que afecten espais naturals de protecció especial.",
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m en zones no incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m en zones incloses en la xarxa Natura 2000."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 362,
+        "label": "Guia d'estudi · pàgina 362",
+        "anchor": "expressa en el termini de tres mesos des de la presentació de la sol·licitud té efectes estimatoris quan es fan en superfícies forestals isolades inferiors a 1.000 m2 i per a les rompudes de fins a 1.000 m2 en zones no incloses en la Xarxa Natura 2000, en què l’Administració dugui a terme actuac"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 68,
+      "question": "Un agent rural adscrit a l’Àrea Bàsica de l’Urgell viu amb el seu germà a Bellpuig. El seu germà te programada a Lleida una intervenció quirúrgica sense hospitalització que requerirà repòs domiciliari. Quants dies de permís li correspondran a l’agent rural?",
+      "options": [
+        "Quatre dies hàbils.",
+        "Cinc dies hàbils.",
+        "Tres dies hàbils.",
+        "No li correspon cap dia de permís."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 66,
+        "label": "Guia d'estudi · pàgina 66",
+        "anchor": "rebre protecció eficaç en matèria de seguretat i salut en el treball. n. A les vacances, descansos, permisos i llicències. o. A la jubilació segons els termes i les condicions que estableixen les normes aplicables. p. A les prestacions de la Seguretat Social corresponents al règim que els sigui aplicable. q. A la lliure associació professional. r. I, finalment, als altres drets reconeguts per l’or"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 69,
+      "question": "Un jardiner demana informació al Cos d’Agents Rurals per poder cremar restes vegetals d’esporga del jardí, en una parcelꞏla d’urbanització a 100 m de terreny forestal, el dia 15 de març. Quina és la informació correcta?",
+      "options": [
+        "Cal presentar la comunicació de fer foc, netejar la circumferència de 3,5 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent i les flames no poden superar els 3 m d’alçada.",
+        "Cal disposar d’autorització per fer foc, netejar la circumferència de 3 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent, les flames no poden superar els 3,5 m d’alçada i només es podrà cremar durant el dia.",
+        "Cal disposar d’autorització per fer foc, netejar la circumferència de 3,5 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent i les flames no poden superar els 3 m d’alçada.",
+        "No pot disposar d’autorització perquè la crema de residus és prohibida."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 327,
+        "label": "Guia d'estudi · pàgina 327",
+        "anchor": "alsevol tipus d’activitat, sigui quina sigui la seva finalitat. Especialment no es podrà cremar rostolls, marges i restes d’aprofitaments forestals, agrícoles o de jar- dineria, fer focs d’esbarjo, fer foc per a activitats relacionades amb l’apicultura. b) Llençar objectes encesos. c) Abocar esc"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 70,
+      "question": "Un mamífer rosegador exòtic, semiaquàtic, espècie invasora, que en estat adult fa aproximadament 1 m de longitud (cua inclosa) i més de 5 kg de pes, present al territori de Catalunya en estat salvatge actualment, és un:",
+      "options": [
+        "Capibara.",
+        "Carpincho.",
+        "Coipú.",
+        "Coatí."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 307,
+        "label": "Guia d'estudi · pàgina 307",
+        "anchor": "s constati l’existència d’una amenaça greu produïda per l’aparició d’una espècie exòtica invasora, inclosa o no en el Catàleg, se n’ha d’informar la xarxa d’alerta, i s’han d’aplicar de manera urgent les mesures necessàries per al seguiment, el control i la possible erradicació de l’espècie, en e"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 71,
+      "question": "Un ocell forestal d’alta muntanya, de la Família dels Tetraònids, entre 1,5 i 5 kg de pes (segons el sexe i els individus), d’aproximadament 1 m d’envergadura, color general negre, bec fort, cella vermella, ales marrons fosques, taca blanca al colze de l’ala i tonalitats verd metàlꞏlic a la zona del pit és:",
+      "options": [
+        "Un bitó o avetoro.",
+        "Un gall fer o gall salvatge.",
+        "Un grèvol o faisà de muntanya.",
+        "Un picot negre o ocell negre."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 128,
+        "label": "Guia d'estudi · pàgina 128",
+        "anchor": "erial d’incendis forestals: peça de roba rectangular de drap verd emmarcat amb un viu de color blanc i a l’interior la figura d’una flama: b) Àmbit material de fauna caça i pesca: peça de roba rectangular de drap verd emmarcat amb un viu de color blanc i a l’interior la figura d’un cap d’isard:"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 72,
+      "question": "Un sistema informàtic format per maquinari, programari, dades, usuaris i un marc organitzatiu, que permet enregistrar, emmagatzemar, gestionar, analitzar, consultar, visualitzar, presentar i difondre qualsevol tipus d’informació geoespacial, i que té la capacitat d’interrelacionar informacions i la capacitat de realitzar operacions espacials, és:",
+      "options": [
+        "Un Sistema d’Informació Geogràfica (GIS).",
+        "Un Sistema Geoespacial de Referència (GRS).",
+        "Un Sistema Semàntic Geoespacial (GSS).",
+        "Un Sistema de Posicionament Global (GPS)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 603,
+        "label": "Guia d'estudi · pàgina 603",
+        "anchor": "ema d’informació geogràfica (SIG o, en anglès, GIS) és un sistema informàtic, format per maquinari, programari, dades, usuaris i un marc organitzatiu, que permet enregistrar, emmagat- zemar, gestionar, analitzar, consultar, visualitzar, presentar i difondre qualsevol tipus d’informació geoespacia"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 73,
+      "question": "Una explotació ramadera porcina amb més de 2.000 caps gestiona els purins separant la fracció sòlida de la fracció líquida. La fracció sòlida és tractada per un gestor de residus autoritzat i la fracció líquida és aplicada per aspersió setmanal, durant tot l’any, en un bancal agrícola d’oliveres en Zona Vulnerable-B (ZV-B) a la contaminació per nitrats. Quina és la resposta correcta quant a la gestió d’aquests purins, d’acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d’aprovació́ del Programa d’actuació a les zones vulnerables en relació amb la contaminació per nitrats que procedeixen de fonts agràries?",
+      "options": [
+        "És una gestió incorrecta dels purins perquè el conreu agrícola es troba en ZV-B, i, consegüentment, no es poden aplicar purins, encara que en sigui la fracció líquida.",
+        "És una gestió correcta dels purins perquè gestiona la part sòlida mitjançant un gestor de residus contractat, i la part líquida la gestiona en una base agrícola en el marc agrari i en ZV- B, on és permesa l’aplicació de purins durant tot l’any.",
+        "És una gestió incorrecta dels purins perquè s’aplica la part líquida dels purins sense respectar la temporalitat en el conreu d’oliveres.",
+        "És una gestió correcta dels purins, ja que es fa dintre del marc agrari, separa la fracció sòlida on hi ha el contingut de nitrats i té contractat un gestor de residus per gestionar-la, atès que es troba en ZV-B."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 524,
+        "label": "Guia d'estudi · pàgina 524",
+        "anchor": "ti. A Catalunya, aquesta problemàtica té una rellevància especial, atès que la producció porcina hi està desenvolupada particularment, amb un cens de gairebé 7 milions de caps, i se sacrifiquen cada any més de 17 milions de porcs. El sector de la producció ramadera representa gairebé el 60% de to"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 74,
+      "question": "Una persona física causa un incendi forestal. En quin dels casos següents NO comporta una responsabilitat penal?",
+      "options": [
+        "Quan la persona física no el volia provocar, però ha incomplert les mesures obligatòries preventives i aquelles més bàsiques que qualsevol ciutadà coneix.",
+        "Quan la persona física no el volia provocar, tot i ser conscient que, en fer l’activitat de risc, era probable que es produís.",
+        "Quan la persona física no el volia provocar i ha estat conseqüència d’una imprudència lleu en fer una activitat de risc permesa.",
+        "Quan la persona física el volia provocar, però les circumstàncies han aturat l’incendi quan només havia cremat 0,2 ha i, per tant, no ha posat en perill la vida o la integritat física de les persones."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 187,
+        "label": "Guia d'estudi · pàgina 187",
+        "anchor": "ions tipificades en la Llei estatal 1/1970, de 4 d’abril, de caça, se sancionen amb: 4. Lleus: de 60 a 300 € 5. Menys greus: de 301 a 1.000 € 6. Greus: de 1.001 a 3.000 € 7. Molt greus: de 3.001 a 120.000 € 3.5.3. Comisos i retirada d’armes Qualsevol delicte o infracció administrativa compor"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 75,
+      "question": "Una unitat d’Agents Rurals és el primer efectiu oficial en arribar a un incendi forestal actiu. Quina actuació NO seria correcta que fes, d’acord amb les funcions que els assigna el Pla especial d’emergències per incendis forestals a Catalunya (INFOCAT)?",
+      "options": [
+        "Realitzar la primera intervenció per extingir l’incendi.",
+        "Auxiliar les víctimes i facilitar-ne l’evacuació en coordinació amb el Grup Sanitari.",
+        "Coordinar el trasllat dels ferits als centres assistencials adients.",
+        "Garantir el control d’accessos a la zona afectada, l’orientació i, si cal, l’acomboiament dels grups d’actuació en aquesta zona."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 104,
+        "label": "Guia d'estudi · pàgina 104",
+        "anchor": "provocar, i l’execució de les accions adients per a la seva prevenció. d) La captura, el trasllat i l’alliberament de la fauna silvestre i la protegida. e) La col·laboració en la conservació i el manteniment de punts d’alimentació (canyets) per a la fauna salvatge, i també els de reproducció i cr"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 76,
+      "question": "Una unitat d’Agents Rurals inspecciona les mesures de prevenció d’incendis d’una crema de restes vegetals sense autorització, el 14 de juny, en un terme municipal declarat d’alt risc d’incendi. En quin d’aquests supòsits NO hi ha infracció, d’acord amb el Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals?",
+      "options": [
+        "El foc es fa en terreny agrícola d’arrossars en producció, a 450 metres d’un canyissar i llacuna natural.",
+        "El foc es fa enmig d’una rompuda forestal no autoritzada, sense vegetació, a 600 metres d’un altre terreny forestal.",
+        "El foc es fa dintre d’un alzinar en terreny qualificat com a urbanitzable programat a 550 metres d’un terreny forestal.",
+        "El foc es fa dintre d’una via pecuària que travessa camps de cereal, a uns 520 metres d’un altre terreny forestal."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 353,
+        "label": "Guia d'estudi · pàgina 353",
+        "anchor": "ria d’agent del Cos d’Agents Rurals Temari Específic - Tema 10 10.2.5. Comunicacions de crema Totes les persones que tinguin previst fer foc en els terrenys forestals i a la franja de 500 metres que els envolta durant el període comprès entre el 16 d’octubre i el 14 de març ho hauran de comunica"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 77,
+      "question": "Una unitat d’agents rurals inspecciona les mesures de prevenció d’incendis d’una urbanització amb continuïtat amb la trama urbana que es troba a 150 m de terreny forestal. Quina de les respostes següents és correcta d’acord amb la Llei 5/2003, de 22 d’abril, de mesures de prevenció dels incendis forestals en les urbanitzacions, els nuclis de població́, les edificacions i les instalꞏlacions situats en terrenys forestals?",
+      "options": [
+        "Correspon al municipi fer els treballs de la franja de protecció perimetral de 25 m al voltant de la urbanització, si no ho fan els subjectes obligats per la llei.",
+        "La comunitat de propietaris o entitat urbanística colꞏlaboradora ha de mantenir una franja de protecció perimetral de 25 m lliure de vegetació baixa i arbustiva, d’arbres i de restes vegetals o d’altres materials combustibles.",
+        "El propietari del terreny forestal de la franja de protecció perimetral de 25 m de la urbanització és el subjecte obligat a fer els treballs de la franja de protecció en cas que no pertanyin a la urbanització.",
+        "Aquesta urbanització no té obligació de mantenir una franja de protecció perimetral de 25 m d’amplada perquè té continuïtat amb la trama urbana."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 344,
+        "label": "Guia d'estudi · pàgina 344",
+        "anchor": "matèria de prevenció d’incendis forestals. 10.1.1.3. Obligacions • Franja de protecció perimetral: han de disposar d’almenys 25 metres d’amplada al voltant (com a mínim), lliure de vegetació seca i amb la massa arbòria aclarida. La franja exterior de protecció es mesura des del límit exterior d"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 78,
+      "question": "Una unitat d’agents rurals inspecciona una mortalitat de peixos en un curs fluvial (corrent d’aigua superficial) on detecten un emissor d’aigües residuals d’una empresa que sospiten que podria ser la causa dels fets. Quina de les respostes següents és correcta amb relació a la recollida de mostres mediambientals, d’acord amb l’Ordre JUS/1291/2010, de 13 de maig, que aprova les normes per a la preparació i remissió de mostres objecte d’anàlisi per l’Institut Nacional de Toxicologia i Ciències Forenses?",
+      "options": [
+        "Cal recollir una mostra del medi receptor, aigües avall de l’emissor, on la barreja amb l’abocament sigui homogènia, i mantenir-la congelada fins al lliurament al laboratori abans de 7 dies si és possible.",
+        "Cal recollir una mostra de les aigües residuals en el punt exacte de l’abocament, una vegada es barreja amb el medi receptor, i mantenir-la congelada fins al lliurament al laboratori abans de 10 dies si és possible.",
+        "Cal recollir una mostra del medi receptor, 500 m aigües amunt de l’emissor i no afectada per l’abocament, i mantenir-la refrigerada fins al lliurament abans de 3 dies si és possible.",
+        "Cal recollir una mostra de les aigües residuals en el punt exacte de l’abocament i abans de barrejar-se amb el medi receptor, i mantenir-la refrigerada fins al lliurament abans de 24 h si és possible."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 500,
+        "label": "Guia d'estudi · pàgina 500",
+        "anchor": "agents mediambientals en l’exercici de les seves funcions de policia d’aigües. 17.4.9. Abocaments Es consideren abocaments els que es facin directament o indirectament a les aigües continentals, així com a la resta del domini públic hidràulic, sigui quin sigui el procediment o la tècnica utilit"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 79,
+      "question": "Una unitat del Cos d’Agents Rurals detecta un habitatge d’ús residencial de nova construcció. Durant la investigació, esbrina que està construït en Sòl No Urbanitzable (SNU), dintre d’un Espai Natural de Protecció Especial (ENPE), que disposa d’una llicència urbanística municipal per construir un magatzem agrícola de 40 m , i que les obres van finalitzar fa 8 anys. Què han de fer els agents rurals?",
+      "options": [
+        "Cal tramitar un atestat per la via penal, en ser un delicte previst a l’article 319.1 del Codi Penal, atès que és una construcció no autoritzable en un SNU protegit i encara no han passat els 10 anys de prescripció.",
+        "Cal tramitar un informe perquè, tot i que els fets han prescrit quant a responsabilitat penal i administrativa, s’ha de restaurar la legalitat urbanística.",
+        "Cal tramitar una denúncia administrativa perquè, en ser una infracció molt greu en SNU protegit, no ha prescrit l’acció sancionadora ni la de restaurar la realitat física alterada.",
+        "Cal tramitar una fitxa informativa a efectes estadístics, ja que, en haver passat 8 anys des de la finalització de l’obra, ha prescrit la responsabilitat penal i la responsabilitat administrativa."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 484,
+        "label": "Guia d'estudi · pàgina 484",
+        "anchor": "anitzable d’especial protecció, no prescriuen. 16.2.9. Restauració de la realitat física alterada Un cop transcorregut el termini de dos mesos després de la suspensió d’obres i/o el requeriment de legalització incoats en un procediment de protecció de la legalitat urbanística amb relació als acte"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 80,
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona els treballs de construcció d’un magatzem per a activitats apícoles en sòl no urbanitzable, dintre d’un Espai Natural de Protecció Especial, sense cap autorització. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Tramitar un atestat per delicte contra l’ordenació del territori, d’acord amb l’article 319.2 del Codi Penal.",
+        "Ordenar l’aturada immediata de les obres i tramitar un atestat per delicte contra l’ordenació del territori, d’acord amb l’article 319.1 del Codi Penal.",
+        "Ordenar l’aturada immediata de les obres i tramitar una denúncia administrativa dels fets davant de l’Ajuntament del municipi corresponent.",
+        "Tramitar una denúncia administrativa dels fets davant de l’Ajuntament del municipi corresponent."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 479,
+        "label": "Guia d'estudi · pàgina 479",
+        "anchor": "ar servei a activitats legalment implantades empla- çades en sectors limítrofs al sòl no urbanitzable i en els quals aquestes instal·lacions no puguin ésser construïdes, sia per insuficiència o per esgotament de l’espai disponible dins el sector A l’efecte de la lletra b de l’apartat anterior, es"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    }
+  ]
+}
