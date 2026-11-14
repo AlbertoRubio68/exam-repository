@@ -2,7 +2,7 @@ import {
   assertEquals,
   assertThrows,
 } from "https://deno.land/std@0.224.0/assert/mod.ts";
-import { getCheckoutProduct } from "./product-catalog.ts";
+import { assertPremiumPrice, getCheckoutProduct } from "./product-catalog.ts";
 
 Deno.test("resuelve el productCode contra el catálogo server-side", () => {
   const previous = Deno.env.get("STRIPE_PRODUCT_CATALOG");
@@ -45,3 +45,46 @@ Deno.test(
     }
   },
 );
+
+Deno.test("premium exige EUR 30,00 mensuales en Stripe Test", () => {
+  assertPremiumPrice({
+    id: "price_test_premium_eur",
+    active: true,
+    livemode: false,
+    currency: "eur",
+    unit_amount: 3000,
+    recurring: { interval: "month", interval_count: 1 },
+  });
+});
+
+Deno.test("premium rechaza un Price de Stripe Test en USD", () => {
+  assertThrows(
+    () =>
+      assertPremiumPrice({
+        id: "price_test_premium_usd",
+        active: true,
+        livemode: false,
+        currency: "usd",
+        unit_amount: 3440,
+        recurring: { interval: "month", interval_count: 1 },
+      }),
+    Error,
+    "EUR 30,00",
+  );
+});
+
+Deno.test("premium rechaza un Price live aunque tenga el importe correcto", () => {
+  assertThrows(
+    () =>
+      assertPremiumPrice({
+        id: "price_live_premium_eur",
+        active: true,
+        livemode: true,
+        currency: "eur",
+        unit_amount: 3000,
+        recurring: { interval: "month", interval_count: 1 },
+      }),
+    Error,
+    "EUR 30,00",
+  );
+});

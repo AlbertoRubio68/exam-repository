@@ -42,7 +42,41 @@ Deno.test("crea el checkout enviando solo el precio server-side", async () => {
     const body = await request?.text();
     assertEquals(body?.includes("price_test_123"), true);
     assertEquals(body?.includes("mock-exam"), true);
+    assertEquals(body?.includes("adaptive_pricing%5Benabled%5D=false"), true);
     assertEquals(body?.includes("amount"), false);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+Deno.test("consulta el Price server-side sin enviar un body de checkout", async () => {
+  const originalFetch = globalThis.fetch;
+  let request: Request | undefined;
+  globalThis.fetch = async (input, init) => {
+    request = new Request(input, init);
+    return Response.json({
+      id: "price_test_premium_eur",
+      active: true,
+      livemode: false,
+      currency: "eur",
+      unit_amount: 3000,
+      recurring: { interval: "month", interval_count: 1 },
+    });
+  };
+
+  try {
+    const price = await createStripeGateway(
+      "sk_test_retrieveprice",
+    ).retrievePrice("price_test_premium_eur");
+
+    assertEquals(price.currency, "eur");
+    assertEquals(price.unit_amount, 3000);
+    assertEquals(request?.method, "GET");
+    assertEquals(
+      request?.url,
+      "https://api.stripe.com/v1/prices/price_test_premium_eur",
+    );
+    assertEquals(await request?.text(), "");
   } finally {
     globalThis.fetch = originalFetch;
   }
