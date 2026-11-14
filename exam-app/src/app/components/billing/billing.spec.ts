@@ -58,6 +58,15 @@ describe('BillingComponent', () => {
     TestBed.resetTestingModule();
   });
 
+  it('muestra el precio Premium aprobado por Stripe Test', async () => {
+    await createComponent();
+
+    const price = element.querySelector<HTMLElement>('.price');
+
+    expect(price?.textContent?.trim()).toBe('30,00 € / mes');
+    expect(price?.getAttribute('aria-label')).toBe('Preu del pla: 30,00 € / mes');
+  });
+
   it('presenta un estado claro a visitantes y no llama a operaciones protegidas', async () => {
     await createComponent();
 
