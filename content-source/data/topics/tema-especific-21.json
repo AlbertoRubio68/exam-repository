@@ -87,6 +87,407 @@
         "label": "Temari específic · Tema 21 · 21.4 Conceptes bàsics sobre geografia",
         "anchor": "pogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • Interfluvi: espai territorial comprès entre dos tàlvegs veïns. Sovint inclou dos vessants que pertanyen a valls diferents. Una de les conques hidrogràfiques que formen part d’una d"
       }
+    },
+    {
+      "question": "Amb la brúixola orientada al nord, es comprova que el vent bufa en direcció als 135 graus. Com s’anomena aquest vent?",
+      "options": [
+        "Mestral.",
+        "Xaloc.",
+        "Garbí.",
+        "Gregal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 5"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 6
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 6,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 597,
+          "label": "Guia d'estudi · pàgina 597",
+          "heading": "Tema 21",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "En el mapa comarcal del Baix Llobregat d’escala 1:50.000, la distància entre els cims del Puig Madrona del Papiol i el de Sant Pere Màrtir de Sant Just Desvern és de 18 centímetres. Quina és la distància real en metres entre aquests dos cims?",
+      "options": [
+        "900 metres.",
+        "9.000 metres.",
+        "3.600 metres.",
+        "1.800 metres."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 602,
+        "label": "Guia d'estudi · pàgina 602",
+        "anchor": "ogràfic: inclinació del terreny respecte a un pla horitzontal. P = h/d*100 — h = diferència entre cotes (altura). — d = distància real (distància). 21.4.6.6. Aspectes hidrològics en els mapes topogràfics • Divisòria d’aigües: línia d’intersecció entre dues vessants que separa l’escolament de les aigües meteorològiques i que, topogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • I",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 35
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 35,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 602,
+          "label": "Guia d'estudi · pàgina 602",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "L’Institut d’Estudis Catalans defineix cingle com a:",
+      "options": [
+        "Un espadat de roca al cim o en el pendent d’una muntanya.",
+        "Un espadat rocós en la línia de contacte entre terra i mar.",
+        "Un cim de muntanya molt agut.",
+        "Un coster que uneix el tàlveg i la carena o la base amb el cim d’una muntanya."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 589,
+        "label": "Guia d'estudi · pàgina 589",
+        "anchor": "xial del Prepirineu. El Pirineu axial és el sector més elevat de la serralada i es caracteritza per cims afilats, carenes desiguals, valls fondes i estanys d’origen glacial. Les altures van disminuint d’oest a est. El sector occidental és el més compacte i ocupa la Vall d’Aran i el Pallars. La pica d’Estats és, amb 3.143 m, el cim més alt de Catalunya i, juntament amb el pic Verdaguer (3.129 m), l",
+        "needsReview": true,
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 47
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 47,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 589,
+          "label": "Guia d'estudi · pàgina 589",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Un sistema informàtic format per maquinari, programari, dades, usuaris i un marc organitzatiu, que permet enregistrar, emmagatzemar, gestionar, analitzar, consultar, visualitzar, presentar i difondre qualsevol tipus d’informació geoespacial, i que té la capacitat d’interrelacionar informacions i la capacitat de realitzar operacions espacials, és:",
+      "options": [
+        "Un Sistema d’Informació Geogràfica (GIS).",
+        "Un Sistema Geoespacial de Referència (GRS).",
+        "Un Sistema Semàntic Geoespacial (GSS).",
+        "Un Sistema de Posicionament Global (GPS)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 72
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 72,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 603,
+          "label": "Guia d'estudi · pàgina 603",
+          "heading": "Tema 21",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Dintre de la cartografia temàtica, el mapa analític és el que:",
+      "options": [
+        "Emmagatzema informació. La quantitat d’informació que ofereix el fa poc llegible i és difícil d’interpretar. Els principals elements de diferenciació són els colors i símbols.",
+        "Processa informació. Més fàcil d’interpretar. Senzillesa i tècnica i claredat d’exposició.",
+        "Expressa allò més essencial de la informació. Posa de manifest les tendències generals.",
+        "Representa sobre una mapa topogràfic els diferents tipus de roques que afloren a la superfície terrestre i els tipus de contacte entre elles. Permeten identificar recursos, planificar obres, avaluar riscos naturals."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 603,
+        "label": "Guia d'estudi · pàgina 603",
+        "anchor": "erpretar. Els elements de diferenciació principals són els colors i els símbols. • Mapa analític: processa informació. Més fàcil d’interpretar. Senzillesa i tècnica i claredat d’exposició. • Mapa sintètic: expressa allò més essencial de la informació. Posa de manifest les tendències generals.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 18
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 18,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 603,
+          "label": "Guia d'estudi · pàgina 603",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "La marinada o brisa marina és un vent:",
+      "options": [
+        "Nocturn, que bufa de mar cap a terra, i que sol durar des que es fa fosc fins a la sortida del sol.",
+        "Diürn, que bufa de mar cap a terra, i que sol durar des que acaba el terral (cap a mig matí) fins que es fa fosc.",
+        "Nocturn, que bufa de terra cap al mar, i que sol durar des que es fa fosc fins a la sortida del sol.",
+        "Diürn, que bufa de terra cap mar, i que sol durar des que acaba el terral (cap a mig matí) fins que es fa fosc."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 598,
+        "label": "Guia d'estudi · pàgina 598",
+        "anchor": "muntanya) S’han de tenir en compte vents més irregulars o estacionals com són el vent de marinada i les brises de muntanya o el fogony. La marinada o brisa marina és un vent diürn que bufa de mar cap a terra, i que sol durar des que acaba el terral (cap a mig matí) fins que es fa fosc. És freqüen",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 25
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 25,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 598,
+          "label": "Guia d'estudi · pàgina 598",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Al conjunt de Catalunya, quin percentatge del territori és sòl no urbanitzable?:",
+      "options": [
+        "El 25%.",
+        "El 87%.",
+        "El 58%.",
+        "El 94%."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 41
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 41,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 601,
+          "label": "Guia d'estudi · pàgina 601",
+          "heading": "Tema 21",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la informació sobre els sistemes de projecció cartogràfica, quina característica defineix a la projecció Universal Transversa de Mercator (UTM)?",
+      "options": [
+        "Conserva els angles entre els paral·lels i els meridians.",
+        "Té una distorsió elevada en els mapes d'escales grans.",
+        "Segueix una projecció cònica amb l'eix perpendicular a l'Equador.",
+        "S'utilitza principalment per a la cartografia de petites àrees polars."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 603,
+        "label": "Guia d'estudi · pàgina 603",
+        "anchor": "n la posició d’un altre punt homòleg sobre una superfície plana. La projecció universal transversa de Mercator (UTM) és un sistema de projecció molt utilitzat, que conserva els angles (tall paral·lels/meridians). S’hi fa una projecció cilíndrica amb l’eix paral·lel a l’equador. Té poca deformaci",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 49
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 49,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 603,
+          "label": "Guia d'estudi · pàgina 603",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb les diferents xarxes hidrogràfiques que hi ha a Catalunya, quina de les afirmacions següents és CORRECTA sobre el riu Garona?",
+      "options": [
+        "Forma part de la xarxa Pirineus-Mediterrània.",
+        "Pertany a la xarxa mediterrània i desemboca al delta de l'Ebre.",
+        "És un dels principals afluents del Segre.",
+        "És l'únic riu de Catalunya que pertany a la xarxa atlàntica."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 590,
+        "label": "Guia d'estudi · pàgina 590",
+        "anchor": "travessen pertanyen al vessant mediterrani. Aquesta afirmació, però, té una excepció: la Garona, que neix a la Vall d’Aran, i que acaba desguassant al vessant atlàntic. La xarxa hidrogràfica catalana és integrada per dues conques hidrogràfiques importants, la de l’Ebre (gestionada per la Confede",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 65
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 65,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 590,
+          "label": "Guia d'estudi · pàgina 590",
+          "heading": "Tema 21",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 261/1999, pel qual s'aprova el sistema de codificació de la xarxa de carreteres de Catalunya, què indica el primer dígit en una carretera codificada com a C-32?",
+      "options": [
+        "La direcció dominant sud-est a nord-oest (perpendicular a la costa) de la zona nord de Catalunya.",
+        "La direcció dominant sud-oest a nord-est (paral·lela a la costa).",
+        "La titularitat de la via (comunitat autònoma, estat o diputació).",
+        "La categoria de la via (autopista, autovia o carretera convencional)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 69
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 69,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 604,
+          "label": "Guia d'estudi · pàgina 604",
+          "heading": "Tema 21",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

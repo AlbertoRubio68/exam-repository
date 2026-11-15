@@ -44,6 +44,528 @@
         "label": "Temari general · Tema 1 · 1.4 La competència en matèria de medi ambient establerta a l’Estatut de Catalunya",
         "anchor": "dret aplicable en el seu territori amb preferència sobre qualsevol altre (article 110). • Les competències compartides, que atribueixen a la Generalitat la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat. En exercici d’aquest"
       }
+    },
+    {
+      "question": "D’acord amb l’article 119 de l’Estatut d’Autonomia de Catalunya, la Generalitat té competència compartida en:",
+      "options": [
+        "El busseig professional.",
+        "La regulació i la gestió dels recursos pesquers i la delimitació d’espais protegits.",
+        "L’ordenació del sector pesquer.",
+        "La regulació del règim d’intervenció administrativa de la caça i la pesca."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 31,
+        "label": "Guia d'estudi · pàgina 31",
+        "anchor": "a a l’Estatut de Catalunya La competència en matèria de medi ambient és una competència compartida entre l’Estat espanyol i les comunitats autònomes, d’acord amb l’article 149.1.23 i l’article 144 de l’Estatut d’autonomia de Catalunya. En aquesta línia, l’article 149.1.23 de la Constitució espan",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 11
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 11,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 31,
+          "label": "Guia d'estudi · pàgina 31",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la classificació econòmica de les despeses dels pressupostos de la Generalitat de Catalunya, el capítol 6 correspon a:",
+      "options": [
+        "Transferències corrents.",
+        "Despeses de béns corrents i de serveis.",
+        "Remuneracions de personal.",
+        "Inversions reals."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 20,
+        "label": "Guia d'estudi · pàgina 20",
+        "anchor": "ambé poden establir-ne i exigir-ne (article 133). Anualment, el Govern ha d’elaborar els pressupostos generals de l’Estat, on inclourà totes les despeses i tots els ingressos del sector públic estatal i l’import dels beneficis fiscals que afectin els tributs de l’Estat, i les Corts Generals els h",
+        "needsReview": true,
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 22
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 22,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 20,
+          "label": "Guia d'estudi · pàgina 20",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "En relació amb l’autonomia financera de les comunitats autònomes establerta a l’article 156 de la Constitució espanyola, indiqueu quina resposta NO és correcta:",
+      "options": [
+        "Han d’exercir les seves competències d’acord amb el principi de solidaritat entre tots els espanyols.",
+        "Han d’exercir les seves competències d’acord amb el principi d’igualtat entre les diferents comunitats autònomes per a la regulació dels impostos.",
+        "Han d’exercir les seves competències d’acord amb el principi de coordinació amb la Hisenda estatal.",
+        "Han de gaudir d’autonomia financera per acomplir i exercir les seves competències."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 22,
+        "label": "Guia d'estudi · pàgina 22",
+        "anchor": "r i exercir les seves competències (article 156), i els seus recursos seran formats pels impostos cedits totalment o parcialment per l’Estat, recàrrecs sobre impostos estatals i altres participacions en els ingressos estatals, pels seus propis impostos, taxes i contribucions especials, per trans",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 39
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 39,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 22,
+          "label": "Guia d'estudi · pàgina 22",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Qui declara l’estat d’alarma?",
+      "options": [
+        "El president del Govern, donant-ne compte al Consell de Ministres.",
+        "El Senat, mitjançant una llei.",
+        "El Congrés dels Diputats a iniciativa del Govern.",
+        "El Govern mitjançant un decret acordat en un Consell de Ministres."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 48
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 48,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 19,
+          "label": "Guia d'estudi · pàgina 19",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina de les afirmacions següents NO és certa, d’acord amb la Llei orgànica 3/1981, de 6 d’abril, del defensor del Poble?",
+      "options": [
+        "El defensor del Poble serà elegit per les Corts Generals per un període de 4 anys.",
+        "El defensor del Poble no rebrà instruccions de cap Autoritat i desenvoluparà les seves funcions amb autonomia i segons el seu criteri.",
+        "Una de les funcions del defensor del Poble és defensar el drets compresos al títol I de la Constitució espanyola.",
+        "Una de les funcions del defensor del Poble és supervisar l’activitat de l’Administració."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 19,
+        "label": "Guia d'estudi · pàgina 19",
+        "anchor": "l VI regula el Poder Judicial (articles 117 a 127) i estableix que la justícia emana del poble i és administrada en nom del rei pels jutges i pels magistrats que integren el Poder Judicial, independents, inamovibles, responsables i sotmesos únicament a l’imperi de la llei (article 117.1), els qua",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 55
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 55,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 19,
+          "label": "Guia d'estudi · pàgina 19",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la composició del Tribunal Constitucional?",
+      "options": [
+        "Es compon de 12 membres nomenats pel Rei, dels quals tres a proposició del Congrés, quatre a proposició del Senat, un a proposició del Govern i quatre a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel president del Govern, dels quals tres a proposició del Congrés, tres a proposició del Senat, tres a proposició del Govern i tres a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel president del Govern, del quals quatre a proposició del Congrés, quatre a proposició del Senat, dos a proposició del Govern i dos a proposició del Consell General del Poder Judicial.",
+        "Es compon de 12 membres nomenats pel Rei, dels quals quatre a proposició del Congrés, quatre a proposició del Senat, dos a proposició del Govern i dos a proposició del Consell General del Poder Judicial."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 57 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 16,
+        "label": "Guia d'estudi · pàgina 16",
+        "anchor": "tjançant la denominada iniciativa legislativa popular), a través de la presentació d’una proposició de llei (article 87). La Constitució espanyola reserva a les denominades lleis orgàniques el desplegament dels drets fonamentals i de les llibertats públiques, l’aprovació dels estatuts d’autonomia",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 57
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 57,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 16,
+          "label": "Guia d'estudi · pàgina 16",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quines despeses són una excepció al principi d’anualitat del pressupost de la Generalitat de Catalunya?",
+      "options": [
+        "Les despeses pluriennals.",
+        "Les despeses d’habilitació.",
+        "Les despeses plurianuals.",
+        "Les despeses dels contractes menors."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 29,
+        "label": "Guia d'estudi · pàgina 29",
+        "anchor": "ompetència exclusiva per ordenar i regular les seves finances (article 211) a través del pressupost de la Generalitat, amb caràcter anual i únic i que inclou totes les despeses i tots els ingressos de la Generalitat, i també els dels organismes, les institucions i les empreses que en depenen. Cor",
+        "needsReview": true,
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 62
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 62,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 29,
+          "label": "Guia d'estudi · pàgina 29",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l’article 72 de l’Estatut d’Autonomia de Catalunya, els òrgans consultius del Govern són:",
+      "options": [
+        "El Consell de l’Audiovisual de Catalunya i la Comissió Bilateral Generalitat-Estat.",
+        "El Consell de Governs Locals i el Consell de Justícia de Catalunya.",
+        "El Consell de Treball, Econòmic i Social, i la Comissió Jurídica Assessora.",
+        "El Consell de Justícia de Catalunya i el Consell de Garanties Estatutàries."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 28,
+        "label": "Guia d'estudi · pàgina 28",
+        "anchor": "l dret (article 71). El nostre Estatut també preveu l’existència de la Comissió Jurídica Assessora, com a alt òrgan consultiu del Govern, i el Consell de Treball, Econòmic i Social de Catalunya, com a òrgan consultiu i d’assessorament del Govern en matèries socioeconòmiques, laborals i ocupacion",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 65
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 65,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 28,
+          "label": "Guia d'estudi · pàgina 28",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l’Estatut d’Autonomia de Catalunya, la competència sobre la regulació dels recursos naturals, de la flora i la fauna, de la biodiversitat, del medi ambient marí i aquàtic si no té per finalitat la preservació dels recursos pesquers marítims és:",
+      "options": [
+        "Exclusiva de la Generalitat.",
+        "Concurrent.",
+        "Exclusiva de l’Estat.",
+        "Compartida."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 32,
+        "label": "Guia d'estudi · pàgina 32",
+        "anchor": "tat, del medi ambient marí i aquàtic si no té per finalitat la preservació dels recursos pesquers marítims. 4. La regulació sobre prevenció en la producció d’envasos i embalatges en tot llur cicle de vida, des que es generen fins que passen a ésser residus. 5. La regulació sobre prevenció i corr",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 66
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 66,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 32,
+          "label": "Guia d'estudi · pàgina 32",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb el Títol II, capítol cinquè, art. 76 de l’Estatut d’autonomia de Catalunya, quina és la funció del Consell de Garanties Estatutàries?",
+      "options": [
+        "Protegir i defensar els drets i les llibertats reconeguts a la Constitució i a l’Estatut.",
+        "Vetllar pel coneixement i el manteniment de la memòria històrica de Catalunya com a patrimoni col·lectiu.",
+        "Representar el poble de Catalunya i exercir la potestat legislativa, aprovar els pressupostos de la Generalitat i controlar i impulsar l’acció política i de govern.",
+        "Vetllar per l’adequació a l’Estatut i a la Constitució de les disposicions de la Generalitat."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 3
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 3,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 28,
+          "label": "Guia d'estudi · pàgina 28",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 122 de la Constitució espanyola, el Consell General del Poder Judicial està constituït per:",
+      "options": [
+        "President del Govern i vint membres del Senat.",
+        "President del Tribunal Suprem i dotze membres nomenats pel Rei.",
+        "President del Tribunal Suprem, que el presideix, i vint membres nomenats pel Rei per un període de cinc anys.",
+        "President del Tribunal Suprem, que el presideix, i vint membres nomenats pel Rei per un període de deu anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 30
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 30,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 20,
+          "label": "Guia d'estudi · pàgina 20",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 56 de l’Estatut d’autonomia de Catalunya, el Parlament de Catalunya està format per:",
+      "options": [
+        "Un mínim de cent diputats i un màxim de cent cinquanta, escollits per a un termini de quatre anys per mitjà de sufragi universal, lliure, igual, directe i secret.",
+        "Un màxim de cent diputats i un mínim de cinquanta, escollits per a un termini de quatre anys per mitjà de sufragi universal, lliure, igual, directe i secret.",
+        "Un màxim de cent diputats i un mínim de cinquanta, escollits per a un termini de sis anys per mitjà de sufragi universal, lliure, igual, directe i secret.",
+        "Un mínim de cent diputats i un màxim de tres-cents cinquanta, escollits per a un termini de quatre anys per mitjà de sufragi universal, lliure, igual, directe i secret."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 34,
+        "label": "Guia d'estudi · pàgina 34",
+        "anchor": "i de govern (article 55 EAC). És format per un mínim de cent diputats i un màxim de cent cinquanta, escollits per a un termini de quatre anys per mitjà de sufragi universal, lliure, igual, directe i secret (article 56 EAC). En l’actualitat, la cambra parlamentària és integrada per 135 diputats, d",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 69
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 69,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 34,
+          "label": "Guia d'estudi · pàgina 34",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l’article 6 de la Llei 7/2023, de protecció dels drets i el benestar dels animals, quin és l'òrgan col·legiat consultiu i d'assessorament dependent del Consell Estatal de Protecció Animal?",
+      "options": [
+        "El Comitè Científic i Tècnic per a la Protecció i Drets dels Animals.",
+        "El Comitè Europeu de Protecció Animal.",
+        "L'Observatori de la Biodiversitat i el Benestar Animal.",
+        "L'Institut Nacional de Protecció Animal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 28
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 28,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 28,
+          "label": "Guia d'estudi · pàgina 28",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

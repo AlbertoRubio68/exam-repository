@@ -86,6 +86,367 @@
         "label": "Temari específic · Tema 4 · 4.1 El Reglament d’armes: tipus d’armes i llicències",
         "anchor": "er raó dels materials nobles emprats o de disseny, que li confereix un valor especial. 5. Arma automàtica: arma de foc que recarrega automàticament després de cada disparament i amb la qual és possible efectuar diversos trets successius mentre estigui accionat el dis- parado"
       }
+    },
+    {
+      "question": "El tractament de les dades personals d’un menor d’edat únicament es pot fonamentar en el seu consentiment quan sigui més gran de:",
+      "options": [
+        "16 anys.",
+        "17 anys.",
+        "14 anys.",
+        "12 anys."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 199,
+        "label": "Guia d'estudi · pàgina 199",
+        "anchor": "de figurar el número del document nacional d’identitat o document equivalent i les dades personals, quan el titular sigui una persona física, i el número del codi d’identificació, la denominació i el domicili, quan el titular sigui una persona jurídica. La vigència de les llicències, autoritzacio",
+        "needsReview": true,
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 32
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 32,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 199,
+          "label": "Guia d'estudi · pàgina 199",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin és el temps màxim de cessió temporal d’armes de caça per al seu ús i precisament per a caçar, segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes?",
+      "options": [
+        "2 mesos.",
+        "10 dies.",
+        "1 mes.",
+        "15 dies."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 204,
+        "label": "Guia d'estudi · pàgina 204",
+        "anchor": "a autorització escrita, datada i signada, per al seu ús durant quinze dies com a màxim i precisament per caçar. També es poden prestar, amb autorització escrita, pistoles, revòlvers i armes de concurs, per a la pràctica de tir esportiu, als quals estiguin reglamentàriament habilitats per al seu ú",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 50
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 50,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 204,
+          "label": "Guia d'estudi · pàgina 204",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "La llicència d'armes F documenta:",
+      "options": [
+        "Els fusells d'injecció anestèsica.",
+        "Les armes de foc llargues ratllades per a caça major.",
+        "Les armes de concurs de tir esportiu d'afiliats de federacions esportives.",
+        "Les pistoles i revòlvers."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 6
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 6,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 198,
+          "label": "Guia d'estudi · pàgina 198",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La durada de la vigència de les llicències d’armes D:",
+      "options": [
+        "Es reduirà a dos anys quan els seus titulars o sol·licitants hagin complert l'edat de seixanta anys, i a un any quan hagin complert setanta anys.",
+        "Es reduirà a dos anys quan els seus titulars o sol·licitants hagin complert l'edat de setanta anys.",
+        "Es reduirà a tres anys quan els seus titulars o sol·licitants hagin complert l'edat de seixanta anys, i a dos anys quan hagin complert setanta anys.",
+        "Es reduirà a dos anys quan els seus titulars o sol·licitants hagin complert l'edat de setanta anys, i a un any quan hagin complert vuitanta anys."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 35
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 35,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 200,
+          "label": "Guia d'estudi · pàgina 200",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Tenint en compte les seves característiques, grau de perillositat i destí o utilització, les armes reglamentades s'enumeren i classifiquen en categories. Quines d'aquestes armes són dins de la tercera categoria d'acord amb el RD 137/1993 de 29 de gener, pel qual s'aprova el Reglament d'armes?",
+      "options": [
+        "Les armes de foc llargues ratllades.",
+        "Les carabines i pistoles, d'ànima llisa o ratllada, i d'un sol tir, i revòlvers d'acció simple, accionades per aire o un altre gas comprimit no assimilades a escopetes.",
+        "Les armes accionades per aire o un altre gas comprimit, siguin llises o ratllades, sempre que l'energia cinètica del projectil a la boca excedeixi els 24,2 J.",
+        "Les armes de foc el model o l'any de fabricació de les quals siguin anteriors a l'1 de gener de 1890, i les reproduccions i rèpliques d'aquestes."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 194,
+        "label": "Guia d'estudi · pàgina 194",
+        "anchor": "entre les armes de guerra. 2. Armes accionades per aire o un altre gas comprimit, siguin llises o bé ratllades, sempre que l’energia cinètica del projectil a la boca excedeixi els 24,2 joules. • 4a categoria: 1. Carrabines i pistoles, de tir semiautomàtic i de repetició, i revòlvers de doble acc",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 44
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 44,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 194,
+          "label": "Guia d'estudi · pàgina 194",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Com s'anomena l'arma de foc que després de cada tret es recarrega automàticament i amb la qual només és possible efectuar un tret en accionar el disparador cada vegada?",
+      "options": [
+        "Arma automàtica.",
+        "Arma semiautomàtica.",
+        "Arma de repetició.",
+        "Arma basculant."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 58
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 58,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 192,
+          "label": "Guia d'estudi · pàgina 192",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la definició d'una arma semiautomàtica segons el Reglament d'armes?",
+      "options": [
+        "Arma que recarrega automàticament després de cada tret però només permet un tret per acció del disparador.",
+        "Arma que recarrega automàticament i permet trets successius mentre es manté pressionat el disparador.",
+        "Arma que requereix accionar manualment el mecanisme després de cada tret.",
+        "Arma que utilitza un sistema de repetició manual amb dipòsit de municions."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 8
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 8,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 192,
+          "label": "Guia d'estudi · pàgina 192",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina llicència documenta les armes de concurs de tir esportiu per a afiliats de federacions esportives?",
+      "options": [
+        "La llicència F.",
+        "La llicència C.",
+        "La llicència D.",
+        "La llicència E."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 22
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 22,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 198,
+          "label": "Guia d'estudi · pàgina 198",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quin tipus d'arma està classificada a la 3a categoria segons el seu ús i característiques?",
+      "options": [
+        "Les pistoles automàtiques.",
+        "Les armes accionades per aire amb energia superior a 24,2 joules.",
+        "Les armes de foc llargues ratllades per a la caça major.",
+        "Les armes blanques de fulla curta."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 23
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 23,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 194,
+          "label": "Guia d'estudi · pàgina 194",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

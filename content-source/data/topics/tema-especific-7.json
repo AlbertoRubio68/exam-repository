@@ -65,6 +65,366 @@
         "label": "Temari específic · Tema 7 · 7.2 Catàleg espanyol d’espècies amenaçades",
         "anchor": "es més adequades per al compliment dels objectius buscats, i, si s’escau, la designació d’àrees crítiques. A les àrees crítiques, i a les àrees de potencial reintroducció o expansió d’aquests tàxons o poblacions definides com a tals als plans de recuperació, es fixaran mesur"
       }
+    },
+    {
+      "question": "Dins de la Família dels ocells Fringílꞏlids, el pinsà, el verdum, la cadernera i el passerell són:",
+      "options": [
+        "Espècies dins del règim general de protecció de les espècies, que no poden ser capturades, excepte amb autorització excepcional per motius científics, danys a l’agricultura o d’altres de similar naturalesa.",
+        "Espècies no cinegètiques i no protegides, i, per tant, poden ser capturades per poder reposar els exemplars dels estocs reproductors dels participants en els concursos de cant oficials.",
+        "Espècies declarades protegides, però que poden ser capturades amb una autorització excepcional per poder reposar els exemplars dels estocs reproductors dels participants en els concursos de cant oficials.",
+        "Espècies cinegètiques que poden ser capturades d’acord amb el pla tècnic de gestió cinegètica de l’àrea de caça."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 30
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 30,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 292,
+          "label": "Guia d'estudi · pàgina 292",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "En quina resposta totes les espècies de la fauna salvatge estan declarades protegides a Catalunya, d’acord amb l’article 30 del Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals?",
+      "options": [
+        "Perdiu xerra, ofegabous, guineu i xarxet marbrenc.",
+        "Cranc autòcton, llebre ibèrica, cigonya i geneta.",
+        "Fartet, marta, gall fer i tortuga mediterrània.",
+        "Llop, llúdriga, os bru i trencalòs."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 263,
+        "label": "Guia d'estudi · pàgina 263",
+        "anchor": "s B Morell xocolater Aythya nyroca A Ànec capblanc Oxyura leucocephala Gal·liformes A Gall fer Tetrao urogallus Procel·lariformes A Baldriga balear Puffinus mauretanicus B Ocell de tempesta Hydrobates pelagicus Ciconiformes A Bitó comú Botaurus stellaris Accipitriformes B Milà reial Milvu",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 37
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 37,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 263,
+          "label": "Guia d'estudi · pàgina 263",
+          "heading": "Tema 7",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Els ocells utilitzats per a la pràctica de la falconeria NO poden provenir de:",
+      "options": [
+        "Els centres de recuperació.",
+        "La cria en captivitat per particulars.",
+        "La importació de l'estranger o portats d'altres comunitats autònomes.",
+        "La captura en el medi natural per particulars."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 294,
+        "label": "Guia d'estudi · pàgina 294",
+        "anchor": "Registre seran comissats. Els ocells utilitzats per a la pràctica de la falconeria poden provenir de tres orígens diferents: a) Ocells procedents dels centres de recuperació: es tracta d’ocells d’espècies autòctones arribats als centres de recuperació del departament competent en matèria de biodi",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 14
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 14,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 294,
+          "label": "Guia d'estudi · pàgina 294",
+          "heading": "Tema 7",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Les espècies de la fauna salvatge autòctona incloses en l'annex de la Llei de protecció dels animals (Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el text refós de la Llei de protecció dels animals) es declaren protegides a Catalunya. Al grup de rèptils quelonis amb categoria C es troba:",
+      "options": [
+        "Tortuga llaüt ( Dermochelys coriácea).",
+        "Tortuga de rierol ( Mauremys leprosa).",
+        "Tortuga mediterrània ( Testudo hermanni).",
+        "Tortuga d'estany ( Emys orbicularis)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 48
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 48,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 262,
+          "label": "Guia d'estudi · pàgina 262",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La longitud d'un peix per verificar si es troba dintre de les mesures permeses es compta des de:",
+      "options": [
+        "L'ull fins a l'extrem de la cua estesa.",
+        "L'ull fins al punt mitjà de l'aleta caudal.",
+        "La punta de la boca fins al punt mitjà de l'aleta caudal.",
+        "La punta de la boca fins a l'extrem de la cua estesa."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 72
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 72,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 291,
+          "label": "Guia d'estudi · pàgina 291",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada, quin és el termini màxim per aprovar un pla de conservació per a les espècies catalogades com a vulnerables?",
+      "options": [
+        "2 anys des de la inclusió de l'espècie en el Catàleg.",
+        "3 anys des de la inclusió de l'espècie en el Catàleg.",
+        "7 anys des de la inclusió de l'espècie en el Catàleg.",
+        "5 anys des de la inclusió de l'espècie en el Catàleg."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 26
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 26,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 284,
+          "label": "Guia d'estudi · pàgina 284",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, de protecció dels animals, quin és el valor econòmic assignat a les espècies de fauna protegida de la categoria B als efectes de valoració econòmica per danys?",
+      "options": [
+        "1.000 euros.",
+        "3.000 euros.",
+        "6.000 euros.",
+        "2.000 euros."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 12"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 31
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 31,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 263,
+          "label": "Guia d'estudi · pàgina 263",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei 12/1985, d'espais naturals, quina de les figures de protecció següents s'ha de declarar per llei?",
+      "options": [
+        "La reserva natural integral.",
+        "La reserva natural parcial.",
+        "El refugi de fauna salvatge.",
+        "La zona d'especial protecció per a les aus (ZEPA)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 37
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 37,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 285,
+          "label": "Guia d'estudi · pàgina 285",
+          "heading": "Tema 7",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'Ordre de 16 de juliol de 1990 per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia, què es considera una col·lecció d'animals naturalitzats que requereix ser legalitzada pel departament competent en matèria de biodiversitat?",
+      "options": [
+        "La possessió de 2 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "La possessió com a mínim de 5 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "La possessió de 2 exemplars d'espècie protegida i 1 exemplar d'espècie salvatge.",
+        "La possessió de més de 3 exemplars o parts d'exemplars naturalitzats d'espècies protegides."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 302,
+        "label": "Guia d'estudi · pàgina 302",
+        "anchor": "ionada • Ordre de 16 de juliol de 1990, per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia. • Ordre de 3 d’octubre de 1990, per la qual es regula la pràctica de la falconeria. • Resolució MAB/3275/2002, de 28 d’octubre, per la qual es disp",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 58
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 58,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 302,
+          "label": "Guia d'estudi · pàgina 302",
+          "heading": "Tema 7",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

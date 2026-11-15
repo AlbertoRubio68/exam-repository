@@ -65,6 +65,246 @@
         "label": "Temari específic · Tema 17 · 17.3 Usos comuns i usos comuns subjectes a autorització",
         "anchor": "les lleres públiques estan subjectes també, en tota la seva extensió longitudinal, a una zona de policia de 100 metres d’amplada, en què es condiciona l’ús del sòl i les activitats que s’hi desenvolupen amb la finalitat de preservar l’estat del domini públic hidràulic, prevenir el deteri"
       }
+    },
+    {
+      "question": "Quins elements de l’àmbit hidrològic formen part del Domini Públic Hidràulic, d’acord amb el Reial decret 849/1986, d’11 d’abril, pel qual s’aprova el Reglament del Domini Públic Hidràulic, que desenvolupa els títols preliminar, I, IV, V, VI, VII i VIII del text refós de la Llei d’aigües, aprovat pel Reial decret legislatiu 1/2001, de 20 de juliol?",
+      "options": [
+        "Els terrenys coberts per les aigües, d’un corrent natural continu o discontinu, en les seves màximes crescudes ordinàries.",
+        "Els terrenys delimitats pels nivells teòrics als quals arribarien les aigües en les avingudes amb període estadístic de retorn de 50 anys.",
+        "Les lleres per les quals ocasionalment discorren aigües pluvials, encara que travessin, des del seu origen, únicament finques de domini particular.",
+        "Les aigües subterrànies renovables, amb independència del temps de renovació, i les no renovables."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 64
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 64,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 493,
+          "label": "Guia d'estudi · pàgina 493",
+          "heading": "Tema 17",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat d’agents rurals inspecciona una mortalitat de peixos en un curs fluvial (corrent d’aigua superficial) on detecten un emissor d’aigües residuals d’una empresa que sospiten que podria ser la causa dels fets. Quina de les respostes següents és correcta amb relació a la recollida de mostres mediambientals, d’acord amb l’Ordre JUS/1291/2010, de 13 de maig, que aprova les normes per a la preparació i remissió de mostres objecte d’anàlisi per l’Institut Nacional de Toxicologia i Ciències Forenses?",
+      "options": [
+        "Cal recollir una mostra del medi receptor, aigües avall de l’emissor, on la barreja amb l’abocament sigui homogènia, i mantenir-la congelada fins al lliurament al laboratori abans de 7 dies si és possible.",
+        "Cal recollir una mostra de les aigües residuals en el punt exacte de l’abocament, una vegada es barreja amb el medi receptor, i mantenir-la congelada fins al lliurament al laboratori abans de 10 dies si és possible.",
+        "Cal recollir una mostra del medi receptor, 500 m aigües amunt de l’emissor i no afectada per l’abocament, i mantenir-la refrigerada fins al lliurament abans de 3 dies si és possible.",
+        "Cal recollir una mostra de les aigües residuals en el punt exacte de l’abocament i abans de barrejar-se amb el medi receptor, i mantenir-la refrigerada fins al lliurament abans de 24 h si és possible."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 500,
+        "label": "Guia d'estudi · pàgina 500",
+        "anchor": "agents mediambientals en l’exercici de les seves funcions de policia d’aigües. 17.4.9. Abocaments Es consideren abocaments els que es facin directament o indirectament a les aigües continentals, així com a la resta del domini públic hidràulic, sigui quin sigui el procediment o la tècnica utilit",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 78
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 78,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 500,
+          "label": "Guia d'estudi · pàgina 500",
+          "heading": "Tema 17",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el RDL 1/2001, de 20 de juliol, pel qual s'aprova el text refós de la Llei d'aigües, els marges de les lleres públiques estan subjectes en tota la seva extensió longitudinal a una zona de servitud per a ús públic de:",
+      "options": [
+        "Tres metres d’amplada.",
+        "Quatre metres d’amplada.",
+        "Cinc metres d’amplada.",
+        "Vuit metres d’amplada."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 494,
+        "label": "Guia d'estudi · pàgina 494",
+        "anchor": "que confronten amb les lleres públiques estan subjectes també, en tota la seva extensió longitudinal, a una zona de policia de 100 metres d’amplada, en què es condiciona l’ús del sòl i les activitats que s’hi desenvolupen amb la finalitat de preservar l’estat del domini públic hidràulic, preveni",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 4
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 4,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 494,
+          "label": "Guia d'estudi · pàgina 494",
+          "heading": "Tema 17",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb RDL 1/2001, de 20 de juliol, pel qual s'aprova el text refós de la Llei d'aigües, tothom pot fer servir les aigües superficials mentre discorrin per les seves vies naturals, sense necessitat d'autorització administrativa i de conformitat amb el que disposin les lleis i reglaments, per:",
+      "options": [
+        "Beure, banyar-se i altres usos domèstics, així com per abeurar el bestiar.",
+        "Navegar, banyar-se i altres usos domèstics, així com per abeurar el bestiar.",
+        "Regar, banyar-se, així com per abeurar el bestiar.",
+        "Usos domèstics i construcció."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 494,
+        "label": "Guia d'estudi · pàgina 494",
+        "anchor": "s, fer servir les aigües superficials, mentre discorrin per les seves vies naturals, per beure, banyar-se i altres usos domèstics, així com per abeurar el bestiar. Aquests usos comuns s’han de dur a terme de manera que no es produeixi una alteració de la qualitat i del cabal de les aigües. Quan e",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 64
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 64,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 494,
+          "label": "Guia d'estudi · pàgina 494",
+          "heading": "Tema 17",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), quin és l'organisme responsable de la classificació dels llacs, les llacunes i els embassaments d'acord amb les seves possibilitats per a la navegació i el bany?",
+      "options": [
+        "L'Agència Catalana de l'Aigua, exclusivament.",
+        "El departament competent en matèria de medi ambient.",
+        "Les entitats locals amb competència en aigües.",
+        "Els organismes de la conca corresponent."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 60
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 60,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 495,
+          "label": "Guia d'estudi · pàgina 495",
+          "heading": "Tema 17",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Reial decret 849/1986, pel qual s'aprova el Reglament del domini públic hidràulic, quin tipus d'infracció constitueix l'incompliment de les condicions imposades a les concessions i autoritzacions administratives quan no donen lloc a caducitat o revocació?",
+      "options": [
+        "Una infracció administrativa menys greu.",
+        "Una infracció administrativa greu.",
+        "Una infracció administrativa lleu.",
+        "Una infracció administrativa molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 68
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 68,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 502,
+          "label": "Guia d'estudi · pàgina 502",
+          "heading": "Tema 17",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

@@ -109,6 +109,206 @@
         "label": "Temari específic · Tema 6 · 6.4 Infraccions",
         "anchor": "ies d’exemplars d’espècies de la fauna salvatge autòctona i de la no autòctona declarades altament protegides o en perill d’extinció per tractats i convenis internacionals vigents a l’Estat espanyol. j) Practicar la caça, la captura en viu, la venda, la tinença, el tràfic, el co"
       }
+    },
+    {
+      "question": "Quines d’aquestes zones humides de Catalunya estan inscrites al Conveni RAMSAR, relatiu a les zones humides d’importància internacional especialment com a hàbitat d’aus aquàtiques?",
+      "options": [
+        "El Pantà d’Utxesa i els Aiguamolls de l’Empordà.",
+        "El Delta del Llobregat i el Delta de l’Ebre.",
+        "L’Estany d’Ivars i Vila-sana, i l’Estany de Montcortès.",
+        "Aigüestortes i Estany de Sant Maurici, i l’Estany de Banyoles."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 259,
+        "label": "Guia d'estudi · pàgina 259",
+        "anchor": "gnats i ratificats per l’Estat Espanyol En aquest marc normatiu hi trobem: — Conveni de Ramsar: 02 de febrer de 1971. Conveni relatiu als aiguamolls d’importància internacional especialment com a hàbitat d’ocells aquàtics. Aquest acord internacional en matèria de medi ambient se centra en la pro",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 61
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 61,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 259,
+          "label": "Guia d'estudi · pàgina 259",
+          "heading": "Tema 6",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Practicar la caça, la captura en viu, la venda, la tinença, el tràfic, el comerç i l'exhibició pública d'animals, i també de parts, d'ous o de cries d'exemplars d'espècies de la fauna autòctona i no autòctona declarades protegides per tractats i convenis internacionals vigents a l'Estat espanyol, és una infracció:",
+      "options": [
+        "Greu.",
+        "Lleu.",
+        "Molt greu.",
+        "Molt lleu."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 256,
+        "label": "Guia d'estudi · pàgina 256",
+        "anchor": "nimals són molt greus. i) Practicar la caça, la captura en viu, la venda, la tinença, el tràfic, el comerç i l’exhibició pública d’animals o dels ous i les cries d’exemplars d’espècies de la fauna salvatge autòctona i de la no autòctona declarades altament protegides o en perill d’extinció per tr",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 62
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 62,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 256,
+          "label": "Guia d'estudi · pàgina 256",
+          "heading": "Tema 6",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quant temps com a màxim es poden mantenir els animals de companyia a l'interior dels vehicles estacionats?",
+      "options": [
+        "2 hores.",
+        "3 hores.",
+        "4 hores.",
+        "Tota l’estona que calgui sempre que el vehicle estigui estacionat en una zona d'ombra, facilitant en tot moment la ventilació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 246,
+        "label": "Guia d'estudi · pàgina 246",
+        "anchor": "1.2.5. Manteniment en vehicles És prohibit mantenir els animals de companyia en vehicles estacionats més de 4 hores; en cap cas no poden ser el lloc que els albergui de forma permanent. Durant els mesos d’estiu, els vehicles que alberguin en el seu interior algun animal de companyia s’han d’esta",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 67
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 67,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 246,
+          "label": "Guia d'estudi · pàgina 246",
+          "heading": "Tema 6",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, és una infracció lleu:",
+      "options": [
+        "Fer donació d'un animal com a premi o recompensa.",
+        "Organitzar baralles de gossos.",
+        "Mantenir animals sense alimentació durant més de 3 dies.",
+        "No evitar la fugida d'animals d'espècies de fauna salvatge no autòctona."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 254,
+        "label": "Guia d'estudi · pàgina 254",
+        "anchor": "torització dels qui en tenen la potestat o la custòdia. d) Fer donació d’un animal com a premi o recompensa. e) Transportar animals incomplint els requisits establerts. f) No dur identificats els gats, els gossos i les fures i els altres animals que s’hagin d’identificar d’acord amb el reglament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 7
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 7,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 254,
+          "label": "Guia d'estudi · pàgina 254",
+          "heading": "Tema 6",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina de les prohibicions següents està recollida a l'article 5 del Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals?",
+      "options": [
+        "El trasllat d'animals, de qualsevol raça, sense morrió.",
+        "L'exhibició de manera ambulant d'animals com a reclam.",
+        "L'exhibició d'animals domèstics en esdeveniments esportius.",
+        "La utilització d'animals salvatges en correbous."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 254,
+        "label": "Guia d'estudi · pàgina 254",
+        "anchor": "protegida, llevat dels supòsits reglamentats. o) Fer exhibició ambulant d’animals com a reclam. p) Mantenir els animals en instal·lacions inadequades des del punt de vista del seu benestar, si no els comporta un risc greu per a la salut. q) No evitar la fugida d’animals. r) Maltractar animals,",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 11
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 11,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 254,
+          "label": "Guia d'estudi · pàgina 254",
+          "heading": "Tema 6",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

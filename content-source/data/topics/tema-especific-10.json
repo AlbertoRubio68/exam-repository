@@ -106,7 +106,25 @@
         "page": 345,
         "label": "Temari específic · Tema 10 · 10.1 Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives",
         "anchor": "’ambdues bandes de la via, com tampoc la de la massa forestal que confina a cada banda. — Zona de protecció: franja de terreny formada per una massa arbrada i/o arbustiva aclarida, que evita la continuïtat vertical i horitzontal entre els estrats arbustiu i arbori. El recobrim"
-      }
+      },
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 57
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 57,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 345,
+          "label": "Guia d'estudi · pàgina 345",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
     },
     {
       "id": 6,
@@ -149,6 +167,366 @@
         "label": "Temari específic · Tema 10 · 10.2 Regulació d’activitats amb risc d’incendis forestals: autoritzacions i comunicacions",
         "anchor": "s de seguretat i de protecció No es podran dur a terme durant el període comprès entre el 15 de març i el 15 d’octubre, excepte autorització excepcional de la direcció general competent en matèria de prevenció d’incendis forestals. Les restes vegetals no es podran deixar dins la zona de"
       }
+    },
+    {
+      "question": "Una unitat d’Agents Rurals inspecciona les mesures de prevenció d’incendis d’una crema de restes vegetals sense autorització, el 14 de juny, en un terme municipal declarat d’alt risc d’incendi. En quin d’aquests supòsits NO hi ha infracció, d’acord amb el Decret 64/1995, de 7 de març, pel qual s’estableixen mesures de prevenció d’incendis forestals?",
+      "options": [
+        "El foc es fa en terreny agrícola d’arrossars en producció, a 450 metres d’un canyissar i llacuna natural.",
+        "El foc es fa enmig d’una rompuda forestal no autoritzada, sense vegetació, a 600 metres d’un altre terreny forestal.",
+        "El foc es fa dintre d’un alzinar en terreny qualificat com a urbanitzable programat a 550 metres d’un terreny forestal.",
+        "El foc es fa dintre d’una via pecuària que travessa camps de cereal, a uns 520 metres d’un altre terreny forestal."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 353,
+        "label": "Guia d'estudi · pàgina 353",
+        "anchor": "ria d’agent del Cos d’Agents Rurals Temari Específic - Tema 10 10.2.5. Comunicacions de crema Totes les persones que tinguin previst fer foc en els terrenys forestals i a la franja de 500 metres que els envolta durant el període comprès entre el 16 d’octubre i el 14 de març ho hauran de comunica",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 76
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 76,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 353,
+          "label": "Guia d'estudi · pàgina 353",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat d’agents rurals inspecciona les mesures de prevenció d’incendis d’una urbanització amb continuïtat amb la trama urbana que es troba a 150 m de terreny forestal. Quina de les respostes següents és correcta d’acord amb la Llei 5/2003, de 22 d’abril, de mesures de prevenció dels incendis forestals en les urbanitzacions, els nuclis de població́, les edificacions i les instalꞏlacions situats en terrenys forestals?",
+      "options": [
+        "Correspon al municipi fer els treballs de la franja de protecció perimetral de 25 m al voltant de la urbanització, si no ho fan els subjectes obligats per la llei.",
+        "La comunitat de propietaris o entitat urbanística colꞏlaboradora ha de mantenir una franja de protecció perimetral de 25 m lliure de vegetació baixa i arbustiva, d’arbres i de restes vegetals o d’altres materials combustibles.",
+        "El propietari del terreny forestal de la franja de protecció perimetral de 25 m de la urbanització és el subjecte obligat a fer els treballs de la franja de protecció en cas que no pertanyin a la urbanització.",
+        "Aquesta urbanització no té obligació de mantenir una franja de protecció perimetral de 25 m d’amplada perquè té continuïtat amb la trama urbana."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 344,
+        "label": "Guia d'estudi · pàgina 344",
+        "anchor": "matèria de prevenció d’incendis forestals. 10.1.1.3. Obligacions • Franja de protecció perimetral: han de disposar d’almenys 25 metres d’amplada al voltant (com a mínim), lliure de vegetació seca i amb la massa arbòria aclarida. La franja exterior de protecció es mesura des del límit exterior d",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 77
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 77,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 344,
+          "label": "Guia d'estudi · pàgina 344",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El dia 15 de juny, un agricultor vol fer ús de maquinària embaladora al seu cultiu de blat de les 14 a les 17 hores. On ho ha de comunicar si aquell dia en aquesta zona està activat el Pla Alfa amb un Nivell 3?",
+      "options": [
+        "A l’ajuntament on es trobi situat el terreny.",
+        "Al Consell Comarcal.",
+        "A la Sala Central del Cos d'Agents Rurals.",
+        "A la Direcció General de Prevenció, Extinció d'incendis i Salvaments."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 354,
+        "label": "Guia d'estudi · pàgina 354",
+        "anchor": "rícoles en cultius herbacis de secà en què s’utilitzi maquinària de tipus recol·lectora, embaladora, picadora de palla o remolc agrícola acoblat al tractor, s’han d’adoptar les mesures següents: a) Disposar de mitjans d’extinció suficients per intentar controlar el possible conat d’incendi que e",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 1
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 1,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 354,
+          "label": "Guia d'estudi · pàgina 354",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la regulació d’infraestructures relacionades amb la prevenció d'incendis forestals, la franja de protecció perimetral a les urbanitzacions:",
+      "options": [
+        "Ha de disposar d’almenys 25 metres d’amplada al voltant (com a mínim), lliure de vegetació seca i lliure de massa arbòria.",
+        "Ha de disposar d’almenys 30 metres d’amplada al voltant (com a mínim), amb la massa arbòria aclarida.",
+        "Ha de disposar d’almenys 25 metres d’amplada al voltant (com a mínim), lliure de vegetació seca i amb la massa arbòria aclarida.",
+        "Ha de disposar d’almenys 30 metres d’amplada al voltant (com a mínim), lliure de vegetació i amb la massa arbòria aclarida."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 344,
+        "label": "Guia d'estudi · pàgina 344",
+        "anchor": "matèria de prevenció d’incendis forestals. 10.1.1.3. Obligacions • Franja de protecció perimetral: han de disposar d’almenys 25 metres d’amplada al voltant (com a mínim), lliure de vegetació seca i amb la massa arbòria aclarida. La franja exterior de protecció es mesura des del límit exterior d",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 56
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 56,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 344,
+          "label": "Guia d'estudi · pàgina 344",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, les capçades dels aprofitaments forestals:",
+      "options": [
+        "S'han de deixar dins d'una franja de 10 metres d'amplada a banda i banda dels camins.",
+        "S'hauran de retirar obligatòriament.",
+        "S'hauran de retirar i les que no siguin retirades, s'hauran de trossejar o triturar i ser esteses a ran del sòl.",
+        "Durant el període d'alt risc d'incendi s'han d'eliminar completament de la franja de 50 metres d'amplada a banda i banda dels camins."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 7"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 14
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 14,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 350,
+          "label": "Guia d'estudi · pàgina 350",
+          "heading": "Tema 10",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina amplada mínima té la zona de protecció en autovies?",
+      "options": [
+        "3 metres.",
+        "2 metres.",
+        "1 metre.",
+        "5 metres."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 345,
+        "label": "Guia d'estudi · pàgina 345",
+        "anchor": "ada any, a les àrees d’influència o franja de 500 metres que envolta les carreteres, les autovies i les autopistes de Catalunya, sigui quina sigui la seva titularitat, que transcorrin per terrenys que són forestals segons l’article 2 de la Llei 6/1988, de 30 de març, forestal de Catalunya, inclos",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 21
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 21,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 345,
+          "label": "Guia d'estudi · pàgina 345",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la normativa de Protecció Civil de Catalunya, quin organisme aprova el Pla d'autoprotecció contra incendis forestals?",
+      "options": [
+        "Les comunitat de propietaris de les urbanitzacions.",
+        "La Direcció General de Prevenció, Extinció d'Incendis i Salvaments.",
+        "El ple municipal de l'ajuntament i l'homologa la Comissió de Protecció Civil de Catalunya.",
+        "El Departament d'Agricultura, Ramaderia, Pesca i Alimentació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 345,
+        "label": "Guia d'estudi · pàgina 345",
+        "anchor": "resentin plans o projectes de noves urbanitzacions han d’incorporar al projecte el pla d’autoprotecció contra incendis corresponent, la previsió de xarxa d’hidrants i els estatuts reguladors de l’òrgan de gestió o de la junta, que, independentment del sistema d’actuació urbanística, han d’establi",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 38
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 38,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 345,
+          "label": "Guia d'estudi · pàgina 345",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, tots els abocadors han de tenir una zona de seguretat de:",
+      "options": [
+        "20 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres.",
+        "5 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 15 metres.",
+        "15 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 10 metres.",
+        "10 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 45
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 45,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 350,
+          "label": "Guia d'estudi · pàgina 350",
+          "heading": "Tema 10",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la definició de corredor en línies elèctriques segons el Decret 268/1996, pel qual s'estableixen mesures de tallada periòdica i selectiva de vegetació en la zona d'influència de les línies aèries de conducció elèctrica per a la prevenció d'incendis forestals i la seguretat de les instal·lacions?",
+      "options": [
+        "El camí per al pas de vehicles que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "La franja de 2 metres al voltant dels suports d'alta tensió.",
+        "El camí per al pas de persones que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "La zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels conductors més externs de la línia en la posició de gàlib horitzontal més desfavorable."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 57 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 348,
+        "label": "Guia d'estudi · pàgina 348",
+        "anchor": "diferents fases i el neutre d’un circuit, recoberts amb una funda protectora aïllant. — Traça: línia trencada que uneix els punts mitjans de les bases dels suports d’una línia. — Corredor: zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels cond",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 16,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 57
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 57,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 348,
+          "label": "Guia d'estudi · pàgina 348",
+          "heading": "Tema 10",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }
