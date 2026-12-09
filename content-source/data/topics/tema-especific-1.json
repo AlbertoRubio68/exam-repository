@@ -143,7 +143,7 @@
       "studyReference": {
         "page": 120,
         "label": "Guia d'estudi · pàgina 120",
-        "anchor": "ngui, i desobeir o incomplir les legítimes ordres o instruccions donades per aquests. d) Denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiter",
+        "anchor": "depengui, i desobeir o incomplir les legítimes ordres o instruccions donades per aquests. d) Denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiterada",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -183,8 +183,7 @@
       "studyReference": {
         "page": 118,
         "label": "Guia d'estudi · pàgina 118",
-        "anchor": "ccès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 1 Per a la provisió per concurs específic de mèrits i capacitats dels llocs de coordinador/a nacional de les àrees d’especialització, coordinador/a regional de les àrees d’especialització i cap d’àrea bàsica, a més de la categoria exigida com a requisit a la relació de llocs de treball, cal tenir una antiguitat de dos anys",
-        "needsReview": true,
+        "anchor": "accès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 1 Per a la provisió per concurs específic de mèrits i capacitats dels llocs de coordinador/a nacional de les àrees d’especialització, coordinador/a regional de les àrees d’especialització i cap d’àrea bàsica, a més de la categoria exigida com a requisit a la relació de llocs de treball, cal tenir una antiguitat de dos anys",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -224,7 +223,7 @@
       "studyReference": {
         "page": 96,
         "label": "Guia d'estudi · pàgina 96",
-        "anchor": "raestructures i de TIC, la gestió de la despesa centralitzada i la gestió dels programes pressupostaris de la Direcció General. c) Dirigir i supervisar la gestió del programa pressupostari de la Direcció General, tramitant els documents de gestió econòmica ordinària i els expedients de despesa, e",
+        "anchor": "infraestructures i de TIC, la gestió de la despesa centralitzada i la gestió dels programes pressupostaris de la Direcció General. c) Dirigir i supervisar la gestió del programa pressupostari de la Direcció General, tramitant els documents de gestió econòmica ordinària i els expedients de despesa, els",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -264,7 +263,7 @@
       "studyReference": {
         "page": 100,
         "label": "Guia d'estudi · pàgina 100",
-        "anchor": "porativa específica, té encomanades, entre altres funcions, les de vigilància, policia i custòdia dels béns jurídics de naturalesa forestal i la de policia judicial en sentit genèric, tal com estableix l’apartat 6 de l’article 283 de la Llei d’enjudiciament criminal, i que actua de manera auxilia",
+        "anchor": "corporativa específica, té encomanades, entre altres funcions, les de vigilància, policia i custòdia dels béns jurídics de naturalesa forestal i la de policia judicial en sentit genèric, tal com estableix l’apartat 6 de l’article 283 de la Llei d’enjudiciament criminal, i que actua de manera auxiliar",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -302,10 +301,10 @@
         "label": "Qüestionari Model A · pregunta 71 · pàgina 20"
       },
       "studyReference": {
-        "page": 128,
-        "label": "Guia d'estudi · pàgina 128",
-        "anchor": "erial d’incendis forestals: peça de roba rectangular de drap verd emmarcat amb un viu de color blanc i a l’interior la figura d’una flama: b) Àmbit material de fauna caça i pesca: peça de roba rectangular de drap verd emmarcat amb un viu de color blanc i a l’interior la figura d’un cap d’isard:",
-        "status": "verified"
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Ambigüedad: la página declarada conserva dos ocurrencias compatibles; no se publica un anchor inequívoco."
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
       "id": 10,
@@ -324,7 +323,7 @@
           "page": 128,
           "label": "Guia d'estudi · pàgina 128",
           "heading": "Tema 1",
-          "status": "verified"
+          "status": "unmapped"
         }
       ]
     },
@@ -344,7 +343,7 @@
       "studyReference": {
         "page": 104,
         "label": "Guia d'estudi · pàgina 104",
-        "anchor": "provocar, i l’execució de les accions adients per a la seva prevenció. d) La captura, el trasllat i l’alliberament de la fauna silvestre i la protegida. e) La col·laboració en la conservació i el manteniment de punts d’alimentació (canyets) per a la fauna salvatge, i també els de reproducció i cr",
+        "anchor": "provocar, i l’execució de les accions adients per a la seva prevenció. d) La captura, el trasllat i l’alliberament de la fauna silvestre i la protegida. e) La col·laboració en la conservació i el manteniment de punts d’alimentació (canyets) per a la fauna salvatge, i també els de reproducció i cria",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -504,7 +503,7 @@
       "studyReference": {
         "page": 103,
         "label": "Guia d'estudi · pàgina 103",
-        "anchor": "ls aspectes relacionats amb el medi natural siguin gestionats correctament. Funcions de divulgació i educació ambiental El Cos d’Agents Rurals ha de contribuir a l’aplicació de la normativa ambiental, mitjançant actuacions d’assessorament i conscienciació ciutadana, ha d’impulsar conductes respe",
+        "anchor": "els aspectes relacionats amb el medi natural siguin gestionats correctament. Funcions de divulgació i educació ambiental El Cos d’Agents Rurals ha de contribuir a l’aplicació de la normativa ambiental, mitjançant actuacions d’assessorament i conscienciació ciutadana, ha d’impulsar conductes respectuoses",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -544,7 +543,7 @@
       "studyReference": {
         "page": 122,
         "label": "Guia d'estudi · pàgina 122",
-        "anchor": "d’Agents Rurals aprovades a partir de l’1 de gener de 2022 poden determinar el nombre de places reservades per a dones per complir l’objectiu d’equilibrar la presència de dones i homes en les diferents categories. El nombre de places reservades per a dones ha d’ésser proporcional als objectius pe",
+        "anchor": "d’Agents Rurals aprovades a partir de l’1 de gener de 2022 poden determinar el nombre de places reservades per a dones per complir l’objectiu d’equilibrar la presència de dones i homes en les diferents categories. El nombre de places reservades per a dones ha d’ésser proporcional als objectius perseguits",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -664,7 +663,7 @@
       "studyReference": {
         "page": 121,
         "label": "Guia d'estudi · pàgina 121",
-        "anchor": ", especialment les disposicions sobre els drets fonamentals i les llibertats públiques. Faltes greus Són faltes greus, a més de les tipificades per la legislació general de Catalunya en matèria de funció pública, les següents: a) Incórrer en actes i conductes que atemptin contra la dignitat del",
+        "anchor": "jurídic, especialment les disposicions sobre els drets fonamentals i les llibertats públiques. Faltes greus Són faltes greus, a més de les tipificades per la legislació general de Catalunya en matèria de funció pública, les següents: a) Incórrer en actes i conductes que atemptin contra la dignitat dels",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",

@@ -9,7 +9,8 @@ node scripts/topic-bank-update.mjs --apply
 ```
 
 El modo predeterminado es `dry-run`; `--apply` es la única opción que escribe.
-El script solo lee y escribe `content-source` y no contacta Supabase. Nunca genera
+El script solo lee y escribe `content-source` y no contacta Supabase. La fuente
+versionada y la importación remota son pasos separados y explícitos. Nunca genera
 ficheros en `exam-app/public`, assets o el bundle Angular.
 
 ## Criterio de clasificación
@@ -30,6 +31,13 @@ Cada pregunta añadida conserva `provenance` con `examId`/`questionId` y una o m
 `topicReferences` con documento, página, encabezado y estado de trazabilidad. La
 huella de enunciado, opciones, respuesta y anulación evita duplicados; las
 procedencias de duplicados se fusionan en la entrada conservada.
+
+Las referencias usan el mismo matcher reproducible: NFKC, whitespace y trim,
+con límites Unicode para letras, marcas y números. El informe de referencias se
+recalcula contra el PDF antes de controlar el resultado derivado; el caso ambiguo
+permanece `unmapped` con su motivo explícito. La corrección actual conserva 25
+temas y 319 preguntas sin cambiar enunciados, opciones, respuestas, anulaciones,
+IDs, orden, provenance ni clasificación.
 
 El informe reproducible queda en
 `content-source/references/topic-bank-update-report.json` e incluye totales

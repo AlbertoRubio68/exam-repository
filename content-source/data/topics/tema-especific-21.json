@@ -144,7 +144,7 @@
       "studyReference": {
         "page": 602,
         "label": "Guia d'estudi · pàgina 602",
-        "anchor": "ogràfic: inclinació del terreny respecte a un pla horitzontal. P = h/d*100 — h = diferència entre cotes (altura). — d = distància real (distància). 21.4.6.6. Aspectes hidrològics en els mapes topogràfics • Divisòria d’aigües: línia d’intersecció entre dues vessants que separa l’escolament de les aigües meteorològiques i que, topogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • I",
+        "anchor": "topogràfic: inclinació del terreny respecte a un pla horitzontal. P = h/d*100 — h = diferència entre cotes (altura). — d = distància real (distància). 21.4.6.6. Aspectes hidrològics en els mapes topogràfics • Divisòria d’aigües: línia d’intersecció entre dues vessants que separa l’escolament de les aigües meteorològiques i que, topogràficament, coincideix amb una carena. (Línia que uneix els punts de màxima altura.) • Interfluvi",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -184,8 +184,7 @@
       "studyReference": {
         "page": 589,
         "label": "Guia d'estudi · pàgina 589",
-        "anchor": "xial del Prepirineu. El Pirineu axial és el sector més elevat de la serralada i es caracteritza per cims afilats, carenes desiguals, valls fondes i estanys d’origen glacial. Les altures van disminuint d’oest a est. El sector occidental és el més compacte i ocupa la Vall d’Aran i el Pallars. La pica d’Estats és, amb 3.143 m, el cim més alt de Catalunya i, juntament amb el pic Verdaguer (3.129 m), l",
-        "needsReview": true,
+        "anchor": "axial del Prepirineu. El Pirineu axial és el sector més elevat de la serralada i es caracteritza per cims afilats, carenes desiguals, valls fondes i estanys d’origen glacial. Les altures van disminuint d’oest a est. El sector occidental és el més compacte i ocupa la Vall d’Aran i el Pallars. La pica d’Estats és, amb 3.143 m, el cim més alt de Catalunya i, juntament amb el pic Verdaguer (3.129 m), la",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -265,7 +264,7 @@
       "studyReference": {
         "page": 603,
         "label": "Guia d'estudi · pàgina 603",
-        "anchor": "erpretar. Els elements de diferenciació principals són els colors i els símbols. • Mapa analític: processa informació. Més fàcil d’interpretar. Senzillesa i tècnica i claredat d’exposició. • Mapa sintètic: expressa allò més essencial de la informació. Posa de manifest les tendències generals.",
+        "anchor": "interpretar. Els elements de diferenciació principals són els colors i els símbols. • Mapa analític: processa informació. Més fàcil d’interpretar. Senzillesa i tècnica i claredat d’exposició. • Mapa sintètic: expressa allò més essencial de la informació. Posa de manifest les tendències generals.",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -305,7 +304,7 @@
       "studyReference": {
         "page": 598,
         "label": "Guia d'estudi · pàgina 598",
-        "anchor": "muntanya) S’han de tenir en compte vents més irregulars o estacionals com són el vent de marinada i les brises de muntanya o el fogony. La marinada o brisa marina és un vent diürn que bufa de mar cap a terra, i que sol durar des que acaba el terral (cap a mig matí) fins que es fa fosc. És freqüen",
+        "anchor": "muntanya) S’han de tenir en compte vents més irregulars o estacionals com són el vent de marinada i les brises de muntanya o el fogony. La marinada o brisa marina és un vent diürn que bufa de mar cap a terra, i que sol durar des que acaba el terral (cap a mig matí) fins que es fa fosc. És freqüent",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -385,7 +384,7 @@
       "studyReference": {
         "page": 603,
         "label": "Guia d'estudi · pàgina 603",
-        "anchor": "n la posició d’un altre punt homòleg sobre una superfície plana. La projecció universal transversa de Mercator (UTM) és un sistema de projecció molt utilitzat, que conserva els angles (tall paral·lels/meridians). S’hi fa una projecció cilíndrica amb l’eix paral·lel a l’equador. Té poca deformaci",
+        "anchor": "determinen la posició d’un altre punt homòleg sobre una superfície plana. La projecció universal transversa de Mercator (UTM) és un sistema de projecció molt utilitzat, que conserva els angles (tall paral·lels/meridians). S’hi fa una projecció cilíndrica amb l’eix paral·lel a l’equador. Té poca deformació",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
@@ -425,7 +424,7 @@
       "studyReference": {
         "page": 590,
         "label": "Guia d'estudi · pàgina 590",
-        "anchor": "travessen pertanyen al vessant mediterrani. Aquesta afirmació, però, té una excepció: la Garona, que neix a la Vall d’Aran, i que acaba desguassant al vessant atlàntic. La xarxa hidrogràfica catalana és integrada per dues conques hidrogràfiques importants, la de l’Ebre (gestionada per la Confede",
+        "anchor": "travessen pertanyen al vessant mediterrani. Aquesta afirmació, però, té una excepció: la Garona, que neix a la Vall d’Aran, i que acaba desguassant al vessant atlàntic. La xarxa hidrogràfica catalana és integrada per dues conques hidrogràfiques importants, la de l’Ebre (gestionada per la Confederació",
         "status": "verified"
       },
       "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
