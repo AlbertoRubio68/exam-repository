@@ -14,6 +14,10 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_SOURCE_ROOT = join(ROOT, "content-source");
 const MIN_MATCH_LENGTH = 24;
 
+export function resolveStudyReferenceSource(environment = process.env) {
+  return environment.STUDY_REFERENCE_SOURCE_ROOT || DEFAULT_SOURCE_ROOT;
+}
+
 async function readJson(path) {
   return JSON.parse(await readFile(path, "utf8"));
 }
@@ -121,8 +125,9 @@ if (
     process.exitCode = 1;
   } else {
     try {
-      await verifyBundle({ bundleRoot });
-      const studyReferences = await verifyStudyReferences();
+      const sourceRoot = resolveStudyReferenceSource();
+      await verifyBundle({ bundleRoot, sourceRoot });
+      const studyReferences = await verifyStudyReferences({ sourceRoot });
       console.log(
         `OK: ${studyReferences.summary.verified} referencias verificadas y ${studyReferences.summary.unmapped} bloqueadas`,
       );

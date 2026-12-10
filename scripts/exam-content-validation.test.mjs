@@ -160,7 +160,7 @@ describe("exam content validation", () => {
     assert.equal(
       exams.flatMap((current) => current.questions)
         .filter((question) => question.studyReference?.needsReview === true).length,
-      6,
+      0,
     );
     assert.deepEqual(
       exams.map((current) => current.pdfUrl),

@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { afterEach, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { verifyBundle } from "./verify-private-content.mjs";
+import { verifyBundle, resolveStudyReferenceSource } from "./verify-private-content.mjs";
 
 const temporaryDirectories = [];
 
@@ -52,6 +52,14 @@ afterEach(async () => {
 });
 
 describe("verify-private-content", () => {
+  it("permite seleccionar una fuente privada local sin cambiar el valor predeterminado", () => {
+    assert.equal(
+      resolveStudyReferenceSource({ STUDY_REFERENCE_SOURCE_ROOT: "/private/source" }),
+      "/private/source",
+    );
+    assert.equal(resolveStudyReferenceSource({}), resolveStudyReferenceSource());
+  });
+
   it("acepta un bundle que no contiene preguntas ni respuestas completas", async () => {
     const fixture = await fixtureBundle('const app = "contenido remoto";');
 

@@ -3,8 +3,9 @@
  * Comprueba cada referencia de guía contra el texto real de la guía PDF.
  *
  * PDF.js entrega fragmentos independientes para cada caja de texto. Se unen con
- * espacios antes de normalizar whitespace; así la comprobación conserva el orden
- * y el contenido literal, pero tolera saltos de línea físicos del PDF.
+ * espacios antes de aplicar NFKC, whitespace, trim y límites Unicode; así la
+ * comprobación conserva el orden y el contenido literal, pero tolera saltos de
+ * línea físicos del PDF sin aceptar prefijos de otras palabras.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
@@ -45,7 +46,7 @@ function assertCondition(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-/** Normaliza únicamente whitespace; no hace inferencias ni cambia caracteres. */
+/** Normaliza NFKC y whitespace; no hace inferencias ni cambia el contenido. */
 export function normalizePdfText(value) {
   return String(value ?? "").normalize("NFKC").replace(/\s+/gu, " ").trim();
 }
@@ -54,7 +55,15 @@ export function normalizePdfText(value) {
 export function assessStudyReference(reference, pageText) {
   if (!reference || typeof reference.anchor !== "string") return false;
   const anchor = normalizePdfText(reference.anchor);
-  return anchor.length > 0 && normalizePdfText(pageText).includes(anchor);
+  const page = normalizePdfText(pageText);
+  if (anchor.length === 0 || page.length === 0) return false;
+
+  const escapedAnchor = anchor.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+  const tokenCharacter = "[\\p{L}\\p{M}\\p{N}]";
+  return new RegExp(
+    `(?<!${tokenCharacter})${escapedAnchor}(?!${tokenCharacter})`,
+    "u",
+  ).test(page);
 }
 
 function isUnmapped(reference) {

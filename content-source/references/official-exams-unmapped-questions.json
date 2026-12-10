@@ -589,6 +589,12 @@
       "questionId": 78,
       "page": 547,
       "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+    },
+    {
+      "examId": "agents-rurals-01-20-model-a",
+      "questionId": 71,
+      "page": 128,
+      "reason": "Ambigüedad: la página declarada conserva dos ocurrencias compatibles; no se publica un anchor inequívoco."
     }
   ]
 }

@@ -17,6 +17,21 @@ describe("study reference PDF validation", () => {
     assert.equal(assessStudyReference(reference, "literal elsewhere"), false);
   });
 
+  it("requires Unicode token boundaries around a normalized literal anchor", () => {
+    assert.equal(assessStudyReference({ anchor: "Tema 1" }, "Tema 10"), false);
+    assert.equal(assessStudyReference({ anchor: "bosc" }, "sotabosc"), false);
+    assert.equal(
+      assessStudyReference(
+        { anchor: "Tema 1. Qüestió d’àmbit" },
+        "Capçalera\nTema 1.   Qüestió d’àmbit, apartat següent",
+      ),
+      true,
+    );
+    assert.equal(assessStudyReference({ anchor: "Tema 1" }, "Capçalera: Tema 1, final"), true);
+    assert.equal(assessStudyReference({ anchor: "   " }, "Tema 1"), false);
+    assert.equal(assessStudyReference({ anchor: "absent" }, "Tema 1"), false);
+  });
+
   it("reports every reference and separates missing anchors from published mappings", () => {
     const report = buildStudyReferenceReport({
       pageTexts: new Map([
@@ -63,9 +78,9 @@ describe("study reference PDF validation", () => {
     assert.deepEqual(report.errors, []);
   });
 
-  it("valida el informe comprometido sin reabrir PDFs", async () => {
+  it("valida el informe comprometido corregido sin reabrir PDFs", async () => {
     const report = await verifyStudyReferenceReport();
-    assert.deepEqual(report.summary, { total: 240, verified: 142, unmapped: 98 });
+    assert.deepEqual(report.summary, { total: 240, verified: 141, unmapped: 99 });
   });
 
   it("fails published verified data when its anchor is absent", () => {
@@ -78,5 +93,27 @@ describe("study reference PDF validation", () => {
 
     assert.equal(report.summary.unmapped, 1);
     assert.match(report.errors[0], /exam-1#1.*anchor/i);
+  });
+
+  it("keeps a prefix false positive blocked in the generated report", () => {
+    const report = buildStudyReferenceReport({
+      pageTexts: new Map([[10, "Tema 10 · contingut posterior"]]),
+      referencesByExam: new Map([["exam-1", [{ id: 1, page: 10, anchor: "Tema 1" }]]]),
+      examsById: new Map([[
+        "exam-1",
+        {
+          questions: [{
+            id: 1,
+            studyReference: { page: 10, label: "Guia", anchor: "Tema 1" },
+          }],
+        },
+      ]]),
+      unmapped: [],
+    });
+
+    assert.deepEqual(report.summary, { total: 1, verified: 0, unmapped: 1 });
+    assert.equal(report.entries[0].anchorPresent, false);
+    assert.equal(report.entries[0].status, "unmapped");
+    assert.match(report.errors[0], /anchor ausente/i);
   });
 });
