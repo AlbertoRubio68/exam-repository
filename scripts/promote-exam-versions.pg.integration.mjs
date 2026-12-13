@@ -21,7 +21,7 @@ const entry = (exam = 'a', predecessor = 1, target = 2, version = 'v2') => ({ ex
   expected_current_id: uuid(predecessor), id: uuid(target), version,
   content_path: `exams/${exam}/${version}-${checksum}.json`, pdf_path: null, checksum });
 const plan = (entries = [entry()], request = 100) => ({ request_id: uuid(request), entries });
-const call = (p, role = 'service_role') => `set role ${role}; select public.promote_exam_versions_v1('${JSON.stringify(p)}'::jsonb); reset role;`;
+const call = (p, role = 'service_role') => `set role ${role}; select public.promote_exam_versions_with_reset_v1('${JSON.stringify(p)}'::jsonb); reset role;`;
 function reset() {
   sql(`truncate public.exam_version_promotions_v1, public.exam_attempts, public.exam_versions, public.exam_catalog cascade;
     insert into public.exam_catalog(id,title,category) values ('a','synthetic','topic'),('b','synthetic','topic');
@@ -35,32 +35,55 @@ before(() => {
     create function auth.uid() returns uuid language sql as $$select null::uuid$$;`);
   sql(readFileSync('supabase/migrations/20261110000000_auth_schema.sql', 'utf8'));
   sql(readFileSync('supabase/migrations/20261211000000_exam_version_promotion_v1.sql', 'utf8'));
+  sql(readFileSync('supabase/migrations/20261213000000_exam_version_promotion_with_reset_v1.sql', 'utf8'));
 });
-test('success, exact retry, old UUID/metadata and attempt FK survive', () => {
+test('success resets all attempts only for promoted exam and retry preserves later activity', () => {
   reset();
-  sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid');
-    insert into public.exam_attempts(user_id,exam_id,exam_version_id,status) values ('${uuid(50)}','a','${uuid(1)}','in_progress');`);
+  sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+    ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress'),
+    ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','submitted'),
+    ('${uuid(62)}','${uuid(50)}','b','${uuid(11)}','in_progress');
+    insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
+    ('${uuid(60)}','q1',1,true),('${uuid(61)}','q1',2,false),('${uuid(62)}','q1',1,true);`);
   const before = sql(`select to_jsonb(v)-'is_current' from public.exam_versions v where id='${uuid(1)}'`);
-  sql(call(plan())); sql(call(plan()));
+  sql(call(plan()));
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(2));
   assert.equal(sql(`select to_jsonb(v)-'is_current' from public.exam_versions v where id='${uuid(1)}'`), before);
-  assert.equal(sql('select exam_version_id from public.exam_attempts'), uuid(1));
+  assert.equal(sql(`select count(*) from public.exam_attempts where exam_id='a'`), '0');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers`), '1');
+  assert.equal(sql(`select count(*) from public.exam_attempts where exam_id='b'`), '1');
+  assert.equal(sql(`select count(*) from public.profiles where id in ('${uuid(50)}','${uuid(51)}')`), '2');
+  // A fresh run created after success must survive exact request replay.
+  sql(`insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values ('${uuid(63)}','${uuid(50)}','a','${uuid(2)}','in_progress')`);
+  sql(call(plan()));
+  assert.equal(sql(`select count(*) from public.exam_attempts where id='${uuid(63)}'`), '1');
 });
 test('rollback after deactivation: trigger fails activation and restores pointer/receipt', () => {
   reset();
+  sql(`insert into auth.users values ('${uuid(70)}','rollback@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+    ('${uuid(71)}','${uuid(70)}','a','${uuid(1)}','in_progress');
+    insert into public.exam_attempt_answers(attempt_id,question_id,selected_option) values ('${uuid(71)}','q1',1);`);
   sql(`create function public.test_fail() returns trigger language plpgsql as $$begin
     if new.is_current and new.version='v2' then raise exception 'injected activation failure'; end if; return new; end$$;
     create trigger test_fail before insert on public.exam_versions for each row execute function public.test_fail();`);
   sql(call(plan()), false);
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(1));
   assert.equal(sql('select count(*) from public.exam_version_promotions_v1'), '0');
+  assert.equal(sql(`select count(*) from public.exam_attempts where id='${uuid(71)}'`), '1');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers where attempt_id='${uuid(71)}'`), '1');
   sql('drop trigger test_fail on public.exam_versions; drop function public.test_fail()');
 });
 test('successful reversed batch commits one successor per exam', () => {
   reset();
+  sql(`insert into auth.users values ('${uuid(80)}','batch@example.invalid');
+    insert into public.exam_attempts(user_id,exam_id,exam_version_id,status) values
+    ('${uuid(80)}','a','${uuid(1)}','in_progress'),('${uuid(80)}','b','${uuid(11)}','submitted');`);
   sql(call(plan([entry('b',11,12),entry()])));
   assert.equal(sql(`select string_agg(id::text,',' order by exam_id) from public.exam_versions where is_current`),`${uuid(2)},${uuid(12)}`);
   assert.equal(sql('select count(*) from public.exam_versions'),'4');
+  assert.equal(sql('select count(*) from public.exam_attempts'),'0');
 });
 test('batch partial failure rolls back all exams', () => {
   reset(); sql(call(plan([entry(), entry('b', 99, 12)])), false);
@@ -77,6 +100,16 @@ test('stale CAS, collision, divergent retry and retry after successor fail close
   sql(call(plan([entry('a',2,3,'v3')],101)));
   sql(call(plan()), false);
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(3));
+});
+test('same checksum is rejected without resetting learner activity', () => {
+  reset();
+  sql(`update public.exam_versions set checksum='${checksum}' where id='${uuid(1)}';
+    insert into auth.users values ('${uuid(90)}','samehash@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+    ('${uuid(91)}','${uuid(90)}','a','${uuid(1)}','in_progress');`);
+  sql(call(plan(), 'service_role'), false);
+  assert.equal(sql(`select count(*) from public.exam_attempts where id='${uuid(91)}'`), '1');
+  assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(1));
 });
 test('invalid empty/duplicate/malformed identities, paths, checksum and missing current', () => {
   reset();
@@ -95,11 +128,11 @@ test('anon/authenticated denied RPC/receipt; service_role allowed; invoker/searc
     sql(`set role ${role}; select * from public.exam_version_promotions_v1`, false);
   }
   sql(call(plan()));
-  assert.equal(sql(`select prosecdef from pg_proc where oid='public.promote_exam_versions_v1(jsonb)'::regprocedure`),'f');
-  assert.equal(sql(`select proconfig @> array['search_path=pg_catalog'] from pg_proc where oid='public.promote_exam_versions_v1(jsonb)'::regprocedure`),'t');
-  assert.equal(sql(`select count(*) from pg_proc p, lateral aclexplode(p.proacl) a where p.oid='public.promote_exam_versions_v1(jsonb)'::regprocedure and a.grantee=0 and a.privilege_type='EXECUTE'`),'0');
-  assert.equal(sql(`select has_function_privilege('anon','public.promote_exam_versions_v1(jsonb)','execute')`),'f');
-  assert.equal(sql(`select has_function_privilege('authenticated','public.promote_exam_versions_v1(jsonb)','execute')`),'f');
+  assert.equal(sql(`select prosecdef from pg_proc where oid='public.promote_exam_versions_with_reset_v1(jsonb)'::regprocedure`),'f');
+  assert.equal(sql(`select proconfig @> array['search_path=pg_catalog'] from pg_proc where oid='public.promote_exam_versions_with_reset_v1(jsonb)'::regprocedure`),'t');
+  assert.equal(sql(`select count(*) from pg_proc p, lateral aclexplode(p.proacl) a where p.oid='public.promote_exam_versions_with_reset_v1(jsonb)'::regprocedure and a.grantee=0 and a.privilege_type='EXECUTE'`),'0');
+  assert.equal(sql(`select has_function_privilege('anon','public.promote_exam_versions_with_reset_v1(jsonb)','execute')`),'f');
+  assert.equal(sql(`select has_function_privilege('authenticated','public.promote_exam_versions_with_reset_v1(jsonb)','execute')`),'f');
 });
 test('partial unique index rejects multiple current; existing identical noncurrent target is not reactivated', () => {
   reset();

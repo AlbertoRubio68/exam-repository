@@ -1,3 +1,23 @@
+# Private version promotion — PREPARED, NOT APPLIED
+
+## Reset-aware migration (additive)
+
+`20261213000000_exam_version_promotion_with_reset_v1.sql` adds
+`public.promote_exam_versions_with_reset_v1(p_payload jsonb)` while leaving the
+previous `promote_exam_versions_v1` migration/function intact. This is the runner's
+RPC. It reuses the existing idempotency receipt ledger, CAS, ordered parent locks,
+READ COMMITTED requirement and service-role-only SECURITY INVOKER contract.
+
+Only after a new target passes validation, receipt/replay handling, current-row
+CAS and immutable-collision checks, the function deletes `exam_attempts` for the
+promoted `exam_id`. Answers are removed through the existing attempt FK cascade.
+This includes in-progress and submitted attempts for all learners; it does not
+modify profiles/Auth, entitlements, Stripe data, catalog, historical versions,
+PDFs, or attempts belonging to other exams. The deletion, pointer change, version
+insert and receipt result are one transaction. Failure rolls all of them back.
+Exact replay skips reset, so subsequent learner activity is preserved. PostgreSQL
+integration cases are prepared, but engine execution remains required evidence.
+
 # Private version promotion v1 — PREPARED, NOT APPLIED
 
 Candidate based on `9127148e6be402d2559139f450b24133edb36c0e`.

@@ -44,7 +44,7 @@ export function createTransport({ url, key, fetchImpl = fetch }) {
       return Buffer.from(await (await send(`/storage/v1/object/exam-content/${path}`)).arrayBuffer());
     },
     async rpc(payload) {
-      return (await send('/rest/v1/rpc/promote_exam_versions_v1', {method:'POST',
+      return (await send('/rest/v1/rpc/promote_exam_versions_with_reset_v1', {method:'POST',
         headers:{'Content-Type':'application/json'},body:JSON.stringify({p_payload:payload})})).json();
     },
   };
@@ -79,12 +79,21 @@ export async function promote(plan, { apply = false, transport } = {}) {
   const same = isDeepStrictEqual;
   async function reconcile(receipt) {
     if (!receipt || !same(receipt.payload, payload)) throw Error('Ambiguous or divergent receipt: STOP');
-    for (const e of entries) {
+    if (!Array.isArray(receipt.result) || receipt.result.length !== entries.length) {
+      throw Error('Invalid receipt result: STOP');
+    }
+    for (const [index, e] of entries.entries()) {
+      const applied = receipt.result[index];
+      if (applied?.exam_id !== e.exam_id || ![e.id,e.expected_current_id].includes(applied.id)) {
+        throw Error('Invalid receipt result: STOP');
+      }
       const current = await transport.current(e.exam_id);
-      if (current.length !== 1 || ['id','exam_id','version','content_path','checksum','pdf_path'].some(
+      const fields = applied.id === e.id
+        ? ['exam_id','version','content_path','checksum','pdf_path'] : ['exam_id','checksum','pdf_path'];
+      if (current.length !== 1 || current[0].id !== applied.id || fields.some(
         key => current[0][key] !== e[key])) throw Error('Superseded or drifted: STOP');
     }
-    return { status: 'committed', request_id: payload.request_id };
+    return { status: 'committed', request_id: payload.request_id, entries: receipt.result };
   }
   const previous = await transport.receipt(payload.request_id);
   if (previous) return reconcile(previous);

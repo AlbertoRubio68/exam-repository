@@ -12,6 +12,7 @@ const uuid = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const entry = () => ({ exam_id: 'sample', expected_current_id: uuid(1), id: uuid(2), version: 'v2',
   content_path: `exams/sample/v2-${checksum}.json`, checksum, pdf_path: null, bytes });
 const plan = () => ({ request_id: uuid(3), entries: [entry()] });
+const changed = [{ exam_id: 'sample', id: uuid(2) }];
 
 function fakeTransport(overrides = {}) {
   const calls = [];
@@ -21,7 +22,7 @@ function fakeTransport(overrides = {}) {
     async receipt() { calls.push('receipt'); return committed; },
     async upload() { calls.push('upload'); },
     async download() { calls.push('download'); return bytes; },
-    async rpc(payload) { calls.push('rpc'); committed = { payload }; return []; },
+    async rpc(payload) { calls.push('rpc'); committed = { payload, result: changed }; return changed; },
     ...overrides,
   };
 }
@@ -31,6 +32,17 @@ test('apply checks current then immutable upload/read hash then CAS RPC', async 
   const result = await promote(plan(), { apply: true, transport });
   assert.equal(result.status, 'committed');
   assert.deepEqual(transport.calls, ['receipt', 'current', 'upload', 'download', 'current', 'rpc', 'receipt', 'current']);
+});
+
+test('same-hash receipt reconciles predecessor without a second upload or RPC', async () => {
+  const payload = (await promote(plan())).payload;
+  const transport = fakeTransport({
+    receipt: async () => ({ payload, result: [{ exam_id: 'sample', id: uuid(1) }] }),
+    current: async () => [{ ...entry(), id: uuid(1), version: 'v1', content_path: 'exams/sample/v1.json' }],
+  });
+  assert.deepEqual(await promote(plan(), { apply: true, transport }),
+    { status: 'committed', request_id: uuid(3), entries: [{ exam_id: 'sample', id: uuid(1) }] });
+  assert.deepEqual(transport.calls, []);
 });
 
 test('rejects invalid entries before network', async () => {
@@ -74,7 +86,7 @@ test('divergent receipt stops before uploading', async () => {
 test('receipt JSON object key order is irrelevant; exact retry never uploads', async () => {
   const payload = (await promote(plan())).payload;
   const transport = fakeTransport({
-    receipt:async () => ({payload: JSON.parse(JSON.stringify(payload, Object.keys({entries:1,request_id:1,checksum:1,content_path:1,exam_id:1,expected_current_id:1,id:1,pdf_path:1,version:1})))}),
+    receipt:async () => ({result:changed, payload: JSON.parse(JSON.stringify(payload, Object.keys({entries:1,request_id:1,checksum:1,content_path:1,exam_id:1,expected_current_id:1,id:1,pdf_path:1,version:1})))}),
     current:async () => [{...entry(),is_current:true}],
   });
   assert.equal((await promote(plan(),{apply:true,transport})).status,'committed');
@@ -82,7 +94,7 @@ test('receipt JSON object key order is irrelevant; exact retry never uploads', a
 });
 test('superseded exact retry stops without reverting pointers', async () => {
   const payload = (await promote(plan())).payload;
-  const transport = fakeTransport({receipt:async () => ({payload}),current:async () => [{id:uuid(4)}]});
+  const transport = fakeTransport({receipt:async () => ({payload,result:changed}),current:async () => [{id:uuid(4)}]});
   await assert.rejects(promote(plan(),{apply:true,transport}), /Superseded/);
   assert.deepEqual(transport.calls,[]);
 });
@@ -105,7 +117,7 @@ test('HTTP transport uses create-only Storage, sanitized errors and bounded back
   assert.equal(calls[0].options.redirect,'error');
   assert.ok(calls[0].options.signal instanceof AbortSignal);
   await transport.current('sample'); await transport.receipt(uuid(3)); await transport.rpc((await promote(plan())).payload);
-  assert.match(calls[3].url,/\/rpc\/promote_exam_versions_v1$/);
+  assert.match(calls[3].url,/\/rpc\/promote_exam_versions_with_reset_v1$/);
   assert.equal(JSON.parse(calls[3].options.body).p_payload.request_id,uuid(3));
   const failed = createTransport({url:'https://synthetic.supabase.co',key:'synthetic-only',
     fetchImpl:async () => new Response('private response must not leak',{status:500})});
@@ -127,7 +139,7 @@ test('CLI default dry-run validates a local synthetic object without credentials
 
 test('reconciliation rejects metadata drift even when target UUID matches', async () => {
   const payload = (await promote(plan())).payload;
-  const transport = fakeTransport({receipt:async () => ({payload}),current:async () => [{...entry(),checksum:'b'.repeat(64)}]});
+  const transport = fakeTransport({receipt:async () => ({payload,result:changed}),current:async () => [{...entry(),checksum:'b'.repeat(64)}]});
   await assert.rejects(promote(plan(),{apply:true,transport}), /Superseded/);
 });
 
