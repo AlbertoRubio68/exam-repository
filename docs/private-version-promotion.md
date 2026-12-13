@@ -1,0 +1,175 @@
+# Private version promotion v1 — PREPARED, NOT APPLIED
+
+Candidate based on `9127148e6be402d2559139f450b24133edb36c0e`.
+This document is a technical proposal/runbook, not operational approval. No hosted
+migration, RPC call, Storage upload, import, deployment, push or PR was performed
+in its preparation. The 69 legacy topic references are outside this change.
+
+## Boundary and API
+
+`20261211000000_exam_version_promotion_v1.sql` proposes
+`public.promote_exam_versions_v1(p_payload jsonb)` and a backend-only receipt
+ledger `public.exam_version_promotions_v1`. API v1 accepts exactly:
+
+```json
+{
+  "request_id": "00000000-0000-4000-8000-000000000100",
+  "entries": [{
+    "exam_id": "synthetic",
+    "expected_current_id": "00000000-0000-4000-8000-000000000001",
+    "id": "00000000-0000-4000-8000-000000000002",
+    "version": "v2",
+    "content_path": "exams/synthetic/v2-<64 lowercase hex characters>.json",
+    "checksum": "<64 lowercase hex characters>",
+    "pdf_path": null
+  }]
+}
+```
+
+The placeholders above are explanatory, deliberately not valid input. IDs and
+versions are bounded ASCII tokens. UUIDs and hashes must be canonical lowercase;
+all fields are required, unknown fields rejected, batches contain 1–100 distinct
+exams and target UUIDs. Paths are derived from exam/version/hash, not arbitrary
+URLs. `pdf_path` must equal the current row (including null); documents, catalog,
+prices, question authoring and guide replacement are unsupported. Unknown exams,
+missing current, stale UUID, reused target UUID/version/path and malformed input
+fail closed. The existing immediate partial unique index prevents multiple
+current rows; the function also requires exactly one current. This is an update
+API, not an initialization or historical-reactivation API.
+
+## Transaction, isolation and immutable history
+
+1. Insert/lock request receipt. A conflicting request ID waits for the winner;
+   a subsequent statement sees its committed receipt under READ COMMITTED.
+   Reusing the request ID with divergent JSON (including array order) fails.
+2. Lock existing `exam_catalog` parents, in `COLLATE "C"` exam-ID order, before
+   reading any current row in subsequent statements. The catalog is only locked,
+   never updated. Parent locks also cover the missing-current failure case.
+3. For each exam, compare current UUID and PDF to the authorized predecessor.
+   Reject preexisting targets rather than upserting their metadata or reviving
+   history. Change **only** the predecessor's `is_current` to false, then insert
+   the successor using the caller's fixed UUID and immutable metadata.
+4. Store receipt result in the same transaction. An exception in any exam rolls
+   back every pointer, insertion and receipt in the batch. No exception handler
+   swallows the error. No intermediate commit or compensating REST PATCH exists.
+
+The two SQL statements (deactivate then insert) accommodate the **immediate**
+partial unique index. MVCC readers outside the transaction see the old committed
+current until commit, then the new one; they cannot observe the internal gap.
+Under READ COMMITTED, a function declared VOLATILE obtains fresh statement
+snapshots after waiting on parent locks. A second cooperative promoter therefore
+sees the winner's UUID and fails its stale CAS, rather than silently replacing it.
+Higher isolation levels are rejected instead of claiming the same semantics.
+These are the design arguments; **engine execution remains required evidence**.
+
+Old UUIDs, timestamps, paths, checksums and other metadata are not overwritten or
+deleted. Existing attempt foreign keys continue to reference their original rows.
+Exact retries verify the receipt and every currently visible target's identity;
+if another promotion has advanced any exam, the retry fails without reactivation.
+A preexisting target without this request's successful receipt is a collision,
+even if its metadata matches. There is no `ON CONFLICT DO UPDATE` on versions.
+
+All publishers must use this protocol. `service_role` already has direct table
+writes in the historical schema: this migration does not revoke them or claim to
+protect against malicious/uncooperative privileged writers. The unique index/FKs
+remain backstops, not a substitute for writer coordination.
+
+## Privileges
+
+The function is SECURITY INVOKER, with `search_path = pg_catalog`, and all
+application relations/types are schema-qualified. Existing service-role table
+privileges/RLS bypass suffice; no definer escalation is needed. PUBLIC, anon and
+authenticated lose EXECUTE explicitly. Only service_role is granted EXECUTE.
+The receipt ledger has RLS, no client policies/grants, and only backend
+SELECT/INSERT/UPDATE grants. Clients gain no paths, object keys or rights.
+No other table, RLS policy, historical migration or client code is altered.
+The ledger is small metadata, not learner history; no automatic purge is proposed.
+
+## Runner and Storage order
+
+`promote-private-content.mjs` accepts `--plan <local-plan.json>` and defaults to
+**offline dry-run**, without reading Supabase credentials. Each entry additionally
+has `contentFile` relative to the plan's directory. It must resolve inside that
+directory (including symlinks); the CLI replaces that field with in-memory bytes.
+Do not include credentials in plans. Byte SHA-256, JSON examId, UUIDs, identity
+fields and exact target path are checked offline. This is not a replacement for
+upstream complete dataset/PDF validation; that remains mandatory before adoption.
+
+Only an explicitly authorized future `--apply` reads `SUPABASE_URL` and
+`SUPABASE_SERVICE_ROLE_KEY` from the secure environment. Never supply keys as
+arguments/chat/files. Backend transport rejects non-HTTPS origins, credentials in
+URLs and redirects; each fetch has a 15-second deadline and errors omit bodies.
+No bucket creation/visibility mutation, catalog write, PDF or guide upload occurs.
+
+Order: validate → read own receipt → check every expected current/PDF → create-only
+new JSON uploads (`x-upsert: false`) → authenticated read/hash of **every** object →
+recheck current/PDF → single batch RPC → independent receipt/current-identity read.
+A Storage 409 is only tolerated to read/hash a prior orphan object, never overwrite
+it. Other statuses (including providers reporting duplicate objects as 400) stop;
+they are not silently classified as safe conflicts. A divergent object hash stops
+before promotion. Storage and SQL are not one transaction: SQL cannot prove object
+existence/hash and the ledger is not a Storage receipt. Exclusive authorized
+publisher access is required between readback and promotion; later privileged
+Storage mutation is outside this guarantee.
+
+The legacy importer remains a validation-only compatibility route. **All legacy
+non-dry writes, including initialization, are disabled before content/dependency
+or network access**; initialization needs a separate reviewed authorized procedure.
+This deliberately prevents its old shared-object overwrite / PATCH / full-row
+upsert path from bypassing the update protocol. No unsafe fallback flag exists.
+
+## Ambiguous timeout, recovery and release gates
+
+- Retain the exact plan, byte hashes, request UUID, predecessor UUIDs and target
+  UUIDs in the authorized operator's private execution record.
+- If RPC response is lost, read **this request's** ledger entry and compare the
+  complete payload, then read all current target identities. Never infer success
+  just from a matching version label, retry blindly, PATCH old rows back, or
+  manufacture a new request ID to circumvent CAS.
+- Receipt absent/unreadable/divergent, metadata drift or superseded target: STOP.
+  A timed-out transaction may still be pending; an absent receipt is not proof of
+  rollback. Resolve via bounded later read-only reconciliation by an authorized
+  operator. An exact completed retry is observation only, no upload/RPC replay.
+- Precommit failures roll back DB state; unreferenced Storage objects may remain.
+  **Do not delete them or history** as automatic cleanup. A committed erroneous
+  publication requires a newly authorized forward correction with fresh version,
+  UUID and object, expected-current CAS, normal validation and review. It does not
+  reactivate an old row or override a concurrent publisher. This candidate provides
+  no automatic historical rollback API or guarantee of remote recovery access.
+- Dataset gates (including all 559 references), fresh independent review/QA,
+  PostgreSQL CI at the final PR SHA, and separate owner migration/import consent
+  are prerequisites. Nothing here approves runtime use or releases earlier STOPs.
+
+## Executable evidence and remaining gap
+
+Local Node tests exercise actual validation/CLI and orchestration with explicitly
+**mocked** backend transport. They do not prove transactions, locks, permissions,
+RLS or FKs. The PostgreSQL suite uses psql and the actual historical schema plus
+the proposed migration, with synthetic auth/roles/data only:
+
+```sh
+node --test scripts/promote-exam-versions.test.mjs
+# Dedicated EMPTY disposable loopback DB ONLY; creates roles/schema and truncates fixtures.
+PROMOTION_TEST_DATABASE_URL=postgresql://postgres:synthetic-ci-only@127.0.0.1:5432/promotion_test \
+  node --test --test-timeout=90000 scripts/promote-exam-versions.pg.integration.mjs
+```
+
+Tests cover success, immutable history/attempt FK, exact retry, injected failure
+**after deactivation** on insert, successful reverse-order batch, batch rollback,
+stale CAS, collision, divergent retry, superseded retry, invalid input/missing
+current, partial-index rejection of multiple current, invoker/search-path/ACLs,
+three application roles, isolation guard, and two concurrent READ COMMITTED
+sessions plus an external observer. Test SQL is embedded in the harness, not a
+string-pattern oracle for the migration.
+
+No local PostgreSQL executable was available (`psql` ENOENT; postgres/initdb/
+pg_ctl absent from PATH; standard install directories absent). No Docker/socket,
+service, installation or download was used. The first attempted engine run failed
+in setup, with **zero SQL statements executed**. SQL syntax and all engine claims
+remain unverified. The new CI workflow initializes a disposable cluster with
+PostgreSQL 16 binaries already present on GitHub-hosted `ubuntu-24.04`. It uses
+only synthetic data and TCP loopback, with no Unix sockets, Docker, system
+service, package install, Supabase secrets or deployment. The test process gets
+an empty environment except for explicit local settings; shutdown is scoped to
+that cluster. Its execution must be verified on the final PR head by the
+consolidation task. A green local mock suite is not approval of this SQL.
