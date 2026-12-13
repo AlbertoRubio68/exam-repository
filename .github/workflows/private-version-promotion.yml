@@ -6,7 +6,6 @@ on:
       - 'scripts/promote-*'
       - 'scripts/import-exam-content*'
       - '.github/workflows/private-version-promotion.yml'
-  workflow_dispatch:
 permissions:
   contents: read
 jobs:
