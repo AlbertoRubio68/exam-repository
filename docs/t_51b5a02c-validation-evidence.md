@@ -1,8 +1,8 @@
 # t_51b5a02c validation evidence (local, sanitized)
 
-Base commit: `9127148e6be402d2559139f450b24133edb36c0e`  
-Candidate before this change: `0f4165bdb8e12299e7d96f58b5c7c61f38fbe67a`  
-Worktree: `/opt/data/workspace/exam-repository/.worktrees/t_51b5a02c`  
+Base commit: `9127148e6be402d2559139f450b24133edb36c0e`
+Candidate before this change: `0f4165bdb8e12299e7d96f58b5c7c61f38fbe67a`
+Worktree: `/opt/data/workspace/exam-repository/.worktrees/t_51b5a02c`
 Branch: `wt/t_51b5a02c`
 
 ## Executed locally
