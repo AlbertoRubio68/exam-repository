@@ -40,20 +40,30 @@ before(() => {
 test('success resets all attempts only for promoted exam and retry preserves later activity', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
-    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
-    ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress'),
-    ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','submitted'),
-    ('${uuid(62)}','${uuid(50)}','b','${uuid(11)}','in_progress');
-    insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
-    ('${uuid(60)}','q1',1,true),('${uuid(61)}','q1',2,false),('${uuid(62)}','q1',1,true);`);
+    insert into public.profiles(id,email) values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score) values
+    ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress',null),
+    ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','submitted',87),
+    ('${uuid(62)}','${uuid(50)}','b','${uuid(11)}','in_progress',null),
+    ('${uuid(64)}','${uuid(51)}','b','${uuid(11)}','submitted',73);
+  insert into public.entitlements(user_id,exam_id,source,stripe_subscription_id) values
+    ('${uuid(50)}','a','purchase','sub-synthetic-a'),('${uuid(51)}','b','subscription','sub-synthetic-b');
+  insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
+    ('${uuid(60)}','q1',1,true),('${uuid(61)}','q1',2,false),('${uuid(62)}','q1',1,true),('${uuid(64)}','q1',2,false);`);
   const before = sql(`select to_jsonb(v)-'is_current' from public.exam_versions v where id='${uuid(1)}'`);
   sql(call(plan()));
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(2));
   assert.equal(sql(`select to_jsonb(v)-'is_current' from public.exam_versions v where id='${uuid(1)}'`), before);
   assert.equal(sql(`select count(*) from public.exam_attempts where exam_id='a'`), '0');
-  assert.equal(sql(`select count(*) from public.exam_attempt_answers`), '1');
-  assert.equal(sql(`select count(*) from public.exam_attempts where exam_id='b'`), '1');
+  assert.equal(sql(`select count(*) from public.exam_attempts where id='${uuid(61)}' and score=87`), '0');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers where attempt_id='${uuid(61)}'`), '0');
+  assert.equal(sql(`select count(*) from public.exam_attempts where exam_id='b'`), '2');
+  assert.equal(sql(`select score from public.exam_attempts where id='${uuid(64)}'`), '73');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers`), '2');
   assert.equal(sql(`select count(*) from public.profiles where id in ('${uuid(50)}','${uuid(51)}')`), '2');
+  assert.equal(sql(`select count(*) from public.entitlements`), '2');
+  assert.equal(sql(`select count(*) from public.entitlements where stripe_subscription_id like 'sub-synthetic-%'`), '2');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers where attempt_id='${uuid(64)}'`), '1');
   // A fresh run created after success must survive exact request replay.
   sql(`insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values ('${uuid(63)}','${uuid(50)}','a','${uuid(2)}','in_progress')`);
   sql(call(plan()));
@@ -85,10 +95,26 @@ test('successful reversed batch commits one successor per exam', () => {
   assert.equal(sql('select count(*) from public.exam_versions'),'4');
   assert.equal(sql('select count(*) from public.exam_attempts'),'0');
 });
-test('batch partial failure rolls back all exams', () => {
-  reset(); sql(call(plan([entry(), entry('b', 99, 12)])), false);
+test('batch partial failure rolls back all exams and learner activity', () => {
+  reset();
+  sql(`insert into auth.users values ('${uuid(100)}','batch-a@example.invalid'),('${uuid(101)}','batch-b@example.invalid');
+    insert into public.profiles(id,email) values ('${uuid(100)}','batch-a@example.invalid'),('${uuid(101)}','batch-b@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score) values
+    ('${uuid(110)}','${uuid(100)}','a','${uuid(1)}','in_progress',null),
+    ('${uuid(111)}','${uuid(101)}','a','${uuid(1)}','submitted',91),
+    ('${uuid(112)}','${uuid(100)}','b','${uuid(11)}','in_progress',null),
+    ('${uuid(113)}','${uuid(101)}','b','${uuid(11)}','submitted',78);
+    insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
+    ('${uuid(110)}','q1',0,false),('${uuid(111)}','q1',1,true),
+    ('${uuid(112)}','q1',2,false),('${uuid(113)}','q1',3,true);`);
+  sql(call(plan([entry(), entry('b', 99, 12)])), false);
   assert.equal(sql('select count(*) from public.exam_versions where is_current'), '2');
   assert.equal(sql(`select count(*) from public.exam_versions where version='v2'`), '0');
+  assert.equal(sql('select count(*) from public.exam_version_promotions_v1'), '0');
+  assert.equal(sql('select count(*) from public.exam_attempts'), '4');
+  assert.equal(sql('select count(*) from public.exam_attempt_answers'), '4');
+  assert.equal(sql(`select string_agg(id::text || ':' || coalesce(score::text,'null'),',' order by id) from public.exam_attempts`),
+    `${uuid(110)}:null,${uuid(111)}:91,${uuid(112)}:null,${uuid(113)}:78`);
 });
 test('stale CAS, collision, divergent retry and retry after successor fail closed', () => {
   reset(); sql(call(plan([entry('a', 99)])), false);
