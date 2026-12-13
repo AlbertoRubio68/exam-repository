@@ -166,6 +166,105 @@ upsert path from bypassing the update protocol. No unsafe fallback flag exists.
   PostgreSQL CI at the final PR SHA, and separate owner migration/import consent
   are prerequisites. Nothing here approves runtime use or releases earlier STOPs.
 
+## Referencias: 61 verificadas y 8 excepciones intactas
+
+De las 69 referencias heredadas auditadas, el candidato incluye 61 correcciones
+(57 de la preparación revisada más R003, R023, R031 y R061 de la continuación)
+y deja intactas 8. El propietario acepta que esas 8 puedan seguir mostrando una
+referencia inexacta a los alumnos hasta que exista evidencia verificable; no se
+corrigen por esta vía.
+
+El gate global de referencias se ejecutó con **exit 1**: 353/361 literales y 198
+`unmapped` intactas. Esas son las cifras publicadas. No se han convertido fallos
+a `unmapped` ni se ha modificado el matcher ni el importador. El estado del
+dataset global es **NO_APTO**; no se ha hecho `done` a APTO ni se han transferido
+pruebas simuladas o con transporte simulado al motor real.
+
+| ID | Banco / pregunta | Referencia actual | Página esperada | Motivo | Estado |
+| --- | --- | --- | --- | --- | --- |
+| R001 | tema-especific-1 / pregunta 2 | `studyReference.anchor`; página 114 | no acreditada (sin hallazgo previo) | límite Unicode / frontera de tokens; relevancia documental pendiente | pendiente de evidencia verificable |
+| R011 | tema-especific-12 / pregunta 1 | `studyReference.anchor`; página 398 | no acreditada (sin hallazgo previo) | límite Unicode / frontera de tokens; relevancia documental pendiente | pendiente de evidencia verificable |
+| R047 | tema-especific-5 / pregunta 3 | `studyReference.anchor`; página 232 | no acreditada (sin hallazgo previo) | espaciado; relevancia documental pendiente | pendiente de evidencia verificable |
+| R049 | tema-especific-5 / pregunta 5 | `studyReference.anchor`; página 217 | no acreditada (sin hallazgo previo) | límite Unicode / frontera de tokens; relevancia documental pendiente | pendiente de evidencia verificable |
+| R050 | tema-especific-6 / pregunta 1 | `studyReference.anchor`; página 241 | no acreditada (sin hallazgo previo) | límite Unicode / frontera de tokens; relevancia documental pendiente | pendiente de evidencia verificable |
+| R060 | tema-especific-8 / pregunta 3 | `studyReference.anchor`; página 312 | no acreditada (sin hallazgo previo) | límite Unicode y espaciado; relevancia documental pendiente | pendiente de evidencia verificable |
+| R062 | tema-especific-9 / pregunta 2 | `studyReference.anchor`; página 340 | no acreditada (sin hallazgo previo) | límite Unicode / frontera de tokens; relevancia documental pendiente | pendiente de evidencia verificable |
+| R063 | tema-general-1 / pregunta 1 | `studyReference.anchor`; página 24 | no acreditada (sin hallazgo previo) | espaciado; relevancia documental pendiente | pendiente de evidencia verificable |
+
+Las ocho filas conservan el campo afectado `studyReference.anchor`, el literal
+original no verificado y la relevancia documental `PENDING_SEMANTIC_REVIEW`. La
+página declarada por el candidato es la de la columna anterior; el inventario no
+proporciona una página esperada. El literal de `anchor`/`label` no se reproduce
+en este documento por política (no se copian anclas ni texto del PDF): permanece
+en la propuesta privada autorizada y en los inventarios de evidencia. No se
+incluye contenido literal de preguntas ni del guía.
+
+## Preparación, versiones y estado real
+
+Preparación local y sin efectos remotos. No se han ejecutado push, PR,
+migración, import, deploy, pagos, instalaciones ni cambios en ramas o worktrees
+ajenos. Las migraciones `20261211000000_exam_version_promotion_v1.sql`,
+`20261213000000_exam_version_promotion_with_reset_v1.sql` y
+`20261214000000_exam_attempt_version_barriers.sql` están PREPARADAS y **NO
+APLICADAS**. El motor PostgreSQL real es
+`PENDIENTE_DE_EJECUCION_EN_PR`: no hay PASS, no se ha ejecutado SQL y no se
+puede afirmar el reset transaccional como verificado.
+
+El candidato consolidado es `ee30032201efe81c8e397e964d25158f3daccac3` sobre la
+base `9127148e6be402d2559139f450b24133edb36c0e`; su árbol se verificó idéntico
+en esta rama tras el cherry-pick exacto del rango. El alcance son 40 rutas
+(16 backend + 24 `content-source/data/topics/*.json`), sin `official/` ni PDFs.
+Los artefactos de evidencia locales (`docs/t_51b5a02c-validation-evidence.md`,
+`docs/t_eac66f26-validation-evidence.md`) documentan pruebas Node con transporte
+simulado, no PostgreSQL. El CI sintético es un workflow PR-only que inicializa un
+clúster desechable con los binarios PostgreSQL 16 del runner `ubuntu-24.04`, datos
+sintéticos y TCP loopback, sin credenciales, Docker, servicios ni instalaciones.
+Su ejecución debe verificarse en la cabeza final del PR; al no existir PR abierto
+no hay run URLs ni IDs de ejecución que publicar.
+
+### Reinicio por `exam_id`, replay y carreras
+
+Toda actualización **real** de contenido, incluidas las referencias, reinicia
+intentos, respuestas, resultados y progreso **solo del `exam_id` objetivo**, para
+todos los learners e incluidos los intentos `inprogress`. Cuentas, compras,
+permisos y datos de otros exámenes permanecen intactos; las respuestas se eliminan
+por la cascada del intento. El reenvío exacto (`replay`) omite el reinicio, de modo
+que la actividad posterior del learner se conserva. Un segundo promotor cooperativo
+ve la UUID del ganador y falla su CAS obsoleto en lugar de sustituirlo en silencio;
+las carreras se resuelven con bloqueo de padres en orden `COLLATE "C"` y CAS, no
+con reintentos ciegos. No se ha ejecutado el motor, por lo que este comportamiento
+es el diseño verificado por inspección y tests simulados, no una ejecución real.
+
+### Rollback, concurrencia y PDF
+
+No existe API automática de rollback histórico ni garantía de acceso remoto de
+recuperación. Una publicación errónea ya confirmada requiere una corrección
+hacia delante autorizada, con versión, UUID y objeto nuevos, CAS esperado,
+validación y revisión; no reactiva una fila antigua ni sobrescribe a un promotor
+concurrente. Ante un timeout ambiguo se lee el recibo de esa petición y se comparan
+identidades; un recibo ausente no prueba rollback y no se debe reintentar a ciegas
+ni reaplicar `PATCH` a filas antiguas. Las escrituras de actividad toman `FOR
+SHARE` sobre la fila del catálogo antes de comprobar la versión actual, mientras
+la RPC de promoción/reinicio toma `FOR UPDATE`; el catálogo se bloquea pero no se
+actualiza. `get-pdf-url` sigue siendo solo lectura: firma únicamente tras comprobar
+propiedad y que la versión del intento sea actual, no revoca en retrospectiva las
+URLs firmadas ya emitidas (su TTL es el límite de exposición) y no permite subir
+ni mutar PDFs; `pdf_path` debe coincidir con la fila actual, incluido `null`.
+
+### Seguridad y límites operativos
+
+La RPC es `SECURITY INVOKER` con `search_path = pg_catalog` y solo se concede
+EXECUTE a `service_role`; PUBLIC, anon y authenticated pierden EXECUTE. El libro
+de recibos tiene RLS, sin políticas ni concesiones para clientes. No se incluyen
+credenciales en planes, argumentos, chat ni documentos; las URLs firmadas y los
+secrets no se documentan. La función no revoca las escrituras directas de
+`service_role` históricas ni protege de escritores privilegiados maliciosos; los
+índices únicos y FK son backstops, no sustituyen la coordinación de escritores.
+No hay purga automática del libro, backups ni restauración fuera de alcance de
+esta fase. Los controles de dataset, la revisión independiente y el consentimiento
+separado del propietario para migración/import son prerrequisitos; nada aquí
+aprobó uso en ejecución ni liberó STOPs previos.
+
 ## Executable evidence and remaining gap
 
 Local Node tests exercise actual validation/CLI and orchestration with explicitly
