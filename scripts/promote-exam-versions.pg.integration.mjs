@@ -36,7 +36,46 @@ before(() => {
   sql(readFileSync('supabase/migrations/20261110000000_auth_schema.sql', 'utf8'));
   sql(readFileSync('supabase/migrations/20261211000000_exam_version_promotion_v1.sql', 'utf8'));
   sql(readFileSync('supabase/migrations/20261213000000_exam_version_promotion_with_reset_v1.sql', 'utf8'));
+  sql(readFileSync('supabase/migrations/20261214000000_exam_attempt_version_barriers.sql', 'utf8'));
 });
+test('submit RPC atomically persists corrected answers and rejects stale attempts', () => {
+  reset();
+  sql(`insert into auth.users values ('${uuid(120)}','submit@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+      ('${uuid(121)}','${uuid(120)}','a','${uuid(1)}','in_progress');`);
+  assert.equal(sql(`set role service_role; select public.submit_exam_attempt_v1('${uuid(120)}','${uuid(121)}',
+    '[{"question_id":"q1","selected_option":1,"is_correct":true}]'::jsonb, 100); reset role;`), '{"status": "submitted"}');
+  assert.equal(sql(`select status || ':' || score::text from public.exam_attempts where id='${uuid(121)}'`), 'submitted:100');
+  assert.equal(sql(`select selected_option || ':' || is_correct::text from public.exam_attempt_answers where attempt_id='${uuid(121)}'`), '1:true');
+  sql(call(plan([entry('a',1,2)])));
+  assert.equal(sql(`set role service_role; select public.submit_exam_attempt_v1('${uuid(120)}','${uuid(121)}', '[]'::jsonb, 0); reset role;`), '{"status": "reset"}');
+  sql(`insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+    ('${uuid(122)}','${uuid(120)}','a','${uuid(1)}','in_progress')`, false);
+  sql(`insert into public.exam_attempt_answers(attempt_id,question_id,selected_option) values ('${uuid(121)}','late',0)`, false);
+});
+
+test('submit rollback keeps old status and answers when status update fails', () => {
+  reset();
+  sql(`insert into auth.users values ('${uuid(130)}','rollback-submit@example.invalid');
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
+      ('${uuid(131)}','${uuid(130)}','a','${uuid(1)}','in_progress');
+    create function public.fail_submit_update() returns trigger language plpgsql as $$begin
+      if new.status = 'submitted' then raise exception 'injected submit failure'; end if; return new; end$$;
+    create trigger fail_submit_update before update on public.exam_attempts for each row execute function public.fail_submit_update();`);
+  sql(`set role service_role; select public.submit_exam_attempt_v1('${uuid(130)}','${uuid(131)}',
+    '[{"question_id":"q1","selected_option":1,"is_correct":true}]'::jsonb, 100); reset role;`, false);
+  assert.equal(sql(`select status from public.exam_attempts where id='${uuid(131)}'`), 'in_progress');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers where attempt_id='${uuid(131)}'`), '0');
+  sql('drop trigger fail_submit_update on public.exam_attempts; drop function public.fail_submit_update()');
+});
+
+test('attempt barrier functions are invoker and submit execute is service-role only', () => {
+  assert.equal(sql(`select prosecdef from pg_proc where oid='public.submit_exam_attempt_v1(uuid,uuid,jsonb,numeric)'::regprocedure`), 'f');
+  assert.equal(sql(`select proconfig @> array['search_path=pg_catalog'] from pg_proc where oid='public.submit_exam_attempt_v1(uuid,uuid,jsonb,numeric)'::regprocedure`), 't');
+  assert.equal(sql(`select has_function_privilege('service_role','public.submit_exam_attempt_v1(uuid,uuid,jsonb,numeric)','execute')`), 't');
+  assert.equal(sql(`select has_function_privilege('authenticated','public.submit_exam_attempt_v1(uuid,uuid,jsonb,numeric)','execute')`), 'f');
+});
+
 test('success resets all attempts only for promoted exam and retry preserves later activity', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');

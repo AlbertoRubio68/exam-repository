@@ -27,6 +27,12 @@ in its preparation. The 69 legacy topic references are outside this change.
 
 ## Boundary and API
 
+`20261214000000_exam_attempt_version_barriers.sql` is prepared but not applied. Attempt inserts/updates and answer inserts/updates acquire `FOR SHARE` on their catalog row before checking that the referenced version remains current. This serializes activity writes with the promotion/reset RPC's `FOR UPDATE`; stale attempts and answer writes fail closed, and reset deletion cascades answers.
+
+`submit_exam_attempt_v1(p_user_id uuid, p_attempt_id uuid, p_answers jsonb, p_score numeric)` is `SECURITY INVOKER`, fixes `search_path` to `pg_catalog`, and is executable only by `service_role`. `submit-exam` derives `p_user_id` from the already verified JWT (never from request JSON); the RPC checks attempt ownership and atomically upserts corrected answers and closes/scores the attempt. Missing/reset attempts return `{"status":"reset"}`; mismatched ownership returns `{"status":"forbidden"}`. Scoring remains in the Edge Function. PostgreSQL concurrency behavior must be exercised by `scripts/promote-exam-versions.pg.integration.mjs`; it is not established by Node-only tests.
+
+`get-pdf-url` remains read-only and signs only after checking attempt ownership and that the attempt's version is current. Already-issued signed URLs are not retroactively revoked; their configured TTL remains the exposure bound.
+
 `20261211000000_exam_version_promotion_v1.sql` proposes
 `public.promote_exam_versions_v1(p_payload jsonb)` and a backend-only receipt
 ledger `public.exam_version_promotions_v1`. API v1 accepts exactly:

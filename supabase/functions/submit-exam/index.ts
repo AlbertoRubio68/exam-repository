@@ -76,12 +76,6 @@ function isAnnulled(question: ExamContentQuestion): boolean {
   return question.annulled === true || question.correctAnswer === null;
 }
 
-function isExpired(startedAt: string, durationMinutes: number | null): boolean {
-  const duration =
-    durationMinutes && durationMinutes > 0 ? durationMinutes : 90;
-  return Date.now() >= new Date(startedAt).getTime() + duration * 60_000;
-}
-
 Deno.serve((request) =>
   handle(request, async () => {
     const admin = adminClient();
@@ -103,22 +97,12 @@ Deno.serve((request) =>
       throw new HttpError("El intento ya está cerrado.", 409, "ATTEMPT_CLOSED");
     }
 
-    const [
-      { data: version, error: versionError },
-      { data: catalog, error: catalogError },
-    ] = await Promise.all([
-      admin
-        .from("exam_versions")
-        .select("content_path")
-        .eq("id", attempt.exam_version_id)
-        .eq("exam_id", attempt.exam_id)
-        .maybeSingle<{ content_path: string }>(),
-      admin
-        .from("exam_catalog")
-        .select("duration_minutes")
-        .eq("id", attempt.exam_id)
-        .maybeSingle<{ duration_minutes: number | null }>(),
-    ]);
+    const { data: version, error: versionError } = await admin
+      .from("exam_versions")
+      .select("content_path")
+      .eq("id", attempt.exam_version_id)
+      .eq("exam_id", attempt.exam_id)
+      .maybeSingle<{ content_path: string }>();
     if (versionError || !version) {
       throw new HttpError(
         "El contenido del examen no está disponible.",
@@ -126,8 +110,6 @@ Deno.serve((request) =>
         "CONTENT_UNAVAILABLE",
       );
     }
-    if (catalogError) throw new Error(catalogError.message);
-
     const content = await loadContent(admin, version.content_path);
     const answers = new Map<string, number | null>();
     const persisted = await admin
@@ -180,19 +162,6 @@ Deno.serve((request) =>
       };
     });
 
-    const { error: answersError } = await admin
-      .from("exam_attempt_answers")
-      .upsert(
-        resultQuestions.map((result) => ({
-          attempt_id: attempt.id,
-          question_id: result._questionId,
-          selected_option: result.selectedAnswer,
-          is_correct: result._isCorrect,
-        })),
-        { onConflict: "attempt_id,question_id" },
-      );
-    if (answersError) throw new Error(answersError.message);
-
     const correct = resultQuestions.filter(
       (result) => result.outcome === "correct",
     ).length;
@@ -208,24 +177,32 @@ Deno.serve((request) =>
     const computable = correct + incorrect + blank;
     const percentage = scoreForResult(correct, computable);
     const score = Math.round((percentage / 10) * 100) / 100;
-    const expired = isExpired(
-      attempt.started_at,
-      catalog?.duration_minutes ?? null,
-    );
-    const status = expired ? "expired" : "submitted";
+    const status = "submitted";
     const submittedAt = new Date().toISOString();
 
-    const { data: updatedAttempt, error: updateError } = await admin
-      .from("exam_attempts")
-      .update({ status, submitted_at: submittedAt, score })
-      .eq("id", attempt.id)
-      .eq("user_id", user.id)
-      .eq("status", "in_progress")
-      .select("id")
-      .maybeSingle<{ id: string }>();
-    if (updateError) throw new Error(updateError.message);
-    if (!updatedAttempt) {
-      throw new HttpError("El intento ya está cerrado.", 409, "ATTEMPT_CLOSED");
+    const { data: submission, error: submissionError } = await admin.rpc(
+      "submit_exam_attempt_v1",
+      {
+        p_user_id: user.id,
+        p_attempt_id: attempt.id,
+        p_answers: resultQuestions.map((result) => ({
+          question_id: result._questionId,
+          selected_option: result.selectedAnswer,
+          is_correct: result._isCorrect,
+        })),
+        p_score: score,
+      },
+    );
+    if (submissionError) throw new Error(submissionError.message);
+    const submissionStatus = (submission as { status?: string } | null)?.status;
+    if (submissionStatus === "reset") {
+      throw new HttpError("El examen se ha actualizado; reinicia el intento.", 409, "ATTEMPT_RESET");
+    }
+    if (submissionStatus === "forbidden") {
+      throw new HttpError("El intento no existe.", 404, "ATTEMPT_NOT_FOUND");
+    }
+    if (submissionStatus !== "submitted") {
+      throw new HttpError("El intento ya está cerrado o no es válido.", 409, "ATTEMPT_CLOSED");
     }
 
     const questions = resultQuestions.map(
