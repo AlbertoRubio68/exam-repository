@@ -44,6 +44,9 @@ test('submit RPC atomically persists corrected answers and rejects stale attempt
     insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status) values
       ('${uuid(121)}','${uuid(120)}','a','${uuid(1)}','in_progress');`);
   assert.equal(sql(`set role service_role; select public.submit_exam_attempt_v1('${uuid(120)}','${uuid(121)}',
+    '[{"question_id":"fraction","selected_option":1.5,"is_correct":false}]'::jsonb, 100); reset role;`), '{"status": "invalid"}');
+  assert.equal(sql(`select count(*) from public.exam_attempt_answers where attempt_id='${uuid(121)}'`), '0');
+  assert.equal(sql(`set role service_role; select public.submit_exam_attempt_v1('${uuid(120)}','${uuid(121)}',
     '[{"question_id":"q1","selected_option":1,"is_correct":true}]'::jsonb, 100); reset role;`), '{"status": "submitted"}');
   assert.equal(sql(`select status || ':' || score::text from public.exam_attempts where id='${uuid(121)}'`), 'submitted:100');
   assert.equal(sql(`select selected_option || ':' || is_correct::text from public.exam_attempt_answers where attempt_id='${uuid(121)}'`), '1:true');

@@ -89,7 +89,10 @@ begin
         is distinct from array['is_correct','question_id','selected_option']::text[]
       or jsonb_typeof(answer->'question_id') is distinct from 'string'
       or coalesce(answer->>'question_id','') = ''
-      or (answer->'selected_option' <> 'null'::jsonb and jsonb_typeof(answer->'selected_option') is distinct from 'number')
+      or (answer->'selected_option' <> 'null'::jsonb and (
+        jsonb_typeof(answer->'selected_option') is distinct from 'number'
+        or (answer->>'selected_option')::numeric <> pg_catalog.trunc((answer->>'selected_option')::numeric)
+      ))
       or jsonb_typeof(answer->'is_correct') is distinct from 'boolean' then
       return jsonb_build_object('status', 'invalid');
     end if;
