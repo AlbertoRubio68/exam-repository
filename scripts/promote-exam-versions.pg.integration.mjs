@@ -17,9 +17,9 @@ function sql(text, ok = true) {
 }
 const uuid = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const checksum = 'a'.repeat(64);
-const entry = (exam = 'a', predecessor = 1, target = 2, version = 'v2') => ({ exam_id: exam,
+const entry = (exam = 'a', predecessor = 1, target = 2, version = 'v2', digest = checksum) => ({ exam_id: exam,
   expected_current_id: uuid(predecessor), id: uuid(target), version,
-  content_path: `exams/${exam}/${version}-${checksum}.json`, pdf_path: null, checksum });
+  content_path: `exams/${exam}/${version}-${digest}.json`, pdf_path: null, checksum: digest });
 const plan = (entries = [entry()], request = 100) => ({ request_id: uuid(request), entries });
 const call = (p, role = 'service_role') => `set role ${role}; select public.promote_exam_versions_with_reset_v1('${JSON.stringify(p)}'::jsonb); reset role;`;
 function reset() {
@@ -82,7 +82,6 @@ test('attempt barrier functions are invoker and submit execute is service-role o
 test('success resets all attempts only for promoted exam and retry preserves later activity', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
-    insert into public.profiles(id,email) values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
     insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score) values
     ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress',null),
     ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','submitted',87),
@@ -140,12 +139,11 @@ test('successful reversed batch commits one successor per exam', () => {
 test('batch partial failure rolls back all exams and learner activity', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(100)}','batch-a@example.invalid'),('${uuid(101)}','batch-b@example.invalid');
-    insert into public.profiles(id,email) values ('${uuid(100)}','batch-a@example.invalid'),('${uuid(101)}','batch-b@example.invalid');
-    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score) values
-    ('${uuid(110)}','${uuid(100)}','a','${uuid(1)}','in_progress',null),
-    ('${uuid(111)}','${uuid(101)}','a','${uuid(1)}','submitted',91),
-    ('${uuid(112)}','${uuid(100)}','b','${uuid(11)}','in_progress',null),
-    ('${uuid(113)}','${uuid(101)}','b','${uuid(11)}','submitted',78);
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score,submitted_at) values
+    ('${uuid(110)}','${uuid(100)}','a','${uuid(1)}','in_progress',null,null),
+    ('${uuid(111)}','${uuid(101)}','a','${uuid(1)}','submitted',91,now()),
+    ('${uuid(112)}','${uuid(100)}','b','${uuid(11)}','in_progress',null,null),
+    ('${uuid(113)}','${uuid(101)}','b','${uuid(11)}','submitted',78,now());
     insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
     ('${uuid(110)}','q1',0,false),('${uuid(111)}','q1',1,true),
     ('${uuid(112)}','q1',2,false),('${uuid(113)}','q1',3,true);`);
@@ -165,7 +163,7 @@ test('stale CAS, collision, divergent retry and retry after successor fail close
   sql(`delete from public.exam_versions where id='${uuid(3)}'`); // synthetic fixture only
   sql(call(plan()));
   sql(call(plan([entry('a',1,3)])), false);
-  sql(call(plan([entry('a',2,3,'v3')],101)));
+  sql(call(plan([entry('a',2,3,'v3', 'b'.repeat(64))],101)));
   sql(call(plan()), false);
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(3));
 });
