@@ -82,15 +82,17 @@ test('attempt barrier functions are invoker and submit execute is service-role o
 test('success resets all attempts only for promoted exam and retry preserves later activity', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(50)}','synthetic@example.invalid'),('${uuid(51)}','other@example.invalid');
-    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score) values
-    ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress',null),
-    ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','submitted',87),
-    ('${uuid(62)}','${uuid(50)}','b','${uuid(11)}','in_progress',null),
-    ('${uuid(64)}','${uuid(51)}','b','${uuid(11)}','submitted',73);
+    insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score,submitted_at) values
+    ('${uuid(60)}','${uuid(50)}','a','${uuid(1)}','in_progress',null,null),
+    ('${uuid(61)}','${uuid(51)}','a','${uuid(1)}','in_progress',null,null),
+    ('${uuid(62)}','${uuid(50)}','b','${uuid(11)}','in_progress',null,null),
+    ('${uuid(64)}','${uuid(51)}','b','${uuid(11)}','in_progress',null,null);
   insert into public.entitlements(user_id,exam_id,source,stripe_subscription_id) values
     ('${uuid(50)}','a','purchase','sub-synthetic-a'),('${uuid(51)}','b','subscription','sub-synthetic-b');
   insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
-    ('${uuid(60)}','q1',1,true),('${uuid(61)}','q1',2,false),('${uuid(62)}','q1',1,true),('${uuid(64)}','q1',2,false);`);
+    ('${uuid(60)}','q1',1,true),('${uuid(61)}','q1',2,false),('${uuid(62)}','q1',1,true),('${uuid(64)}','q1',2,false);
+    update public.exam_attempts set status='submitted', score=87, submitted_at=now() where id='${uuid(61)}';
+    update public.exam_attempts set status='submitted', score=73, submitted_at=now() where id='${uuid(64)}';`);
   const before = sql(`select to_jsonb(v)-'is_current' from public.exam_versions v where id='${uuid(1)}'`);
   sql(call(plan()));
   assert.equal(sql(`select id from public.exam_versions where exam_id='a' and is_current`), uuid(2));
@@ -129,8 +131,8 @@ test('rollback after deactivation: trigger fails activation and restores pointer
 test('successful reversed batch commits one successor per exam', () => {
   reset();
   sql(`insert into auth.users values ('${uuid(80)}','batch@example.invalid');
-    insert into public.exam_attempts(user_id,exam_id,exam_version_id,status) values
-    ('${uuid(80)}','a','${uuid(1)}','in_progress'),('${uuid(80)}','b','${uuid(11)}','submitted');`);
+    insert into public.exam_attempts(user_id,exam_id,exam_version_id,status,submitted_at) values
+    ('${uuid(80)}','a','${uuid(1)}','in_progress',null),('${uuid(80)}','b','${uuid(11)}','submitted',now());`);
   sql(call(plan([entry('b',11,12),entry()])));
   assert.equal(sql(`select string_agg(id::text,',' order by exam_id) from public.exam_versions where is_current`),`${uuid(2)},${uuid(12)}`);
   assert.equal(sql('select count(*) from public.exam_versions'),'4');
@@ -141,12 +143,14 @@ test('batch partial failure rolls back all exams and learner activity', () => {
   sql(`insert into auth.users values ('${uuid(100)}','batch-a@example.invalid'),('${uuid(101)}','batch-b@example.invalid');
     insert into public.exam_attempts(id,user_id,exam_id,exam_version_id,status,score,submitted_at) values
     ('${uuid(110)}','${uuid(100)}','a','${uuid(1)}','in_progress',null,null),
-    ('${uuid(111)}','${uuid(101)}','a','${uuid(1)}','submitted',91,now()),
+    ('${uuid(111)}','${uuid(101)}','a','${uuid(1)}','in_progress',null,null),
     ('${uuid(112)}','${uuid(100)}','b','${uuid(11)}','in_progress',null,null),
-    ('${uuid(113)}','${uuid(101)}','b','${uuid(11)}','submitted',78,now());
+    ('${uuid(113)}','${uuid(101)}','b','${uuid(11)}','in_progress',null,null);
     insert into public.exam_attempt_answers(attempt_id,question_id,selected_option,is_correct) values
     ('${uuid(110)}','q1',0,false),('${uuid(111)}','q1',1,true),
-    ('${uuid(112)}','q1',2,false),('${uuid(113)}','q1',3,true);`);
+    ('${uuid(112)}','q1',2,false),('${uuid(113)}','q1',3,true);
+    update public.exam_attempts set status='submitted', score=91, submitted_at=now() where id='${uuid(111)}';
+    update public.exam_attempts set status='submitted', score=78, submitted_at=now() where id='${uuid(113)}';`);
   sql(call(plan([entry(), entry('b', 99, 12)])), false);
   assert.equal(sql('select count(*) from public.exam_versions where is_current'), '2');
   assert.equal(sql(`select count(*) from public.exam_versions where version='v2'`), '0');
