@@ -1,0 +1,217 @@
+{
+  "examId": "tema-general-1-practica",
+  "title": "Temari General — Tema 1 (pràctica original)",
+  "pdfUrl": "documents/guia-estudi-agentrural.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quina afirmació descriu millor la posició de la Constitució espanyola dins l’ordenament jurídic?",
+      "options": [
+        "És la norma suprema i la resta de normes hi han de ser compatibles.",
+        "És una norma reglamentària subordinada a les lleis orgàniques.",
+        "Només vincula les administracions públiques, no la ciutadania.",
+        "Pot ser derogada per qualsevol llei ordinària posterior."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Guia d’estudi · pàgina 14"
+      },
+      "explanation": "La guia la identifica com la norma suprema i indica que les normes hi han de ser compatibles.",
+      "studyReference": {
+        "page": 14,
+        "label": "Temari general · Tema 1 · 1.1 La Constitució espanyola",
+        "anchor": "La Constitució espanyola és la norma suprema de tot l’ordenament jurídic"
+      }
+    },
+    {
+      "id": 2,
+      "question": "Quants articles té la Constitució espanyola segons la guia?",
+      "options": [
+        "169",
+        "155",
+        "223",
+        "197"
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Guia d’estudi · pàgina 14"
+      },
+      "explanation": "La guia indica que el text constitucional té 169 articles.",
+      "studyReference": {
+        "page": 14,
+        "label": "Temari general · Tema 1 · 1.1 Estructura i contingut",
+        "anchor": "la Constitució té un total de 169 articles"
+      }
+    },
+    {
+      "id": 3,
+      "question": "Quin àmbit regula el títol I de la Constitució espanyola?",
+      "options": [
+        "Els drets i deures fonamentals.",
+        "La Corona.",
+        "Les relacions entre el Govern i les Corts Generals.",
+        "El finançament de les comunitats autònomes."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 15,
+        "label": "Guia d’estudi · pàgina 15"
+      },
+      "explanation": "El títol I tracta dels drets i deures fonamentals i comprèn els articles 10 a 55.",
+      "studyReference": {
+        "page": 15,
+        "label": "Temari general · Tema 1 · 1.1 Estructura i contingut",
+        "anchor": "El títol I, sobre els drets i deures fonamentals"
+      }
+    },
+    {
+      "id": 4,
+      "question": "Segons la guia, quin article de la Constitució espanyola s’associa a la protecció del medi ambient?",
+      "options": [
+        "L’article 45",
+        "L’article 27",
+        "L’article 103",
+        "L’article 137"
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Guia d’estudi · pàgina 16"
+      },
+      "explanation": "La guia relaciona la protecció del medi ambient amb l’article 45 de la Constitució.",
+      "studyReference": {
+        "page": 16,
+        "label": "Temari general · Tema 1 · 1.1 Drets i deures fonamentals",
+        "anchor": "la protecció del medi ambient (article 45)"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Quina és una funció de les Corts Generals que recull la guia?",
+      "options": [
+        "Exercir la potestat legislativa, aprovar els pressupostos i controlar l’acció del Govern.",
+        "Nomenar directament els presidents de les comunitats autònomes.",
+        "Dirigir l’Administració civil i militar.",
+        "Resoldre tots els recursos davant el Tribunal Constitucional."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Guia d’estudi · pàgina 16"
+      },
+      "explanation": "La guia atribueix a les Corts Generals la potestat legislativa, l’aprovació dels pressupostos i el control del Govern.",
+      "studyReference": {
+        "page": 16,
+        "label": "Temari general · Tema 1 · 1.1 Les Corts Generals",
+        "anchor": "potestat legislativa, l’aprovació dels pressupostos i el control de l’acció del Govern"
+      }
+    },
+    {
+      "id": 6,
+      "question": "Quina combinació de funcions atribueix la guia al Govern de l’Estat?",
+      "options": [
+        "Funció política, funció executiva i potestat normativa.",
+        "Potestat jurisdiccional, funció consultiva i potestat electoral.",
+        "Funció legislativa exclusiva i control judicial.",
+        "Funció representativa, potestat constituent i control dels tribunals."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 17,
+        "label": "Guia d’estudi · pàgina 17"
+      },
+      "explanation": "La guia descriu aquestes tres funcions del Govern i concreta la seva potestat reglamentària.",
+      "studyReference": {
+        "page": 17,
+        "label": "Temari general · Tema 1 · 1.1 Govern i Administració",
+        "anchor": "atribueix al Govern una funció política, una funció executiva i una funció normativa"
+      }
+    },
+    {
+      "id": 7,
+      "question": "Quins principis enumera la guia per a l’actuació de l’Administració pública?",
+      "options": [
+        "Eficàcia, jerarquia, descentralització, desconcentració i coordinació.",
+        "Immediatesa, discrecionalitat, opacitat, centralització i autonomia.",
+        "Legalitat penal, proporcionalitat, tipicitat, culpabilitat i publicitat.",
+        "Independència, representació, subsidiarietat, neutralitat i arbitratge."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Guia d’estudi · pàgina 18"
+      },
+      "explanation": "Són els principis que la guia associa a l’actuació administrativa d’acord amb l’article 103.1.",
+      "studyReference": {
+        "page": 18,
+        "label": "Temari general · Tema 1 · 1.1 Govern i Administració",
+        "anchor": "actua d’acord amb els principis d’eficàcia, jerarquia, descentralització, desconcentració i coordinació"
+      }
+    },
+    {
+      "id": 8,
+      "question": "Quina opció descriu l’organització territorial bàsica de Catalunya segons l’article 83 de l’Estatut, tal com el resumeix la guia?",
+      "options": [
+        "Municipis i vegueries; l’àmbit supramunicipal s’articula en comarques.",
+        "Províncies i diputacions únicament.",
+        "Municipis, províncies i comunitats autònomes, sense altres ens locals.",
+        "Vegueries i províncies, però no municipis."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 31,
+        "label": "Guia d’estudi · pàgina 31"
+      },
+      "explanation": "La guia recull municipis i vegueries com a estructura bàsica i les comarques com a àmbit supramunicipal.",
+      "studyReference": {
+        "page": 31,
+        "label": "Temari general · Tema 1 · 1.3 Organització territorial",
+        "anchor": "Catalunya estructura la seva organització territorial bàsica en municipis i vegueries"
+      }
+    },
+    {
+      "id": 9,
+      "question": "Quina característica defineix les competències compartides de la Generalitat segons la guia?",
+      "options": [
+        "La Generalitat exerceix potestats legislativa, reglamentària i executiva en el marc de les bases que fixa l’Estat.",
+        "La Generalitat només pot executar normes estatals i no pot dictar disposicions.",
+        "L’Estat exerceix en exclusiva totes les potestats i la Generalitat no hi intervé.",
+        "La Generalitat només exerceix potestat reglamentària sense funció executiva."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 31,
+        "label": "Guia d’estudi · pàgina 31"
+      },
+      "explanation": "En les competències compartides, la guia situa l’exercici de la Generalitat dins el marc de les bases estatals.",
+      "studyReference": {
+        "page": 31,
+        "label": "Temari general · Tema 1 · 1.3 Competències de la Generalitat",
+        "anchor": "atribueixen a la Generalitat la potestat legislativa, la potestat reglamentària i la funció executiva en el marc de les bases que fixi l’Estat"
+      }
+    },
+    {
+      "id": 10,
+      "question": "Com presenta la guia la competència en matèria de medi ambient a Catalunya?",
+      "options": [
+        "Com una competència compartida entre l’Estat i les comunitats autònomes.",
+        "Com una competència exclusiva de l’Estat que exclou normes autonòmiques addicionals.",
+        "Com una competència exclusiva dels municipis.",
+        "Com una competència executiva exclusiva de la Unió Europea."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 31,
+        "label": "Guia d’estudi · pàgina 31"
+      },
+      "explanation": "La guia assenyala que és compartida i que les comunitats autònomes poden establir protecció addicional compatible amb les bases estatals.",
+      "studyReference": {
+        "page": 31,
+        "label": "Temari general · Tema 1 · 1.4 Competència en matèria de medi ambient",
+        "anchor": "La competència en matèria de medi ambient és una competència compartida entre l’Estat espanyol i les comunitats autònomes"
+      }
+    }
+  ]
+}
