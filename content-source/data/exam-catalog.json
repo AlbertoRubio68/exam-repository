@@ -300,6 +300,17 @@
     "pdfFile": "documents/guia-estudi-agentrural.pdf"
   },
   {
+    "id": "tema-general-1-practica",
+    "title": "Tema 1: Temari General · Pràctica original",
+    "subtitle": "Preguntes de pràctica basades en la guia d’estudi",
+    "category": "topic",
+    "questionCount": 10,
+    "durationMinutes": 50,
+    "available": true,
+    "dataFile": "data/topics/tema-general-1-practica.json",
+    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+  },
+  {
     "id": "tema-general-2",
     "title": "Tema 2: Temari General",
     "subtitle": "Pràctica específica del temari general (Tema 2)",
