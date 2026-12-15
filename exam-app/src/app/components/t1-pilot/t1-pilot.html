@@ -1,0 +1,395 @@
+<main class="t1-shell">
+  <header class="t1-header">
+    <div>
+      <p class="eyebrow">Agents Rurals · Pilot privat T1-100</p>
+      <h1>Tema 1 general</h1>
+      <p class="intro">
+        Pilot privat per practicar o fer examen del Tema 1 general sense cronòmetre. La
+        correcció i la conservació dels resultats es resolen al servidor.
+      </p>
+    </div>
+    <a mat-stroked-button routerLink="/catalog">
+      <mat-icon aria-hidden="true">arrow_back</mat-icon>
+      Tornar al catàleg
+    </a>
+  </header>
+
+  @if (noticeMessage(); as notice) {
+    <p class="feedback feedback--notice" role="status" aria-live="polite">
+      <mat-icon aria-hidden="true">info</mat-icon>
+      {{ notice }}
+    </p>
+  }
+  @if (errorMessage(); as error) {
+    <p class="feedback feedback--error" role="alert" aria-live="assertive">
+      <mat-icon aria-hidden="true">error</mat-icon>
+      {{ error }}
+    </p>
+  }
+
+  @if (!authenticated()) {
+    <mat-card class="state-card">
+      <mat-card-header>
+        <mat-card-title>Cal iniciar sessió</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>El pilot privat T1-100 només és accessible amb un compte autoritzat.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <a mat-flat-button color="primary" routerLink="/auth/login" [queryParams]="{ redirect: '/t1-pilot' }">
+          <mat-icon aria-hidden="true">login</mat-icon>
+          Iniciar sessió
+        </a>
+      </mat-card-actions>
+    </mat-card>
+  } @else if (initializing() || (availabilityLoading() && !availability())) {
+    <p class="loading-state" data-testid="pilot-loading">
+      <mat-spinner diameter="24"></mat-spinner>
+      Carregant el pilot…
+    </p>
+  } @else if (accessDenied()) {
+    <mat-card class="state-card" data-testid="access-denied">
+      <mat-card-header>
+        <mat-card-title>Accés restringit</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>
+          El teu compte no té accés actiu al pilot privat T1-100. L’autorització es comprova
+          exclusivament al servidor.
+        </p>
+      </mat-card-content>
+    </mat-card>
+  } @else {
+    @if (!attempt() && !summary()) {
+      <section class="setup-section" aria-labelledby="setup-title">
+        <mat-card class="setup-card">
+          <mat-card-header>
+            <mat-card-title id="setup-title">Nou intent</mat-card-title>
+            <mat-card-subtitle>Examen o estudi · Sense límit de temps</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p class="untimed-note" data-testid="untimed-note">
+              <mat-icon aria-hidden="true">timer_off</mat-icon>
+              Aquest pilot no té cronòmetre ni hora de tancament.
+            </p>
+
+            @if (availability(); as avail) {
+              <p class="availability" data-testid="availability-summary">
+                {{ avail.total }} preguntes al banc · {{ avail.unseen }} encara no vistes
+              </p>
+
+              <fieldset class="option-group">
+                <legend>Mode</legend>
+                <mat-radio-group
+                  [value]="mode()"
+                  (change)="selectMode($event.value)"
+                  aria-label="Mode del pilot"
+                >
+                  <mat-radio-button value="exam" data-testid="mode-exam">Examen</mat-radio-button>
+                  <mat-radio-button value="study" data-testid="mode-study">Estudi</mat-radio-button>
+                </mat-radio-group>
+                <p class="hint">
+                  @if (mode() === 'exam') {
+                    En mode examen no es mostra cap correcció fins que tanquis l’intent.
+                  } @else {
+                    En mode estudi pots comprovar cada resposta; la primera comprovació queda
+                    tancada i la nota no s’aplica.
+                  }
+                </p>
+              </fieldset>
+
+              <fieldset class="option-group">
+                <legend>Nombre de preguntes</legend>
+                @if (visibleSizes().length === 0) {
+                  <p class="hint">No hi ha cap mida disponible amb les preguntes actuals.</p>
+                }
+                <mat-radio-group
+                  [value]="size()"
+                  (change)="selectSize($event.value)"
+                  aria-label="Nombre de preguntes"
+                >
+                  @for (candidate of visibleSizes(); track candidate) {
+                    <mat-radio-button
+                      [value]="candidate"
+                      [attr.data-testid]="'size-' + candidate"
+                    >
+                      {{ candidate }} preguntes
+                    </mat-radio-button>
+                  }
+                </mat-radio-group>
+              </fieldset>
+
+              @if (needsConsent()) {
+                <div class="consent-box" data-testid="consent-box">
+                  <p>
+                    Ja has vist prou preguntes per a aquesta mida. Cal confirmar explícitament que
+                    vols repetir preguntes ja vistes.
+                  </p>
+                  <mat-checkbox
+                    [checked]="consentConfirmed()"
+                    (change)="consentConfirmed.set($event.checked)"
+                    data-testid="consent-checkbox"
+                  >
+                    Confirmo que vull repetir preguntes ja vistes en aquest pilot.
+                  </mat-checkbox>
+                </div>
+              }
+            } @else if (!availabilityLoading()) {
+              <p class="hint">No s’ha pogut carregar la disponibilitat del pilot.</p>
+            }
+          </mat-card-content>
+          <mat-card-actions>
+            <button
+              mat-flat-button
+              color="primary"
+              type="button"
+              data-testid="start-button"
+              [disabled]="!canStart()"
+              (click)="startAttempt()"
+            >
+              <mat-icon aria-hidden="true">play_arrow</mat-icon>
+              {{ starting() ? 'Preparant l’intent…' : 'Començar' }}
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      </section>
+    }
+
+    @if (attempt(); as active) {
+      <section class="attempt-section" aria-label="Intent actiu">
+        <mat-card class="attempt-card">
+          <mat-card-header>
+            <mat-card-title>
+              @if (active.mode === 'exam') {
+                Examen
+              } @else {
+                Estudi
+              }
+              · {{ active.questions.length }} preguntes
+            </mat-card-title>
+            <mat-card-subtitle>
+              Sense límit de temps · Pregunta {{ currentOrdinal() }} de {{ active.questions.length }}
+            </mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <nav class="question-nav" aria-label="Preguntes de l’intent">
+              @for (question of active.questions; track question.ordinal) {
+                <button
+                  mat-stroked-button
+                  type="button"
+                  [class.current]="question.ordinal === currentOrdinal()"
+                  [attr.aria-current]="question.ordinal === currentOrdinal() ? 'step' : null"
+                  [attr.data-testid]="'question-nav-' + question.ordinal"
+                  [disabled]="busy()"
+                  (click)="goToQuestion(question.ordinal)"
+                >
+                  {{ question.ordinal }}
+                  @if (questionHasAnswer(question)) {
+                    <span aria-hidden="true"> ·</span>
+                  }
+                </button>
+              }
+            </nav>
+
+            @if (viewLoading()) {
+              <p class="view-loading" data-testid="view-loading">
+                <mat-spinner diameter="20"></mat-spinner>
+                Carregant la pregunta…
+              </p>
+            }
+
+            @if (currentQuestion(); as question) {
+              <div class="question-block" data-testid="question-block">
+                <h2>Pregunta {{ question.ordinal }}</h2>
+                <p class="prompt" data-testid="question-prompt">{{ question.prompt }}</p>
+                <mat-radio-group
+                  class="options"
+                  [value]="selection()"
+                  (change)="selectOption($event.value)"
+                  [attr.aria-label]="'Opcions de la pregunta ' + question.ordinal"
+                >
+                  @for (option of question.options; track $index) {
+                    <mat-radio-button
+                      [value]="$index"
+                      [disabled]="currentAnswerLocked() || busy()"
+                      [attr.data-testid]="'option-' + $index"
+                    >
+                      {{ option }}
+                    </mat-radio-button>
+                  }
+                </mat-radio-group>
+
+                @if (active.mode === 'study') {
+                  @if (question.firstCheck; as check) {
+                    <p
+                      class="feedback"
+                      [class.feedback--ok]="check.correct"
+                      [class.feedback--error]="!check.correct"
+                      data-testid="check-feedback"
+                      role="status"
+                    >
+                      <mat-icon aria-hidden="true">{{ check.correct ? 'check_circle' : 'cancel' }}</mat-icon>
+                      {{ check.correct ? 'Correcció del servidor: correcta.' : 'Correcció del servidor: incorrecta.' }}
+                    </p>
+                  }
+                }
+
+                <div class="question-actions">
+                  <button
+                    mat-stroked-button
+                    type="button"
+                    data-testid="save-button"
+                    [disabled]="selection() === null || currentAnswerLocked() || busy()"
+                    (click)="saveAnswer()"
+                  >
+                    <mat-icon aria-hidden="true">save</mat-icon>
+                    {{ saving() ? 'Desant…' : 'Guardar resposta' }}
+                  </button>
+                  @if (active.mode === 'study') {
+                    <button
+                      mat-flat-button
+                      color="primary"
+                      type="button"
+                      data-testid="check-button"
+                      [disabled]="selection() === null || currentAnswerLocked() || busy()"
+                      (click)="checkAnswer()"
+                    >
+                      <mat-icon aria-hidden="true">fact_check</mat-icon>
+                      {{ checking() ? 'Comprovant…' : 'Comprovar' }}
+                    </button>
+                  }
+                </div>
+              </div>
+            }
+          </mat-card-content>
+          <mat-card-actions class="submit-actions">
+            <button
+              mat-flat-button
+              color="warn"
+              type="button"
+              data-testid="submit-button"
+              [disabled]="busy()"
+              (click)="submitAttempt()"
+            >
+              <mat-icon aria-hidden="true">task_alt</mat-icon>
+              {{ submitting() ? 'Tancant l’intent…' : 'Tancar i corregir' }}
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      </section>
+    }
+
+    @if (summary(); as result) {
+      <section class="summary-section" aria-label="Resultat de l’intent">
+        <mat-card class="summary-card" data-testid="summary-card">
+          <mat-card-header>
+            <mat-card-title>Intent tancat</mat-card-title>
+            <mat-card-subtitle>
+              @if (summaryMode() === 'study') {
+                Pràctica
+              } @else {
+                Examen
+              }
+              · Sense límit de temps
+            </mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <dl class="summary-grid">
+              <div>
+                <dt>Correctes</dt>
+                <dd data-testid="summary-correct">{{ result.correct }}</dd>
+              </div>
+              <div>
+                <dt>Incorrectes</dt>
+                <dd>{{ result.incorrect }}</dd>
+              </div>
+              <div>
+                <dt>En blanc</dt>
+                <dd>{{ result.blank }}</dd>
+              </div>
+              <div>
+                <dt>Comprovades</dt>
+                <dd>{{ result.checked }}</dd>
+              </div>
+              <div>
+                <dt>Corregides en tancar</dt>
+                <dd>{{ result.gradedAtClose }}</dd>
+              </div>
+              <div>
+                <dt>Nota</dt>
+                <dd data-testid="summary-score">{{ formatSummaryScore(result) }}</dd>
+              </div>
+            </dl>
+            <p class="hint">
+              Tancat el {{ result.completedAt | date: 'short' }}. La correcció i la conservació
+              del resultat són del servidor; no es mostra cap solució ni referència durant
+              l’intent.
+            </p>
+          </mat-card-content>
+          <mat-card-actions>
+            <button
+              mat-flat-button
+              color="primary"
+              type="button"
+              data-testid="new-attempt-button"
+              (click)="returnToSetup()"
+            >
+              Nou intent
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      </section>
+    }
+
+    <section class="history-section" aria-labelledby="history-title">
+      <h2 id="history-title">Historial</h2>
+      <p class="retention-note" data-testid="retention-note">
+        Només es conserva el darrer resultat tancat de cada mode (examen i estudi per separat).
+        Els intents substituïts deixen de ser consultables, però l’historial mínim de preguntes
+        vistes es manté.
+      </p>
+      @if (historyLoading()) {
+        <p class="view-loading" data-testid="history-loading">Carregant l’historial…</p>
+      }
+      @if (historyError(); as historyFailure) {
+        <p class="feedback feedback--error" role="alert">{{ historyFailure }}</p>
+      }
+      <div class="history-grid">
+        <mat-card class="history-card" data-testid="latest-exam">
+          <mat-card-header>
+            <mat-card-title>Darrer examen</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            @if (latestExam(); as latest) {
+              <p>
+                {{ latest.correct }} correctes · {{ latest.incorrect }} incorrectes ·
+                {{ latest.blank }} en blanc
+              </p>
+              <p>Nota: {{ formatSummaryScore(latest) }}</p>
+              <p class="hint">Tancat el {{ latest.completedAt | date: 'short' }}.</p>
+            } @else {
+              <p>Encara no hi ha cap examen tancat.</p>
+            }
+          </mat-card-content>
+        </mat-card>
+        <mat-card class="history-card" data-testid="latest-study">
+          <mat-card-header>
+            <mat-card-title>Darrera pràctica</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            @if (latestStudy(); as latest) {
+              <p>
+                {{ latest.correct }} correctes · {{ latest.incorrect }} incorrectes ·
+                {{ latest.blank }} en blanc
+              </p>
+              <p>{{ latest.checked }} comprovades durant la pràctica</p>
+              <p class="hint">Tancada el {{ latest.completedAt | date: 'short' }}.</p>
+            } @else {
+              <p>Encara no hi ha cap pràctica tancada.</p>
+            }
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </section>
+  }
+</main>

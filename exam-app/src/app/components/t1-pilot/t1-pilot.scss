@@ -1,0 +1,266 @@
+:host {
+  display: block;
+  min-height: 100%;
+}
+
+.t1-shell {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.t1-header,
+.setup-section,
+.attempt-section,
+.summary-section,
+.history-section,
+.state-card,
+.feedback,
+.loading-state {
+  max-width: 68rem;
+  margin-inline: auto;
+}
+
+.t1-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: 1.25rem;
+  background: linear-gradient(120deg, #0e3b58, #075985);
+  color: #fff;
+  box-shadow: 0 1rem 2.5rem rgb(14 59 88 / 18%);
+
+  a {
+    flex-shrink: 0;
+    border-color: rgb(255 255 255 / 65%);
+    color: #fff;
+  }
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: #bae6fd;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 42rem;
+  margin: 0;
+  color: #e0f2fe;
+  line-height: 1.55;
+}
+
+.feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.65rem;
+  background: #ecfdf5;
+  color: #166534;
+  line-height: 1.45;
+}
+
+.feedback--notice {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.feedback--error {
+  background: #fff1f2;
+  color: #9f1239;
+}
+
+.feedback--ok {
+  background: #ecfdf5;
+  color: #166534;
+}
+
+.loading-state,
+.view-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #475569;
+}
+
+.state-card,
+.setup-card,
+.attempt-card,
+.summary-card,
+.history-card {
+  border-radius: 1rem;
+}
+
+.untimed-note {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.65rem;
+  background: #f0f9ff;
+  color: #0c4a6e;
+  font-weight: 600;
+}
+
+.availability {
+  margin: 0 0 1rem;
+  color: #334155;
+  font-weight: 600;
+}
+
+.option-group {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+
+  legend {
+    margin-bottom: 0.55rem;
+    font-weight: 700;
+  }
+
+  mat-radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
+}
+
+.hint {
+  margin: 0.5rem 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.consent-box {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #fff7ed;
+  color: #9a3412;
+
+  p {
+    margin: 0 0 0.75rem;
+    line-height: 1.5;
+  }
+}
+
+.attempt-card mat-card-content,
+.summary-card mat-card-content,
+.setup-card mat-card-content {
+  padding-top: 1rem;
+}
+
+.question-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+
+  button {
+    min-width: 2.75rem;
+
+    &.current {
+      border-color: #075985;
+      background: #e0f2fe;
+      color: #075985;
+      font-weight: 700;
+    }
+  }
+}
+
+.question-block {
+  display: grid;
+  gap: 1rem;
+}
+
+.prompt {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.question-actions,
+.submit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+
+  div {
+    padding: 0.85rem;
+    border-radius: 0.75rem;
+    background: #f1f5f9;
+  }
+
+  dt {
+    color: #64748b;
+    font-size: 0.8rem;
+  }
+
+  dd {
+    margin: 0.25rem 0 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+}
+
+.history-section {
+  margin-top: 2rem;
+
+  h2 {
+    margin: 0 0 0.5rem;
+  }
+}
+
+.retention-note {
+  margin: 0 0 1rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 42rem) {
+  .t1-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .summary-grid,
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+}
