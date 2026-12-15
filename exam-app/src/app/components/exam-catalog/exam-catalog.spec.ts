@@ -289,6 +289,9 @@ describe('ExamCatalogComponent', () => {
     fixture.detectChanges();
     await fixture.whenStable();
     expect(element.querySelector('a[href="/generated"]')).not.toBeNull();
+    const pilotLink = element.querySelector('a[href="/t1-pilot"]');
+    expect(pilotLink).not.toBeNull();
+    expect(pilotLink?.textContent).toContain('Obrir el pilot Tema 1 (100 preguntes)');
     expect(element.textContent ?? '').toContain('Generat 1');
     expect(element.textContent ?? '').toContain('Generat 2');
     expect(element.textContent ?? '').toContain('Generat 10');
@@ -306,6 +309,27 @@ describe('ExamCatalogComponent', () => {
     await fixture.whenStable();
     expect(element.querySelector('button[disabled]')).not.toBeNull();
     expect(element.querySelectorAll('mat-card').length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('navega al piloto T1 desde la pestaña de exámenes autogenerados', async () => {
+    const harness = await RouterTestingHarness.create('/catalog');
+    authChange('SIGNED_IN', session);
+    harness.detectChanges();
+    const router = TestBed.inject(Router);
+    const tabs = harness.routeNativeElement?.querySelectorAll<HTMLElement>('[role="tab"]');
+    tabs?.[2].click();
+    harness.detectChanges();
+    await harness.fixture.whenStable();
+
+    const pilotLink = harness.routeNativeElement?.querySelector(
+      'a[href="/t1-pilot"]',
+    ) as HTMLAnchorElement | null;
+    expect(pilotLink).not.toBeNull();
+    expect(pilotLink?.textContent).toContain('Obrir el pilot Tema 1 (100 preguntes)');
+    pilotLink?.click();
+    await harness.fixture.whenStable();
+
+    expect(router.url).toBe('/t1-pilot');
   });
 
   it('ordena los exámenes por tema de forma alfanumérica por id', async () => {
