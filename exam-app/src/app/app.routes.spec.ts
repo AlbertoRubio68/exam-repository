@@ -32,14 +32,17 @@ describe('app routes', () => {
     expect(billingComponent).not.toBe(examComponent);
   });
 
-  it('protege el runner y billing, incluye retornos de Checkout y ofrece autenticación', () => {
+  it('protege el runner, billing y el piloto privado T1-100, incluye retornos de Checkout y ofrece autenticación', () => {
     const examRoute = routes.find((route) => route.path === 'exam/:examId');
     const billingRoute = routes.find((route) => route.path === 'billing');
     const successRoute = routes.find((route) => route.path === 'billing/success');
     const cancelRoute = routes.find((route) => route.path === 'billing/cancel');
+    const t1PilotRoute = routes.find((route) => route.path === 't1-pilot');
 
     expect(examRoute?.canActivate).toContain(authGuard);
     expect(billingRoute?.canActivate).toContain(authGuard);
+    expect(t1PilotRoute?.canActivate).toContain(authGuard);
+    expect(t1PilotRoute?.loadComponent).toBeTypeOf('function');
     expect(successRoute).toMatchObject({ canActivate: [authGuard], data: { billingStatus: 'success' } });
     expect(cancelRoute).toMatchObject({ canActivate: [authGuard], data: { billingStatus: 'cancel' } });
     expect(routes.find((route) => route.path === 'auth/login')?.loadComponent).toBeTypeOf(
