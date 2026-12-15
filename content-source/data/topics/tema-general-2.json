@@ -44,6 +44,286 @@
         "label": "Temari general · Tema 2 · 2.4 Els departaments: estructura i atribucions",
         "anchor": "carreteres, els ferrocarrils, els ports i aeroports. • La mobilitat i el transport. • Les polítiques de muntanya i del litoral. • L’atenció ciutadana i la informació de serveis i els programes de l’Administració, així com la coordinació i direcció dels sistemes d’informació. • La direcció de les"
       }
+    },
+    {
+      "question": "D’acord amb l’article 8 de la Llei 13/1989, de 14 de desembre, d’organització, procediment i règim jurídic de l’Administració de la Generalitat de Catalunya, els òrgans centrals de l’Administració de la Generalitat són:",
+      "options": [
+        "Aquells que tenen competències relacionades amb l’acció exterior.",
+        "Els òrgans consultius del Govern.",
+        "Aquells la competència dels quals s’estén a tot el territori de Catalunya.",
+        "Aquells que tenen la seva seu a la capital de Catalunya."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 20
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 20,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 37,
+          "label": "Guia d'estudi · pàgina 37",
+          "heading": "Tema 2",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’Estatut d’Autonomia de Catalunya, el Govern pot dictar normes amb rang de llei per:",
+      "options": [
+        "Delegació del Parlament.",
+        "Delegació del Poder Judicial.",
+        "Avocació del Parlament.",
+        "Competència pròpia."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 21
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 21,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 37,
+          "label": "Guia d'estudi · pàgina 37",
+          "heading": "Tema 2",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina d’aquestes atribucions dels delegats del Govern a les comunitats autònomes NO és correcta, d’acord amb la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic?",
+      "options": [
+        "Són òrgans directius amb rang de sub-director general que depenen orgànicament del president del Govern i funcionalment del ministeri competent per raó de la matèria.",
+        "Nomenen els sub-delegats del Govern a les províncies del seu àmbit d’actuació.",
+        "Dirigeixen i supervisen l’Administració general de l’Estat al territori de la respectiva comunitat autònoma.",
+        "Representen el Govern de la nació al territori de la respectiva comunitat autònoma."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 37,
+        "label": "Guia d'estudi · pàgina 37",
+        "anchor": "eficiència de la Generalitat, dels ens locals i de la resta del sector públic de Catalunya. Depèn orgànicament del Parlament, exerceix les seves funcions per delegació d’aquest i amb plena autonomia organitzativa, funcional i pressupostària, d’acord amb les lleis (article 80 EAC). 2.2.7. El Consell de l’Audiovisual",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 54
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 54,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 37,
+          "label": "Guia d'estudi · pàgina 37",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quines sales formen part del Tribunal Superior de Justícia de Catalunya d’acord amb la Llei orgànica 6/1985, d’1 de juliol, del poder judicial?",
+      "options": [
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Social.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Mercantil.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala d’Apelꞏlació.",
+        "La Sala Civil i Penal, la Sala Contenciosa Administrativa i la Sala Militar."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 18"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 63
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 63,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 35,
+          "label": "Guia d'estudi · pàgina 35",
+          "heading": "Tema 2",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb La Llei 13/2008, del 5 de novembre, de la presidència de la Generalitat, el president o presidenta de la Generalitat per quines causes cessa del càrrec? Marca la resposta INCORRECTA.",
+      "options": [
+        "Aprovació d'una moció de censura o denegació d'una qüestió de confiança.",
+        "Defunció.",
+        "Faltes repetides i injustificades d'assistència o puntualitat al Parlament.",
+        "Condemna penal ferma que comporti la inhabilitació per a l'exercici de càrrecs públics."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 7
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 7,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 35,
+          "label": "Guia d'estudi · pàgina 35",
+          "heading": "Tema 2",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, quan es pot iniciar d'ofici un procediment administratiu?",
+      "options": [
+        "Amb la signatura del sol·licitant o acreditació de l'autenticitat de la seva voluntat expressada per qualsevol mitjà.",
+        "Per denúncia, és a dir, per un acte d’una persona que, en compliment o no d'una obligació legal, posa en coneixement d'un òrgan administratiu l'existència d'un fet determinat que pugui justificar la iniciació d'ofici d'un procediment administratiu.",
+        "A instància de part interessada quan és el mateix interessat qui requereix de l’Administració que dicti una resolució en un determinat sentit.",
+        "Quan hi ha la impossibilitat material de continuar-lo per causes sobrevingudes."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 50,
+        "label": "Guia d'estudi · pàgina 50",
+        "anchor": "posa en coneixement d’un òrgan administratiu l’existència d’un fet determinat que pugui justificar la iniciació d’ofici d’un procediment administratiu (article 62 LPACAP). 2. Els procediments s’inicien a instància de part interessada quan és el mateix interessat qui requereix a l’Administració que",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 36
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 36,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 50,
+          "label": "Guia d'estudi · pàgina 50",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei 13/1989, d'organització, procediment i règim jurídic de l'Administració de la Generalitat de Catalunya, quina és la segona autoritat d'un departament després del conseller?",
+      "options": [
+        "El director general.",
+        "El secretari general.",
+        "El vicepresident del Govern.",
+        "El director de serveis."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 38,
+        "label": "Guia d'estudi · pàgina 38",
+        "anchor": "creació, la modificació, la supressió, l’agrupació, la divisió i el canvi de denominació de la secretaria general adjunta, de les secretaries sectorials i de les direccions generals s’acorden per un decret del Govern (article 11 de la Llei 13/1989). b. Conseller. Sense perjudici de les facultats que li",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 30
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 30,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 38,
+          "label": "Guia d'estudi · pàgina 38",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

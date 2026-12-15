@@ -65,6 +65,526 @@
         "label": "Temari específic · Tema 11 · 11.1 Protecció i gestió de les forests: normativa i regulació d’aplicació a Catalunya",
         "anchor": "mbargables. Les vies pecuàries es denominen, amb caràcter general: canyades, carrerades i viaranys. a) Les canyades són les vies l’amplada de les quals no excedeix els 75 metres. b) Són carrerades, quan la seva amplada no sobrepassa els 37,5 metres. c) Viaranys són le"
       }
+    },
+    {
+      "question": "D’acord amb la Llei 3/1995, de 23 de març, de vies pecuàries, per raons d’interès públic i, de manera excepcional i motivada, per raons d’interès particular, es podran autoritzar ocupacions de caràcter temporal, sempre que aquestes ocupacions no alterin el trànsit ramader ni impedeixin els altres usos compatibles o complementaris, amb una durada màxima de:",
+      "options": [
+        "2 anys.",
+        "1 any.",
+        "5 anys.",
+        "10 anys."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 367,
+        "label": "Guia d'estudi · pàgina 367",
+        "anchor": "excepcionalment i de manera motivada, per raons d’interès particular, es poden autoritzar ocupacions de caràcter temporal, sempre que aquestes ocupacions no alterin el trànsit ramader, ni impedeixin els altres usos compatibles o complementaris amb aquell. En tot cas, aquestes ocupacions no poden tenir",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 25
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 25,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 367,
+          "label": "Guia d'estudi · pàgina 367",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, quan una solꞏlicitud és estimada per silenci administratiu, la resolució expressa posterior a la producció de l’acte:",
+      "options": [
+        "Només es pot dictar en cas de denegació de la solꞏlicitud.",
+        "No es pot dictar en cap cas.",
+        "Només es pot dictar si és confirmatòria.",
+        "Es pot dictar sempre i sense cap vinculació al sentit del silenci."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 387,
+        "label": "Guia d'estudi · pàgina 387",
+        "anchor": "sense que s’hagi dictat i notificat la resolució expressa legitima l’interessat a entendre estimada la seva sol·licitud per silenci administratiu. En l’autorització s’han d’especificar les condicions tècniques que han de regir els aprofitaments. La resolució de desestimació ha de ser motivada. Contra",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 26
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 26,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 387,
+          "label": "Guia d'estudi · pàgina 387",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin tipus d’infracció representa l’actuació forestal que comporta una alteració substancial dels terrenys forestals, sempre que hi hagi la possibilitat de reparació de la realitat física alterada, segons la Llei 6/1988, de 30 de març, forestal de Catalunya?",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 52
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 52,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 372,
+          "label": "Guia d'estudi · pàgina 372",
+          "heading": "Tema 11",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei 6/1988, de 30 de març, forestal de Catalunya, en els terrenys forestals, la manca de resolució expressa d’una rompuda de terrenys per a l’establiment d’activitats agropecuàries:",
+      "options": [
+        "Té efectes estimatoris per a les rompudes en superfícies majors de 1.000 m² en zones incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes en superfícies que afecten espais naturals de protecció especial.",
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones no incloses en la xarxa Natura 2000.",
+        "Té efectes estimatoris per a les rompudes de fins a 1.000 m² en zones incloses en la xarxa Natura 2000."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 362,
+        "label": "Guia d'estudi · pàgina 362",
+        "anchor": "expressa en el termini de tres mesos des de la presentació de la sol·licitud té efectes estimatoris quan es fan en superfícies forestals isolades inferiors a 1.000 m2 i per a les rompudes de fins a 1.000 m2 en zones no incloses en la Xarxa Natura 2000, en què l’Administració dugui a terme actuacions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 67
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 67,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 362,
+          "label": "Guia d'estudi · pàgina 362",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 43/2003, de 21 de novembre, de forests, la repoblació mitjançant sembra o plantació d'espècies de vegetació forestal, d'un terreny que era agrícola o estava dedicat a altres usos no forestals, s’anomena:",
+      "options": [
+        "Reforestació.",
+        "Aforestació.",
+        "Aprofitament forestal.",
+        "Canvi de l'ús forestal."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 6"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 16
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 16,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 359,
+          "label": "Guia d'estudi · pàgina 359",
+          "heading": "Tema 11",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Una Unitat d'Agents rurals fa una inspecció en un terreny on el propietari ha talat, sense autorització, diversos arbres situats en una via pecuària que passa per la seva propietat. Segons la Llei 3/1995, de 23 de març, de vies pecuàries, quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Cal denunciar-lo per una infracció lleu.",
+        "Cal denunciar-lo per una infracció molt greu.",
+        "Cal denunciar-lo per una infracció greu.",
+        "No cal fer res. No es motiu de denúncia."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 373,
+        "label": "Guia d'estudi · pàgina 373",
+        "anchor": "infraccions greus: a) La rompuda o plantació no autoritzada que es faci en qualsevol via pecuària. b) La realització d’abocaments o el vessament de residus en l’àmbit delimitat d’una via pecuària. c) La tallada o tala no autoritzada dels arbres que hi hagi a les vies pecuàries. d) L’aprofitament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 59
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 59,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 373,
+          "label": "Guia d'estudi · pàgina 373",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 6/1988, de 30 de març, forestal de Catalunya, són terrenys forestals o forests:",
+      "options": [
+        "Els sòls qualificats legalment com a urbans o com a urbanitzables programats",
+        "Les superfícies destinades al conreu d'arbres ornamentals.",
+        "Les superfícies poblades d'arbres isolats o de plantacions lineals.",
+        "Els erms que, per les seves característiques, siguin adequats per a l'aforestació o la reforestació."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 70
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 70,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 359,
+          "label": "Guia d'estudi · pàgina 359",
+          "heading": "Tema 11",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La usucapió o prescripció adquisitiva de les forests patrimonials només es dona mitjançant la possessió en concepte de propietari, pública, pacífica i no interrompuda durant:",
+      "options": [
+        "20 anys.",
+        "30 anys.",
+        "40 anys.",
+        "25 anys."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 375,
+        "label": "Guia d'estudi · pàgina 375",
+        "anchor": "patrimonials Són forests patrimonials les de propietat pública que no siguin demanials. La usucapió o prescripció adquisitiva de les forests patrimonials només es dona mitjançant la possessió en concepte de propietari, pública, pacífica i no interrompuda durant 30 anys. S’entén interrompuda la possessió",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 76
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 76,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 375,
+          "label": "Guia d'estudi · pàgina 375",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Qui nomena el director o la directora de l'Agència Catalana de l'Aigua (ACA)?",
+      "options": [
+        "El conseller o consellera del departament competent en matèria de medi ambient, a proposta del president del Consell d'Administració.",
+        "El president del Consell d'Administració, a proposta de la sessió plenària dels òrgans de govern, gestió i assessorament i participació.",
+        "El president del Parlament, a proposta del Govern de la Generalitat.",
+        "El Govern de la Generalitat, a proposta del president del Consell d'Administració."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 4
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 4,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 366,
+          "label": "Guia d'estudi · pàgina 366",
+          "heading": "Tema 11",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la unitat mínima forestal (UMF) a Catalunya?",
+      "options": [
+        "100 hectàrees.",
+        "25 hectàrees.",
+        "50 hectàrees.",
+        "10 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 361,
+        "label": "Guia d'estudi · pàgina 361",
+        "anchor": "l’alienació en el Registre de la Propietat. 11.1.6. Límit a la segregació de forests La unitat mínima forestal (UMF) és de 25 ha per a totes les comarques catalanes; en queden exclosos els terrenys forestals temporals. Són indivisibles, excepte per causa no imputable al propietari, les parcel·les",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 13
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 13,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 361,
+          "label": "Guia d'estudi · pàgina 361",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin és el període màxim excepcional de vigència d'un instrument d'ordenació forestal (IOF)?",
+      "options": [
+        "30 anys.",
+        "15 anys.",
+        "35 anys.",
+        "20 anys."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 365,
+        "label": "Guia d'estudi · pàgina 365",
+        "anchor": "dels PTGMFc que inclouen únicament terrenys privats correspon al Consell Rector del CPF. La vigència dels IOF és de 15 a 20 anys. Excepcionalment i per causes motivades, podrà arribar fins a 30 anys. Abans del termini de finalització de la vigència de l’IOF, la persona promotora pot sol·licitar-ne la",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 15
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 15,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 365,
+          "label": "Guia d'estudi · pàgina 365",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l'Ordre ARP122/2017, per la qual es regulen els instruments d'ordenació forestal, quin és el termini per comunicar l'inici d'aprofitaments de fusta inclosos en un instrument d'ordenació forestal?",
+      "options": [
+        "5 dies abans.",
+        "15 dies abans.",
+        "10 dies abans.",
+        "No cal comunicar-ho."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 365,
+        "label": "Guia d'estudi · pàgina 365",
+        "anchor": "la persona promotora pot sol·licitar-ne la pròrroga com a màxim per la meitat del període inicial de la seva aprovació. La sol·licitud de pròrroga ha de ser valorada per l’òrgan competent. L’aprovació o denegació de la pròrroga ha de ser motivada i comunicada dins del termini de vigència. L’inici",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 39
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 39,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 365,
+          "label": "Guia d'estudi · pàgina 365",
+          "heading": "Tema 11",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina de les forests següents, d'acord amb la Llei 43/2003, de forests, té la consideració de forests protectores?",
+      "options": [
+        "Les forests demanials essencials per a la protecció del sòl contra els processos d'erosió i incloses al Catàleg d'utilitat pública.",
+        "Les forests privades essencials per a la protecció del sòl contra els processos d'erosió.",
+        "Les forests patrimonials de la Generalitat de Catalunya.",
+        "Les forests veïnals públiques."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 16,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 41
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 41,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 375,
+          "label": "Guia d'estudi · pàgina 375",
+          "heading": "Tema 11",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

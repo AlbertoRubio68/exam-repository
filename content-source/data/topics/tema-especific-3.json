@@ -66,6 +66,566 @@
         "label": "Temari específic · Tema 3 · 3.5 Infraccions",
         "anchor": "ls indicadors de la condició cine- gètica d’un terreny, per induir-hi a error. c. Els qui cacin de nit, amb armes de foc o accionades per gas o aire comprimit, auxiliant-se amb els focus d’un vehicle de motor o amb qualsevol altre dispositiu que emeti llum artificial. d."
       }
+    },
+    {
+      "question": "D’acord amb el Decret 2612/1974, de 9 d’agost, pel que es reglamenta el funcionament de les reserves nacionals de caça, aquestes són grans espais d’importants característiques naturals i de gestió pública on només hi poden caçar:",
+      "options": [
+        "Els caçadors que participen d’una subhasta o d’un concurs públic, independentment del seu origen, mitjançant el pagament d’un preu superior al valor de sortida fixat.",
+        "Els caçadors que tinguin la consideració de caçadors locals, i socis de societats de caçadors locals, autonòmics, europeus o internacionals.",
+        "Els caçadors locals o de les societats de caçadors locals i els titulars de les àrees privades de caça.",
+        "Els caçadors autoritzats excepcionalment, quan hi ha danys a les collites."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 155,
+        "label": "Guia d'estudi · pàgina 155",
+        "anchor": "han de col·locar les parades de manera que quedin sempre protegides dels trets dels altres caçadors, i s’ha de procurar aprofitar a aquest efecte els accidents del terreny. Si no n’hi ha, els llocs s’han de situar a més de 250 metres. Cada cap de colla ha d’explicar abans de començar la cacera a totes",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 9
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 9,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 155,
+          "label": "Guia d'estudi · pàgina 155",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 7 de la Directiva 2009/147/CE, de 30 de novembre, relativa a la conservació de les aus silvestres, les espècies incloses al seu annex II NO podran ser caçades:",
+      "options": [
+        "Durant el trajecte als seus llocs d’hivernada ni durant els diferents estats de muda i recuperació després de la reproducció.",
+        "Durant els diferents estats de reproducció i de cria, ni durant el trajecte de retorn als seus llocs de nidificació.",
+        "Durant les seves migracions ni si es tracta d’espècies amb un estat deficient de conservació.",
+        "Durant les seves migracions, tant vers els llocs de cria com els d’hivernada, ni en els llocs de descans i els llocs de concentració."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 19
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 19,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 147,
+          "label": "Guia d'estudi · pàgina 147",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "En quina de les respostes següents totes les espècies són cinegètiques, d’acord amb l’Ordre de 17 de juny de 1999, per la qual s'estableixen les espècies que poden ser objecte de caça a Catalunya?",
+      "options": [
+        "El cabirol, la guineu, la perdiu xerra, la llebre ibèrica i la fotja.",
+        "El porc vietnamita, el conill, el visó americà, la garsa i la griva cerdana.",
+        "L’isard, la ganga, la perdiu roja, el becadell sord i la gavina riallera.",
+        "La perdiu xerra, la merla, l’ànec fosc, la geneta i el corb."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 12"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 36
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 36,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 174,
+          "label": "Guia d'estudi · pàgina 174",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Una persona física causa un incendi forestal. En quin dels casos següents NO comporta una responsabilitat penal?",
+      "options": [
+        "Quan la persona física no el volia provocar, però ha incomplert les mesures obligatòries preventives i aquelles més bàsiques que qualsevol ciutadà coneix.",
+        "Quan la persona física no el volia provocar, tot i ser conscient que, en fer l’activitat de risc, era probable que es produís.",
+        "Quan la persona física no el volia provocar i ha estat conseqüència d’una imprudència lleu en fer una activitat de risc permesa.",
+        "Quan la persona física el volia provocar, però les circumstàncies han aturat l’incendi quan només havia cremat 0,2 ha i, per tant, no ha posat en perill la vida o la integritat física de les persones."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 187,
+        "label": "Guia d'estudi · pàgina 187",
+        "anchor": "infraccions tipificades en la Llei estatal 1/1970, de 4 d’abril, de caça, se sancionen amb: 4. Lleus: de 60 a 300 € 5. Menys greus: de 301 a 1.000 € 6. Greus: de 1.001 a 3.000 € 7. Molt greus: de 3.001 a 120.000 € 3.5.3. Comisos i retirada d’armes Qualsevol delicte o infracció administrativa comporta",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 74
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 74,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 187,
+          "label": "Guia d'estudi · pàgina 187",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Com s'anomena la caça dinàmica, col·lectiva, en la qual un grup de persones (a Catalunya, normalment de 4 a 6), amb o sense gossos, proveïdes d’escopeta van caminant i movent les peces de caça cap endavant, en una formació en forma de C, amb les persones de les puntes més avançades que la resta?",
+      "options": [
+        "Modalitat de batuda.",
+        "Modalitat al salt.",
+        "Modalitat d’acostament.",
+        "Modalitat a mà."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 166,
+        "label": "Guia d'estudi · pàgina 166",
+        "anchor": "gossos. • Al salt: caça dinàmica, en la qual una persona proveïda d’escopeta, o dues, van caminant amb un o diversos gossos de caça (de mostra en el cas la ploma, o podencs en el cas el pèl). Es practica fonamentalment en solitari amb l’ajuda del gos, que busca els exemplars per tal de sorprendre",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 2
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 2,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 166,
+          "label": "Guia d'estudi · pàgina 166",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Els gossos que es fan servir en les modalitats de caça són de diferents tipologies. Els gossos que, en trobar la peça, queden paralitzats fins que la peça marxa o arriba la persona caçadora i li mana guiar cap on hi ha la peça són del tipus:",
+      "options": [
+        "Gossos aixecadors o springer.",
+        "Gossos cobradors o retrievers.",
+        "Gossos de llodriguera o cau.",
+        "Gossos de mostra."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 150,
+        "label": "Guia d'estudi · pàgina 150",
+        "anchor": "caça són de diverses tipologies: Gossos de mostra: gossos que en trobar la peça queden paralitzats fins que la peça marxa o arriba la persona caçadora i li mana guiar cap on hi ha la peça. N’hi ha de britànics, com ara els setters (anglès, irlandès i Gordon o escocès) i el pòinter, o continentals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 9
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 9,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 150,
+          "label": "Guia d'estudi · pàgina 150",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Per obtenir la llicència de caça, la persona menor d'edat no emancipada necessitarà:",
+      "options": [
+        "Ser major de dotze anys i omplir un qüestionari de responsabilitat civil.",
+        "Ser major de catorze anys i l’autorització escrita de la persona que la representi legalment.",
+        "Ser major de catorze anys i l’autorització prèvia de la Intervenció d'armes de la Guàrdia Civil.",
+        "Una persona menor d'edat no pot obtenir una llicència de caça."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 5"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 10
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 10,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 148,
+          "label": "Guia d'estudi · pàgina 148",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina d'aquestes espècies no cinegètiques poden ser objecte de caça si l'estat de les seves poblacions en permet un aprofitament cinegètic, d'acord amb l'Ordre de 17 de juny de 1999, per la qual s'estableixen les espècies que poden ser objecte de caça a Catalunya?",
+      "options": [
+        "Merla ( Turdus merula), polla d’aigua ( Gallinula chloropus), corb ( Corvus corax).",
+        "Ànec xiulador ( Anas penelope), polla d’aigua ( Gallinula chloropus), corb ( Corvus corax).",
+        "Tudó ( Columba palumbus), xixella ( Columba oenas), pardal comú ( Passer domesticus).",
+        "Pardal comú ( Passer domesticus), polla d’aigua ( Gallinula chloropus) , ànec xiulador ( Anas penelope)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 29
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 29,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 175,
+          "label": "Guia d'estudi · pàgina 175",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Per l'impacte que les poblacions de conill de bosc causen als conreus i les infraestructures agràries, es prohibeixen l'alliberament i les repoblacions d'aquesta espècie a les comarques de:",
+      "options": [
+        "El Gironès, Lleida i Tarragona.",
+        "La Terra Alta, Tarragona i Osona.",
+        "Lleida, Tarragona i les Terres de l'Ebre.",
+        "Les Terres de l'Ebre, Lleida, Tarragona i el Gironès."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 162,
+        "label": "Guia d'estudi · pàgina 162",
+        "anchor": "perjudiqui els conreus ni la fauna protegida. Per l’impacte que les poblacions de conill de bosc causen als conreus i les infraestructures agràries, es prohibeixen l’alliberament i les repoblacions d’aquesta espècie a les comarques de Lleida, Tarragona i les Terres de l’Ebre. En resten excloses les autoritzacions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 39
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 39,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 162,
+          "label": "Guia d'estudi · pàgina 162",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Les superfícies mínimes per construir àrees privades de caça, quan pertanyin a una sola persona titular, seran de:",
+      "options": [
+        "250 hectàrees, si l'objecte principal de l'aprofitament cinegètic és la caça menor, i de 800 hectàrees, si es tracta de caça major.",
+        "400 hectàrees, si l'objecte principal de l'aprofitament cinegètic és la caça menor, i de 800 hectàrees, si es tracta de caça major.",
+        "300 hectàrees, si l'objecte principal de l'aprofitament cinegètic és la caça menor, i de 500 hectàrees, si es tracta de caça major.",
+        "250 hectàrees, si l'objecte principal de l'aprofitament cinegètic és la caça menor, i de 500 hectàrees, si es tracta de caça major."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 42
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 42,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 172,
+          "label": "Guia d'estudi · pàgina 172",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 48 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina de les accions següents constitueix una infracció administrativa menys greu?",
+      "options": [
+        "Caçar de nit amb armes de foc auxiliant-se amb els focus d'un vehicle de motor.",
+        "Impedir a l'autoritat o als agents de la mateixa l'accés a terrenys rurals tancats.",
+        "Utilitzar explosius amb fins de caça, quan formin part de municions no autoritzades.",
+        "Caçar sense llicència."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 12"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 29
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 29,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 187,
+          "label": "Guia d'estudi · pàgina 187",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb l'article 16 de la Llei 1/1970, de caça, quina és la superfície mínima per constituir una àrea privada de caça quan pertany a diversos titulars associats i l'objecte principal de l'aprofitament cinegètic és la caça menor?",
+      "options": [
+        "1.000 hectàrees.",
+        "500 hectàrees.",
+        "750 hectàrees.",
+        "250 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 32
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 32,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 172,
+          "label": "Guia d'estudi · pàgina 172",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 22 de la Llei 1/1970, de caça, quan un caçador fereix una peça de caça menor en terrenys on li és permès caçar i aquesta peça entra en un terreny obert sotmès a règim cinegètic especial, què ha de fer el caçador per poder cobrar- la?",
+      "options": [
+        "No pot entrar en cap cas al terreny aliè, i perd el dret sobre la peça ferida.",
+        "Necessita sempre el permís del titular de la finca, independentment d'on es trobi la peça.",
+        "Pot entrar a cobrar la peça sense armes ni gossos, sense necessitat de permís, si la peça es troba en un lloc visible des del límit.",
+        "Pot entrar lliurement al terreny aliè per cobrar la peça, sempre que ho faci amb l'arma descarregada."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 16,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 44
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 44,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 148,
+          "label": "Guia d'estudi · pàgina 148",
+          "heading": "Tema 3",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 10 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina és la distància màxima a la qual es poden col·locar els cartells indicadors contigus que senyalitzen un terreny sotmès a règim cinegètic especial, sense circumstàncies topogràfiques o orogràfiques especials?",
+      "options": [
+        "50 metres.",
+        "200 metres",
+        "100 metres.",
+        "250 metres."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 168,
+        "label": "Guia d'estudi · pàgina 168",
+        "anchor": "separació entre cartells contigus excedeixi els 100 metres. Quan intervinguin circumstàncies topogràfiques o orogràfiques especials, el departament competent en matèria d’activitats cinegètiques, a petició de part interessada, pot autoritzar la col·locació de cartells la separació dels quals no s’ajusti",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 17,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 48
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 48,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 168,
+          "label": "Guia d'estudi · pàgina 168",
+          "heading": "Tema 3",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

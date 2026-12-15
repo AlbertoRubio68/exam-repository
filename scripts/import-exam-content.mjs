@@ -14,6 +14,14 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { basename, dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  validateCatalogItem,
+  validateExamConfig,
+} from "./exam-content-validation.mjs";
+import {
+  verifyStudyReferenceReport,
+  verifyStudyReferences,
+} from "./study-reference-validation.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const BUCKET = "exam-content";
@@ -54,35 +62,6 @@ async function filePayload(path) {
     bytes,
     checksum: createHash("sha256").update(bytes).digest("hex"),
   };
-}
-
-function stableId(value) {
-  return String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-}
-
-function assertExam(exam, item) {
-  if (
-    !exam ||
-    stableId(exam.examId) !== stableId(item.id) ||
-    !Array.isArray(exam.questions)
-  ) {
-    throw new Error(`El JSON ${item.id} no cumple el esquema ExamConfig`);
-  }
-  if (exam.questions.length !== item.questionCount) {
-    throw new Error(
-      `${item.id}: el catálogo declara ${item.questionCount} preguntas y el JSON contiene ${exam.questions.length}`,
-    );
-  }
-  for (const question of exam.questions) {
-    if (!question.studyReference?.page || !question.studyReference?.anchor) {
-      throw new Error(
-        `${item.id}: pregunta ${question.id} sin studyReference completa`,
-      );
-    }
-  }
 }
 
 async function request(url, options = {}) {
@@ -192,6 +171,8 @@ async function clearCurrentVersion(url, serviceRole, examId, dryRun) {
 }
 
 const args = parseArgs(process.argv.slice(2));
+await verifyStudyReferences({ sourceRoot: args.source });
+await verifyStudyReferenceReport({ sourceRoot: args.source });
 const supabaseUrl = (process.env.SUPABASE_URL ?? "").replace(/\/$/, "");
 const serviceRole = process.env.SUPABASE_SERVICE_ROLE_KEY;
 if (!supabaseUrl && !args.dryRun) throw new Error("Falta SUPABASE_URL");
@@ -217,9 +198,8 @@ for (const item of catalog) {
     throw new Error(`Identificador de catálogo inválido: ${item.id}`);
   }
   ids.add(item.id);
-  const sourcePath = safeSourcePath(args.source, item.dataFile);
-  const exam = await readJson(sourcePath);
-  assertExam(exam, item);
+  const exam = await validateCatalogItem(item, args.source);
+  validateExamConfig(exam, item);
   // Legacy topic files use accented ids. The catalog id is the stable route and
   // database key; all question data and references are kept unchanged.
   const importedExam = { ...exam, examId: item.id };
@@ -239,6 +219,17 @@ for (const item of catalog) {
     pdfChecksum = pdf.checksum;
   }
 
+  let correctionPdf = null;
+  let correctionPdfPath = null;
+  let correctionPdfChecksum = null;
+  if (item.correctionPdfFile) {
+    correctionPdf = await filePayload(
+      safeSourcePath(args.source, item.correctionPdfFile),
+    );
+    correctionPdfPath = `corrections/${item.id}/${basename(item.correctionPdfFile)}`;
+    correctionPdfChecksum = correctionPdf.checksum;
+  }
+
   entries.push({
     item,
     exam,
@@ -247,6 +238,9 @@ for (const item of catalog) {
     pdf,
     pdfPath,
     pdfChecksum,
+    correctionPdf,
+    correctionPdfPath,
+    correctionPdfChecksum,
   });
 }
 
@@ -298,6 +292,16 @@ for (const entry of entries) {
       args.dryRun,
     );
   }
+  if (entry.correctionPdf && entry.correctionPdfPath) {
+    await upload(
+      supabaseUrl,
+      serviceRole,
+      entry.correctionPdfPath,
+      entry.correctionPdf,
+      "application/pdf",
+      args.dryRun,
+    );
+  }
 }
 
 // The catalog row must exist before exam_versions because of its foreign key.
@@ -324,13 +328,16 @@ await upsert(
   args.dryRun,
 );
 
-const imported = entries.map(({ item, exam, contentPayload, pdfChecksum }) => ({
-  id: item.id,
-  questions: exam.questions.length,
-  contentChecksum: contentPayload.checksum,
-  pdfChecksum,
-  studyPdfChecksum: guide.checksum,
-}));
+const imported = entries.map(
+  ({ item, exam, contentPayload, pdfChecksum, correctionPdfChecksum }) => ({
+    id: item.id,
+    questions: exam.questions.length,
+    contentChecksum: contentPayload.checksum,
+    pdfChecksum,
+    correctionPdfChecksum,
+    studyPdfChecksum: guide.checksum,
+  }),
+);
 
 console.log(
   JSON.stringify(

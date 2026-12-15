@@ -44,6 +44,366 @@
         "label": "Temari específic · Tema 9 · 9.5 El Pla Alfa",
         "anchor": "itats agrícoles i l’ús de barbacoes en les àrees de lleure existents, podent, fins i tot, restringir l’accés als principals massissos muntanyosos. 9.5.5. Efectes sobre els efectius del Cos d’Agents Rurals L’activació de cada nivell comporta un grau de mobilització dels efectius i permet establir el des"
       }
+    },
+    {
+      "question": "En quins grups d’actuació del Pla especial d’emergències per incendis forestals de Catalunya (INFOCAT) participa el Cos d’Agents Rurals?",
+      "options": [
+        "El d’intervenció, el d’ordre i el logístic.",
+        "El d’intervenció, el d’avaluació dels incendis forestals i dels riscos associats i el logístic.",
+        "El d’intervenció, el de coordinació municipal i el d’ordre.",
+        "El d’intervenció, el d’avaluació dels incendis forestals i dels riscos associats i el d’ordre."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 337,
+        "label": "Guia d'estudi · pàgina 337",
+        "anchor": "Intervenció, del Grup d’Ordre i del Grup d’Avaluació dels Incendis Forestals i dels Riscos Associats. 9.3.7. Centres i altres elements definits en el Pla INFOCAT • Centre de Comandament Avançat (CCA): aquest centre s’ubica en un lloc segur i proper a l’emergència i és des d’on es coordinen in situ",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 38
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 38,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 337,
+          "label": "Guia d'estudi · pàgina 337",
+          "heading": "Tema 9",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Un jardiner demana informació al Cos d’Agents Rurals per poder cremar restes vegetals d’esporga del jardí, en una parcelꞏla d’urbanització a 100 m de terreny forestal, el dia 15 de març. Quina és la informació correcta?",
+      "options": [
+        "Cal presentar la comunicació de fer foc, netejar la circumferència de 3,5 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent i les flames no poden superar els 3 m d’alçada.",
+        "Cal disposar d’autorització per fer foc, netejar la circumferència de 3 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent, les flames no poden superar els 3,5 m d’alçada i només es podrà cremar durant el dia.",
+        "Cal disposar d’autorització per fer foc, netejar la circumferència de 3,5 m de radi fins a descobrir el sòl, no iniciar la crema si fa vent i les flames no poden superar els 3 m d’alçada.",
+        "No pot disposar d’autorització perquè la crema de residus és prohibida."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 69
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 69,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 327,
+          "label": "Guia d'estudi · pàgina 327",
+          "heading": "Tema 9",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "El Pla Alfa és:",
+      "options": [
+        "El procediment operatiu que té establert el Cos d'Agents Rurals per a la vigilància, control i col·laboració en la gestió del medi natural, de protecció i prevenció integrals del medi ambient.",
+        "El procediment operatiu que té establert el Cos d'Agents Rurals per a la vigilància, la inspecció i la col·laboració en la gestió de la caça i els recursos piscícoles fluvials i marins protegits per la legislació mediambiental.",
+        "El procediment operatiu que té establert el Cos d'Agents Rurals per a la vigilància, la inspecció i la col·laboració en la gestió del patrimoni i els recursos forestals, les pastures en terrenys forestals, les forests catalogades públiques i privades, els camins forestals, la flora silvestre i la preservació de la flora protegida.",
+        "El procediment operatiu que té establert el Cos d'Agents Rurals per definir les actuacions dels efectius de vigilància i prevenció d'incendis forestals desplegats sobre el territori, davant les situacions de perill d'incendi que es produeixin."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 8
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 8,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 339,
+          "label": "Guia d'estudi · pàgina 339",
+          "heading": "Tema 9",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Respecte al manteniment i restauració del caràcter forestal dels terrenys incendiats, l’òrgan competent de la comunitat autònoma, llevat autorització excepcional, ha d’incloure l’acotament temporal del pasturatge per un termini:",
+      "options": [
+        "De 6 mesos.",
+        "Com a mínim superior a 3 anys.",
+        "Superior a 1 any.",
+        "De 9 mesos."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 323,
+        "label": "Guia d'estudi · pàgina 323",
+        "anchor": "restauració de la coberta vegetal afectada pels incendis que, en tot cas, han d’incloure l’acotament temporal dels aprofitaments o les activitats incompatibles amb la seva regeneració i, en particular, el pasturatge, per un termini superior a un any, llevat d’autorització expressa de l’òrgan esmentat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 24
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 24,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 323,
+          "label": "Guia d'estudi · pàgina 323",
+          "heading": "Tema 9",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quan en un incendi forestal el foc encara propaga a punts, però la seva dinàmica no supera la capacitat d’extinció, podem dir que és un incendi:",
+      "options": [
+        "Controlat.",
+        "Estabilitzat.",
+        "Actiu.",
+        "Extingit."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 333,
+        "label": "Guia d'estudi · pàgina 333",
+        "anchor": "segueix la seva propagació, però els mitjans d’extinció ja hi estan treballant. • Incendi estabilitzat: el foc encara es propaga a punts, però la seva dinàmica no supera la capacitat d’extinció. En aquesta situació, el seu perímetre encara no està encerclat per instal·lacions d’aigua ni discontinuïtats",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 80
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 80,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 333,
+          "label": "Guia d'estudi · pàgina 333",
+          "heading": "Tema 9",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El Pla especial d'emergències per incendis forestals de Catalunya (INFOCAT) s'estructura en els grups d'actuació següents:",
+      "options": [
+        "El Grup d'Ordre, el Grup d'Atenció i Logístic, el Grup d'Avaluació dels Incendis Forestals i dels Riscos Associats, el Grup Sanitari i el Grup d'Intervenció.",
+        "El Grup d'Extinció, el Grup de Prevenció dels Incendis Forestals, el Grup de Protecció Civil i el Grup de Seguretat i Ordre.",
+        "El Grup d'Intervenció, el Grup d'Ordre, el Grup d'Avaluació i el Grup de Prevenció dels Incendis Forestals.",
+        "El Grup de Bombers, el Grup de Mossos, el Grup d'Agents Rurals, el Grup d'Agrupacions de Defensa Forestal i el Grup d'Emergències Mediques."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 337,
+        "label": "Guia d'estudi · pàgina 337",
+        "anchor": "Intervenció, del Grup d’Ordre i del Grup d’Avaluació dels Incendis Forestals i dels Riscos Associats. 9.3.7. Centres i altres elements definits en el Pla INFOCAT • Centre de Comandament Avançat (CCA): aquest centre s’ubica en un lloc segur i proper a l’emergència i és des d’on es coordinen in situ",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 33
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 33,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 337,
+          "label": "Guia d'estudi · pàgina 337",
+          "heading": "Tema 9",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Qui coordina el Centre de Comandament Avançat (CCA) del PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995, en absència del màxim responsable del Grup d'Intervenció?",
+      "options": [
+        "El director o directora del Pla sempre que hi sigui present.",
+        "El màxim responsable del Grup d'Ordre present al lloc.",
+        "El representant del CECAT que coordini les comunicacions.",
+        "La persona designada pel Gabinet d'Informació"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 52
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 52,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 337,
+          "label": "Guia d'estudi · pàgina 337",
+          "heading": "Tema 9",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'Ordre MAH/120/2006, per la qual es modifica l'Ordre de 21 de juny de 1993 sobre cremes controlades en zones d'alta muntanya, quin període és habilitat per a cremes controlades de pastures a la Cerdanya?",
+      "options": [
+        "Entre l'1 de març i el 30 de setembre.",
+        "Entre el 15 de juny i el 15 d'octubre.",
+        "Entre l'1 d'octubre i el 30 d'abril.",
+        "Entre el 15 de març i el 15 de setembre."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 54
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 54,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 330,
+          "label": "Guia d'estudi · pàgina 330",
+          "heading": "Tema 9",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina acció està prohibida a les zones de seguretat de carreteres durant el període d'alt risc d'incendis?",
+      "options": [
+        "Aclarir els arbres, per evitar la continuïtat horitzontal entre les capçades, fins arribar al 75%.",
+        "Segar la vegetació herbàcia.",
+        "Deixar restes vegetals superiors a 5 centímetres durant més de 3 dies.",
+        "Fer estassades selectives de vegetació arbustiva."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 56
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 56,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 328,
+          "label": "Guia d'estudi · pàgina 328",
+          "heading": "Tema 9",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

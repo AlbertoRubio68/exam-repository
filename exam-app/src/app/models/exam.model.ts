@@ -21,14 +21,34 @@ export interface PdfReference {
  * del cuadernillo del cuestionario y no se usa para el botón «Veure a la guia».
  */
 export interface StudyReference {
-  /** Página física (1-based) del PDF de la guía de estudio. */
+  /** Estado de auditoría; `unmapped` bloquea la navegación y la publicación trazable. */
+  status?: 'verified' | 'unmapped';
+  /** Página física (1-based) del PDF de la guía de estudio. Es 0 cuando está bloqueada. */
   page: number;
   /** Tema / sección / título legible de la guía. */
   label: string;
   /** Texto de anclaje verificado en la guía, para trazabilidad. */
   anchor?: string;
+  /** Motivo obligatorio cuando la referencia está bloqueada. */
+  reason?: string;
   /** `true` cuando la asignación de página es aproximada y requiere revisión humana. */
   needsReview?: boolean;
+}
+
+/** Procedencia del origen oficial que alimenta un banco por tema. */
+export interface QuestionProvenance {
+  examId: string;
+  questionId: number;
+}
+
+/** Evidencia documental usada para clasificar una pregunta por tema. */
+export interface TopicReference extends QuestionProvenance {
+  source: string;
+  document: string;
+  page: number;
+  label: string;
+  heading: string;
+  status: 'verified' | 'unmapped';
 }
 
 /** Pregunta de tipo test con una única respuesta correcta. */
@@ -52,6 +72,10 @@ export interface ExamQuestion {
   explanation: string;
   /** `true` si la plantilla oficial de corrección anula la pregunta (no puntúa). */
   annulled?: boolean;
+  /** Orígenes oficiales conservados al deduplicar preguntas entre convocatorias. */
+  provenance?: QuestionProvenance[];
+  /** Encabezado y página que justifican la clasificación curricular. */
+  topicReferences?: TopicReference[];
 }
 
 /** Configuración completa de un examen. */

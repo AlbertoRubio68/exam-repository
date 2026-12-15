@@ -8,7 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "test:environment": "node --test scripts/configure-environment.test.mjs",
-    "test:private-content": "node --test ../scripts/verify-private-content.test.mjs",
+    "test:private-content": "node --test ../scripts/verify-private-content.test.mjs ../scripts/exam-content-validation.test.mjs ../scripts/official-exam-extraction.test.mjs ../scripts/study-reference-validation.test.mjs ../scripts/import-exam-content.test.mjs",
     "test:ci": "ng test --watch=false && npm run test:environment && npm run test:private-content",
     "verify:private-content": "node ../scripts/verify-private-content.mjs dist/exam-app/browser",
     "lint": "eslint . --max-warnings=0",

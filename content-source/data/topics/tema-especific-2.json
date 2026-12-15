@@ -65,6 +65,246 @@
         "label": "Temari específic · Tema 2 · 2.2 Els delictes sobre l’ordenació del territori i l’urbanisme, sobre el patrimoni històric, contra els recursos naturals i del medi ambient, els relatius a la protecció de la flora, fauna i animals domèstics i dels incendis forestals",
         "anchor": "de pena si l’incendi no es propaga per l’acció voluntària i positiva de l’autor. 2.2.6.5. Article 355 En tots els casos que preveu aquesta secció, els jutges o tribunals poden decidir que la qualificació del sòl a les zones afectades per un incendi forestal no es pugui m"
       }
+    },
+    {
+      "question": "D’acord amb la Llei orgànica 10/1995, de 23 de novembre, del Codi penal, als promotors, constructors o tècnics directors que portin a terme obres d’urbanització, construcció o edificació no autoritzables en el sòl no urbanitzable se'ls ha d’imposar la pena de:",
+      "options": [
+        "Presó de cinc a deu anys, multa de dotze a vint-i-quatre mesos, llevat que el benefici obtingut pel delicte sigui superior a la quantitat resultant, cas en què la multa ha de ser del tant al doble de l’import de l’esmentat benefici, i inhabilitació especial per a la professió o ofici per un temps d’un a quatre anys.",
+        "Presó d’un a tres anys, multa de dotze a vint-i-quatre mesos, llevat que el benefici obtingut pel delicte sigui superior a la quantitat resultant, cas en què la multa ha de ser del tant al triple de l’import de l’esmentat benefici, i inhabilitació especial per a la professió o ofici per un temps d’un a quatre anys.",
+        "Multa de dotze a vint-i-quatre mesos, llevat que el benefici obtingut pel delicte sigui superior a la quantitat resultant, cas en què la multa ha de ser del tant al triple de l’import de l’esmentat benefici, i inhabilitació especial per a la professió o ofici per un temps d’un a deu anys.",
+        "Presó d’un any i sis mesos a quatre anys, multa de dotze a vint-i-quatre mesos, llevat que el benefici obtingut pel delicte sigui superior a la quantitat resultant, cas en què la multa ha de ser del tant al doble de l’import de l’esmentat benefici."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 134,
+        "label": "Guia d'estudi · pàgina 134",
+        "anchor": "inhabilitació especial per a la professió o ofici per un temps d’un a quatre anys, als promotors, constructors o tècnics directors que portin a terme obres d’urbanització, construcció o edificació no autoritzables en el sòl no urbanitzable. 3. En qualsevol cas, els jutges o tribunals, motivadament, poden",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 17
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 17,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 134,
+          "label": "Guia d'estudi · pàgina 134",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei d’enjudiciament criminal, les diligències de prevenció consisteixen en:",
+      "options": [
+        "Totes aquelles diligències encaminades a la prevenció dels delictes.",
+        "Consignar les proves del delicte que poguessin desaparèixer, detenir els presumptes autors, i també establir els dispositius de vigilància preventius.",
+        "Donar protecció als perjudicats, consignar les proves del delicte que poguessin desaparèixer, recollir i custodiar tot allò que condueixi a la seva comprovació i a la identificació de la persona delinqüent i, en cap cas, es pot detenir els presumptes autors.",
+        "Donar protecció als perjudicats, consignar les proves del delicte que poguessin desaparèixer, recollir i custodiar tot allò que condueixi a la seva comprovació i a la identificació de la persona delinqüent i detenir, en el seu cas, els presumptes autors."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 133,
+        "label": "Guia d'estudi · pàgina 133",
+        "anchor": "criminal, les diligències de prevenció consisteixen a: — Donar protecció als perjudicats. — Consignar les proves del delicte que puguin desaparèixer. — Recollir i posar en custòdia tot allò que porti a la comprovació i a la identificació de la persona delinqüent. — Detenir, si escau, els presumptes",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 52
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 52,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 133,
+          "label": "Guia d'estudi · pàgina 133",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 355 de la Llei orgànica 10/1995, de 23 de novembre, del Codi penal, els jutges o tribunals poden decidir que la qualificació del sòl a les zones afectades per un incendi forestal no es pugui modificar en un termini de:",
+      "options": [
+        "Fins a trenta anys.",
+        "Fins a quinze anys.",
+        "Fins a vint-i-cinc anys.",
+        "Fins a deu anys."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 143,
+        "label": "Guia d'estudi · pàgina 143",
+        "anchor": "les zones afectades per un incendi forestal no es pugui modificar en un termini de fins a trenta anys. Igualment, poden decidir que es limitin o se suprimeixin els usos que es duien a terme a les zones afectades per l’incendi, així com la intervenció administrativa de la fusta cremada procedent de",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 55
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 55,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 143,
+          "label": "Guia d'estudi · pàgina 143",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb l'article 339 de la Llei orgànica 10/1995, del Codi penal, els jutges o tribunals, en relació amb els delictes contra el medi ambient:",
+      "options": [
+        "No poden ordenar mesures de restauració fins que no hi hagi sentència ferma del Tribunal Superior de Justícia de Catalunya.",
+        "Només poden ordenar mesures de restauració si l'autor del fet ha actuat amb dol i no per imprudència.",
+        "Poden ordenar mesures de restauració únicament quan els fets hagin afectat un espai natural protegit.",
+        "Han d'ordenar, a càrrec de l'autor del fet, l'adopció de mesures necessàries per restaurar l'equilibri ecològic pertorbat."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 140,
+        "label": "Guia d'estudi · pàgina 140",
+        "anchor": "l’autor del fet, de les mesures necessàries encaminades a restaurar l’equilibri ecològic pertorbat, així com de qualsevol altra mesura cautelar necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha reparat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 12
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 12,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 140,
+          "label": "Guia d'estudi · pàgina 140",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 340 del Codi penal, si el culpable de qualsevol dels fets tipificats en el títol relatiu als delictes contra els recursos naturals i el medi ambient ha reparat voluntàriament el dany causat:",
+      "options": [
+        "Els jutges i tribunals li han d'imposar la pena inferior en grau a les previstes respectivament.",
+        "Els jutges i tribunals poden decidir no imposar cap pena.",
+        "Els jutges i tribunals li han d'imposar la pena superior en grau a les previstes respectivament.",
+        "Els jutges i tribunals li han d'imposar la mateixa pena prevista, però amb una multa menor."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 140,
+        "label": "Guia d'estudi · pàgina 140",
+        "anchor": "necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha reparat voluntàriament el dany causat, els jutges i tribunals li han d’imposar la pena inferior en grau a les previstes respectivament. professió",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 24
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 24,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 140,
+          "label": "Guia d'estudi · pàgina 140",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 13 de la Llei d'enjudiciament criminal (Reial decret de 14 de setembre de 1882), NO es consideren diligències primeres que han de dur a terme els membres de la policia judicial:",
+      "options": [
+        "Realitzar la instrucció completa del procediment penal.",
+        "Donar protecció als perjudicats.",
+        "Consignar les proves del delicte que puguin desaparèixer.",
+        "Detenir, si escau, els presumptes autors."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 133,
+        "label": "Guia d'estudi · pàgina 133",
+        "anchor": "independentment de la denominació corporativa específica, s’han de limitar a efectuar les primeres diligències de prevenció, d’acord amb el que preveu la normativa reguladora de la policia judicial. Segons estableix la Llei d’enjudiciament criminal, les diligències de prevenció consisteixen a: —",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 43
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 43,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 133,
+          "label": "Guia d'estudi · pàgina 133",
+          "heading": "Tema 2",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

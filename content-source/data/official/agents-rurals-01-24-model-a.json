@@ -1,0 +1,1767 @@
+{
+  "examId": "agents-rurals-01-24-model-a",
+  "title": "Convocatòria 01/24 · Model A",
+  "pdfUrl": "documents/official/agents-rurals-01-24-model-a-questionari.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quina competència té la Generalitat de Catalunya sobre els espais naturals protegits segons l'article 144 de l'Estatut d'autonomia de Catalunya?",
+      "options": [
+        "Competència exclusiva per declarar-los i gestionar-los.",
+        "Competència compartida amb l'Administració local en legislació bàsica.",
+        "Competència executiva sota supervisió estatal.",
+        "Competència delegada per la UE."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 2,
+      "question": "Com es computen els terminis expressats en mesos segons l'article 30 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "options": [
+        "A partir del mateix dia de la notificació.",
+        "A partir de l'endemà d'aquell en què tingui lloc la notificació o la publicació de l'acte de què es tracti.",
+        "Per dies naturals, no incloent festius.",
+        "Si el mes de venciment no hi ha un dia equivalent a aquell en què comença el còmput, s'entén que el termini expira el primer dia del mes següent."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 2 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 3,
+      "question": "Quina característica defineix el Pla d'espais d'interès natural (PEIN)?",
+      "options": [
+        "Només s'aplica en espais marins.",
+        "Té caràcter vinculant per a altres plans territorials.",
+        "És un instrument de gestió voluntària per als municipis.",
+        "Exclou automàticament els espais de la Xarxa Natura 2000."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 440,
+        "label": "Guia d'estudi · pàgina 440",
+        "anchor": "Parlament de Catalunya l’any 1995). D’aquesta manera, les seves determinacions tenen caràcter vinculant per a tots els altres instruments de planificació física del territori.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 4,
+      "question": "Qui nomena el director o la directora de l'Agència Catalana de l'Aigua (ACA)?",
+      "options": [
+        "El conseller o consellera del departament competent en matèria de medi ambient, a proposta del president del Consell d'Administració.",
+        "El president del Consell d'Administració, a proposta de la sessió plenària dels òrgans de govern, gestió i assessorament i participació.",
+        "El president del Parlament, a proposta del Govern de la Generalitat.",
+        "El Govern de la Generalitat, a proposta del president del Consell d'Administració."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 4"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 5,
+      "question": "Quin d'aquests quatre indrets de Catalunya és un paratge natural d'interès nacional?",
+      "options": [
+        "La serra de Rodes.",
+        "Les illes Medes.",
+        "El delta del Llobregat.",
+        "L'estany de Sant Maurici."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 435,
+        "label": "Guia d'estudi · pàgina 435",
+        "anchor": "Pedraforca (no és inclòs al Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 6,
+      "question": "Quina situació administrativa s'aplica a un funcionari que presta serveis en una organització internacional amb autorització de la Generalitat, segons l'article 88 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública?",
+      "options": [
+        "Servei actiu.",
+        "Serveis especials.",
+        "Excedència forçosa.",
+        "Excedència voluntària per incompatibilitats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 65,
+        "label": "Guia d'estudi · pàgina 65",
+        "anchor": "l’Estat, que configura el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP), com la norma fonamental d’estructuració i consolidació de la funció pública catalana",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 7,
+      "question": "Segons el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, és una infracció lleu:",
+      "options": [
+        "Fer donació d'un animal com a premi o recompensa.",
+        "Organitzar baralles de gossos.",
+        "Mantenir animals sense alimentació durant més de 3 dies.",
+        "No evitar la fugida d'animals d'espècies de fauna salvatge no autòctona."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 7 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 254,
+        "label": "Guia d'estudi · pàgina 254",
+        "anchor": "autorització dels qui en tenen la potestat o la custòdia. d) Fer donació d’un animal com a premi o recompensa. e) Transportar animals incomplint els requisits establerts. f) No dur identificats els gats, els gossos i les fures i els altres animals que s’hagin d’identificar d’acord amb el reglament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 8,
+      "question": "Quina és la definició d'una arma semiautomàtica segons el Reglament d'armes?",
+      "options": [
+        "Arma que recarrega automàticament després de cada tret però només permet un tret per acció del disparador.",
+        "Arma que recarrega automàticament i permet trets successius mentre es manté pressionat el disparador.",
+        "Arma que requereix accionar manualment el mecanisme després de cada tret.",
+        "Arma que utilitza un sistema de repetició manual amb dipòsit de municions."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 8 · pàgina 5"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 9,
+      "question": "Segons l'article 115 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, quin tipus de falta representa l'abandonament del servei?",
+      "options": [
+        "Falta lleu.",
+        "Falta greu.",
+        "Falta molt greu.",
+        "Falta disciplinària menor."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 77,
+        "label": "Guia d'estudi · pàgina 77",
+        "anchor": "empleat públic (TRLEBEP), el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP) i el Decret 243/1995, de 27 de juny, pel qual s’aprova el Reglament de règim disciplinari",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 10,
+      "question": "D'acord amb el Decret legislatiu 1/2010, pel qual s'aprova el text refós de la Llei d'urbanisme, quin tipus d'infracció urbanística es considera molt greu en el sòl no urbanitzable de protecció especial?",
+      "options": [
+        "La tala d'arbres sense desaparició de l'espai boscós.",
+        "La divisió o la segregació de terrenys.",
+        "La rehabilitació d'una casa rural sense un informe tècnic.",
+        "La construcció d'elements auxiliars sense llicència."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 484,
+        "label": "Guia d'estudi · pàgina 484",
+        "anchor": "urbanística. • Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’urbanisme. • Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei d’urbanisme. a) La manca d’intenció de: 1r cometre la infracció; 2n causar un dany tan greu com el que efectivament s",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 11,
+      "question": "Quina de les prohibicions següents està recollida a l'article 5 del Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals?",
+      "options": [
+        "El trasllat d'animals, de qualsevol raça, sense morrió.",
+        "L'exhibició de manera ambulant d'animals com a reclam.",
+        "L'exhibició d'animals domèstics en esdeveniments esportius.",
+        "La utilització d'animals salvatges en correbous."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 254,
+        "label": "Guia d'estudi · pàgina 254",
+        "anchor": "protegida, llevat dels supòsits reglamentats. o) Fer exhibició ambulant d’animals com a reclam. p) Mantenir els animals en instal·lacions inadequades des del punt de vista del seu benestar, si no els comporta un risc greu per a la salut. q) No evitar la fugida d’animals. r) Maltractar animals,",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 12,
+      "question": "D'acord amb l'article 339 de la Llei orgànica 10/1995, del Codi penal, els jutges o tribunals, en relació amb els delictes contra el medi ambient:",
+      "options": [
+        "No poden ordenar mesures de restauració fins que no hi hagi sentència ferma del Tribunal Superior de Justícia de Catalunya.",
+        "Només poden ordenar mesures de restauració si l'autor del fet ha actuat amb dol i no per imprudència.",
+        "Poden ordenar mesures de restauració únicament quan els fets hagin afectat un espai natural protegit.",
+        "Han d'ordenar, a càrrec de l'autor del fet, l'adopció de mesures necessàries per restaurar l'equilibri ecològic pertorbat."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 140,
+        "label": "Guia d'estudi · pàgina 140",
+        "anchor": "l’autor del fet, de les mesures necessàries encaminades a restaurar l’equilibri ecològic pertorbat, així com de qualsevol altra mesura cautelar necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha reparat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 13,
+      "question": "Quina és la unitat mínima forestal (UMF) a Catalunya?",
+      "options": [
+        "100 hectàrees.",
+        "25 hectàrees.",
+        "50 hectàrees.",
+        "10 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 361,
+        "label": "Guia d'estudi · pàgina 361",
+        "anchor": "l’alienació en el Registre de la Propietat. 11.1.6. Límit a la segregació de forests La unitat mínima forestal (UMF) és de 25 ha per a totes les comarques catalanes; en queden exclosos els terrenys forestals temporals. Són indivisibles, excepte per causa no imputable al propietari, les parcel·les",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 14,
+      "question": "Segons el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, les capçades dels aprofitaments forestals:",
+      "options": [
+        "S'han de deixar dins d'una franja de 10 metres d'amplada a banda i banda dels camins.",
+        "S'hauran de retirar obligatòriament.",
+        "S'hauran de retirar i les que no siguin retirades, s'hauran de trossejar o triturar i ser esteses a ran del sòl.",
+        "Durant el període d'alt risc d'incendi s'han d'eliminar completament de la franja de 50 metres d'amplada a banda i banda dels camins."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 14 · pàgina 7"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 15,
+      "question": "Quin és el període màxim excepcional de vigència d'un instrument d'ordenació forestal (IOF)?",
+      "options": [
+        "30 anys.",
+        "15 anys.",
+        "35 anys.",
+        "20 anys."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 365,
+        "label": "Guia d'estudi · pàgina 365",
+        "anchor": "dels PTGMFc que inclouen únicament terrenys privats correspon al Consell Rector del CPF. La vigència dels IOF és de 15 a 20 anys. Excepcionalment i per causes motivades, podrà arribar fins a 30 anys. Abans del termini de finalització de la vigència de l’IOF, la persona promotora pot sol·licitar-ne la",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 16,
+      "question": "Segons la disposició addicional 1a, de la Llei 17/2003, del Cos d'Agents Rurals, quin és el percentatge mínim i màxim de places que es poden reservar per a dones en les convocatòries d'accés al Cos d'Agents Rurals?",
+      "options": [
+        "Un mínim del 10% i un màxim del 40%.",
+        "Un mínim del 25% i un màxim del 40%.",
+        "Un mínim del 15% i un màxim del 40%.",
+        "Un mínim del 20 i un màxim del 40%."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 122,
+        "label": "Guia d'estudi · pàgina 122",
+        "anchor": "d’Agents Rurals aprovades a partir de l’1 de gener de 2022 poden determinar el nombre de places reservades per a dones per complir l’objectiu d’equilibrar la presència de dones i homes en les diferents categories. El nombre de places reservades per a dones ha d’ésser proporcional als objectius perseguits",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 17,
+      "question": "En cas de reducció del cabal d'un curs d'aigua per obres hidràuliques, quina acció ha de fer obligatòriament el sol·licitant de l'autorització dels treballs?",
+      "options": [
+        "Notificar-ho als clubs de pesca locals.",
+        "Prohibir les activitats ludicorecreatives.",
+        "Presentar un pla de salvament de les espècies autòctones afectades.",
+        "Limitar la pesca recreativa durant un any."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 213,
+        "label": "Guia d'estudi · pàgina 213",
+        "anchor": "categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 5 5.1.6.3. Variació de cabals circulants: Tota variació del cabal d’un curs fluvial motivada per qualsevol tipus de concessió o aprofitament hidràulic que impliqui un augment sobtat del nivell de calat o del volum d’aigua s’ha d’efectuar",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 18,
+      "question": "Segons el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les afirmacions següents és CORRECTA respecte als exemplars de les espècies animals i vegetals incloses en el Catàleg que siguin extrets de la natura?",
+      "options": [
+        "No poden ser tornats al medi natural, excepte en supòsits de recerca, salut o seguretat de les persones, amb autorització prèvia.",
+        "No poden ser tornats al medi natural en cap cas.",
+        "Poden ser tornats al medi natural si es compta amb autorització de l'ajuntament corresponent.",
+        "Poden ser tornats al medi natural si es tracta d'espècies vegetals no reproductores."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 19,
+      "question": "En quin annex del Decret 148/1992, pel qual es regules les activitats fotogràfiques, científiques i esportives, es descriuen les espècies sensibles?",
+      "options": [
+        "A l'annex 1.",
+        "A l'annex 2.",
+        "A l'annex 3 i també els mamífers no inclosos en els annexos 1 i 2.",
+        "A l'annex 3."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 20,
+      "question": "Quin dret tenen els interessats segons l’article 53 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "options": [
+        "A no presentar documents originals llevat que, de manera excepcional, la normativa reguladora aplicable estableixi el contrari.",
+        "A no presentar dades i documents exigits per les normes aplicables al procediment de què es tracti.",
+        "A iniciar procediments sancionadors.",
+        "A evitar tota notificació electrònica."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 20 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 21,
+      "question": "Segons el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina amplada mínima té la zona de protecció en autovies?",
+      "options": [
+        "3 metres.",
+        "2 metres.",
+        "1 metre.",
+        "5 metres."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 21 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 345,
+        "label": "Guia d'estudi · pàgina 345",
+        "anchor": "cada any, a les àrees d’influència o franja de 500 metres que envolta les carreteres, les autovies i les autopistes de Catalunya, sigui quina sigui la seva titularitat, que transcorrin per terrenys que són forestals segons l’article 2 de la Llei 6/1988, de 30 de març, forestal de Catalunya, inclosos",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 22,
+      "question": "Quina llicència documenta les armes de concurs de tir esportiu per a afiliats de federacions esportives?",
+      "options": [
+        "La llicència F.",
+        "La llicència C.",
+        "La llicència D.",
+        "La llicència E."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 23,
+      "question": "Quin tipus d'arma està classificada a la 3a categoria segons el seu ús i característiques?",
+      "options": [
+        "Les pistoles automàtiques.",
+        "Les armes accionades per aire amb energia superior a 24,2 joules.",
+        "Les armes de foc llargues ratllades per a la caça major.",
+        "Les armes blanques de fulla curta."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 24,
+      "question": "Segons l'article 340 del Codi penal, si el culpable de qualsevol dels fets tipificats en el títol relatiu als delictes contra els recursos naturals i el medi ambient ha reparat voluntàriament el dany causat:",
+      "options": [
+        "Els jutges i tribunals li han d'imposar la pena inferior en grau a les previstes respectivament.",
+        "Els jutges i tribunals poden decidir no imposar cap pena.",
+        "Els jutges i tribunals li han d'imposar la pena superior en grau a les previstes respectivament.",
+        "Els jutges i tribunals li han d'imposar la mateixa pena prevista, però amb una multa menor."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 140,
+        "label": "Guia d'estudi · pàgina 140",
+        "anchor": "necessària per a la protecció dels béns tutelats en aquest títol. • Article 340 Si el culpable de qualsevol dels fets tipificats en aquest títol ha reparat voluntàriament el dany causat, els jutges i tribunals li han d’imposar la pena inferior en grau a les previstes respectivament. professió",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 25,
+      "question": "Segons l'article 21 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques, quin és el termini màxim per resoldre un procediment administratiu quan la seva normativa reguladora no ho especifiqui?",
+      "options": [
+        "1 mes.",
+        "3 mesos.",
+        "6 mesos.",
+        "1 any."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 25 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 55,
+        "label": "Guia d'estudi · pàgina 55",
+        "anchor": "precedents o del dictamen d’òrgans consultius. d. Els acords de suspensió d’actes, sigui quin sigui el motiu de la suspensió, així com l’adopció de mesures provisionals. e. Els acords d’aplicació de la tramitació d’urgència, d’ampliació de terminis i de realització d’actuacions complementàries.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 26,
+      "question": "Segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada, quin és el termini màxim per aprovar un pla de conservació per a les espècies catalogades com a vulnerables?",
+      "options": [
+        "2 anys des de la inclusió de l'espècie en el Catàleg.",
+        "3 anys des de la inclusió de l'espècie en el Catàleg.",
+        "7 anys des de la inclusió de l'espècie en el Catàleg.",
+        "5 anys des de la inclusió de l'espècie en el Catàleg."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 27,
+      "question": "Durant una inspecció a una fira de Nadal una unitat d'agents rurals identifica les espècies següents, quina pot ser comercialitzada com a arbre de Nadal?:",
+      "options": [
+        "El teix (Taxus baccata) amb pa de terra amb possibilitat de viure.",
+        "El pi roig (Pinus sylvestris) d'arrel nua.",
+        "La pícea (Picea abies) tallada.",
+        "La pícea oriental (Picea orientalis) amb pa de terra reduït."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 28,
+      "question": "Segons l’article 6 de la Llei 7/2023, de protecció dels drets i el benestar dels animals, quin és l'òrgan col·legiat consultiu i d'assessorament dependent del Consell Estatal de Protecció Animal?",
+      "options": [
+        "El Comitè Científic i Tècnic per a la Protecció i Drets dels Animals.",
+        "El Comitè Europeu de Protecció Animal.",
+        "L'Observatori de la Biodiversitat i el Benestar Animal.",
+        "L'Institut Nacional de Protecció Animal."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 29,
+      "question": "Segons l'article 48 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina de les accions següents constitueix una infracció administrativa menys greu?",
+      "options": [
+        "Caçar de nit amb armes de foc auxiliant-se amb els focus d'un vehicle de motor.",
+        "Impedir a l'autoritat o als agents de la mateixa l'accés a terrenys rurals tancats.",
+        "Utilitzar explosius amb fins de caça, quan formin part de municions no autoritzades.",
+        "Caçar sense llicència."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 29 · pàgina 12"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 30,
+      "question": "Segons la Llei 13/1989, d'organització, procediment i règim jurídic de l'Administració de la Generalitat de Catalunya, quina és la segona autoritat d'un departament després del conseller?",
+      "options": [
+        "El director general.",
+        "El secretari general.",
+        "El vicepresident del Govern.",
+        "El director de serveis."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 30 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 38,
+        "label": "Guia d'estudi · pàgina 38",
+        "anchor": "creació, la modificació, la supressió, l’agrupació, la divisió i el canvi de denominació de la secretaria general adjunta, de les secretaries sectorials i de les direccions generals s’acorden per un decret del Govern (article 11 de la Llei 13/1989). b. Conseller. Sense perjudici de les facultats que li",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 31,
+      "question": "D'acord amb el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, de protecció dels animals, quin és el valor econòmic assignat a les espècies de fauna protegida de la categoria B als efectes de valoració econòmica per danys?",
+      "options": [
+        "1.000 euros.",
+        "3.000 euros.",
+        "6.000 euros.",
+        "2.000 euros."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 12"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 32,
+      "question": "D'acord amb l'article 16 de la Llei 1/1970, de caça, quina és la superfície mínima per constituir una àrea privada de caça quan pertany a diversos titulars associats i l'objecte principal de l'aprofitament cinegètic és la caça menor?",
+      "options": [
+        "1.000 hectàrees.",
+        "500 hectàrees.",
+        "750 hectàrees.",
+        "250 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 33,
+      "question": "El Pla especial d'emergències per incendis forestals de Catalunya (INFOCAT) s'estructura en els grups d'actuació següents:",
+      "options": [
+        "El Grup d'Ordre, el Grup d'Atenció i Logístic, el Grup d'Avaluació dels Incendis Forestals i dels Riscos Associats, el Grup Sanitari i el Grup d'Intervenció.",
+        "El Grup d'Extinció, el Grup de Prevenció dels Incendis Forestals, el Grup de Protecció Civil i el Grup de Seguretat i Ordre.",
+        "El Grup d'Intervenció, el Grup d'Ordre, el Grup d'Avaluació i el Grup de Prevenció dels Incendis Forestals.",
+        "El Grup de Bombers, el Grup de Mossos, el Grup d'Agents Rurals, el Grup d'Agrupacions de Defensa Forestal i el Grup d'Emergències Mediques."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 337,
+        "label": "Guia d'estudi · pàgina 337",
+        "anchor": "Intervenció, del Grup d’Ordre i del Grup d’Avaluació dels Incendis Forestals i dels Riscos Associats. 9.3.7. Centres i altres elements definits en el Pla INFOCAT • Centre de Comandament Avançat (CCA): aquest centre s’ubica en un lloc segur i proper a l’emergència i és des d’on es coordinen in situ",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 34,
+      "question": "Quina espècie ha estat declarada protegida i exclosa de la llista d'espècies pescables segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada i de mesures de protecció i de conservació de la fauna autòctona protegida?",
+      "options": [
+        "La carpa (Cyprinus carpio).",
+        "La madrilla (Parachondrostoma miegii).",
+        "El barb de graells (Luciobarbus graellsii).",
+        "La bagra (Squalius laietanus)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 35,
+      "question": "Quina és la superfície total aproximada que ocupen els espais naturals protegits catalans que formen part de la Xarxa Natura 2000?",
+      "options": [
+        "530.314 hectàrees.",
+        "1.062.371 hectàrees.",
+        "782.115 hectàrees.",
+        "1.572.241 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 36,
+      "question": "Segons la Llei 9/1995, de regulació de l'accés motoritzat al medi natural, quantes motocicletes poden circular de manera organitzada en grup per la serra del Montsec?",
+      "options": [
+        "15 com a màxim.",
+        "7 com a màxim.",
+        "4 com a màxim.",
+        "No hi ha limitació en aquest espai."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 36 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 37,
+      "question": "Segons la Llei 12/1985, d'espais naturals, quina de les figures de protecció següents s'ha de declarar per llei?",
+      "options": [
+        "La reserva natural integral.",
+        "La reserva natural parcial.",
+        "El refugi de fauna salvatge.",
+        "La zona d'especial protecció per a les aus (ZEPA)."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 37 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 38,
+      "question": "D'acord amb la normativa de Protecció Civil de Catalunya, quin organisme aprova el Pla d'autoprotecció contra incendis forestals?",
+      "options": [
+        "Les comunitat de propietaris de les urbanitzacions.",
+        "La Direcció General de Prevenció, Extinció d'Incendis i Salvaments.",
+        "El ple municipal de l'ajuntament i l'homologa la Comissió de Protecció Civil de Catalunya.",
+        "El Departament d'Agricultura, Ramaderia, Pesca i Alimentació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 345,
+        "label": "Guia d'estudi · pàgina 345",
+        "anchor": "presentin plans o projectes de noves urbanitzacions han d’incorporar al projecte el pla d’autoprotecció contra incendis corresponent, la previsió de xarxa d’hidrants i els estatuts reguladors de l’òrgan de gestió o de la junta, que, independentment del sistema d’actuació urbanística, han d’establir",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 39,
+      "question": "D’acord amb l'Ordre ARP122/2017, per la qual es regulen els instruments d'ordenació forestal, quin és el termini per comunicar l'inici d'aprofitaments de fusta inclosos en un instrument d'ordenació forestal?",
+      "options": [
+        "5 dies abans.",
+        "15 dies abans.",
+        "10 dies abans.",
+        "No cal comunicar-ho."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 39 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 365,
+        "label": "Guia d'estudi · pàgina 365",
+        "anchor": "la persona promotora pot sol·licitar-ne la pròrroga com a màxim per la meitat del període inicial de la seva aprovació. La sol·licitud de pròrroga ha de ser valorada per l’òrgan competent. L’aprovació o denegació de la pròrroga ha de ser motivada i comunicada dins del termini de vigència. L’inici",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 40,
+      "question": "Quin departament té competències sobre les polítiques de muntanya i litoral segons el Decret 133/2024, de creació, denominació i determinació de l'àmbit de competència dels departaments en què s'organitza el Govern i l'Administració de la Generalitat de Catalunya?",
+      "options": [
+        "El Departament d'Interior i Seguretat Pública.",
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "El Departament de d'Agricultura, Ramaderia, Pesca i Alimentació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 41,
+      "question": "Quina de les forests següents, d'acord amb la Llei 43/2003, de forests, té la consideració de forests protectores?",
+      "options": [
+        "Les forests demanials essencials per a la protecció del sòl contra els processos d'erosió i incloses al Catàleg d'utilitat pública.",
+        "Les forests privades essencials per a la protecció del sòl contra els processos d'erosió.",
+        "Les forests patrimonials de la Generalitat de Catalunya.",
+        "Les forests veïnals públiques."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 41 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 42,
+      "question": "En la matrícula d'una zona de pesca controlada, què indica la lletra B després dels dígits numèrics?",
+      "options": [
+        "Que pertany a una conca hidrogràfica específica de la província de Barcelona.",
+        "Que es requereix un permís especial per a embarcacions.",
+        "Que està situada dins d'un espai natural protegit.",
+        "Que el tram és sense mort."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 43,
+      "question": "Segons l'article 13 de la Llei d'enjudiciament criminal (Reial decret de 14 de setembre de 1882), NO es consideren diligències primeres que han de dur a terme els membres de la policia judicial:",
+      "options": [
+        "Realitzar la instrucció completa del procediment penal.",
+        "Donar protecció als perjudicats.",
+        "Consignar les proves del delicte que puguin desaparèixer.",
+        "Detenir, si escau, els presumptes autors."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 133,
+        "label": "Guia d'estudi · pàgina 133",
+        "anchor": "independentment de la denominació corporativa específica, s’han de limitar a efectuar les primeres diligències de prevenció, d’acord amb el que preveu la normativa reguladora de la policia judicial. Segons estableix la Llei d’enjudiciament criminal, les diligències de prevenció consisteixen a: —",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 44,
+      "question": "Segons l'article 22 de la Llei 1/1970, de caça, quan un caçador fereix una peça de caça menor en terrenys on li és permès caçar i aquesta peça entra en un terreny obert sotmès a règim cinegètic especial, què ha de fer el caçador per poder cobrar- la?",
+      "options": [
+        "No pot entrar en cap cas al terreny aliè, i perd el dret sobre la peça ferida.",
+        "Necessita sempre el permís del titular de la finca, independentment d'on es trobi la peça.",
+        "Pot entrar a cobrar la peça sense armes ni gossos, sense necessitat de permís, si la peça es troba en un lloc visible des del límit.",
+        "Pot entrar lliurement al terreny aliè per cobrar la peça, sempre que ho faci amb l'arma descarregada."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 45,
+      "question": "D'acord amb el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, tots els abocadors han de tenir una zona de seguretat de:",
+      "options": [
+        "20 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres.",
+        "5 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 15 metres.",
+        "15 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 10 metres.",
+        "10 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 46,
+      "question": "D’acord amb la Llei 6/2020, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals, quina de les infraccions administratives següents es considera molt greu?",
+      "options": [
+        "No permetre l'accés als tècnics i el personal de l'Administració degudament acreditats, als agents mediambientals i als membres dels cossos de seguretat amb funcions de vigilància mediambiental.",
+        "Trasplantar les oliveres o els oliverars protegits.",
+        "Instal·lar plataformes, objectes o cartells que puguin danyar significativament les soques, branques o arrels de les oliveres i els oliverars monumentals.",
+        "Modificar significativament el paisatge agrari dels oliverars monumentals o malmetre elements patrimonials relacionats amb l'activitat agrària tradicional sense l'autorització de la Comissió Tècnica per a la Protecció de les Oliveres i els Oliverars monumentals."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 17"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 47,
+      "question": "D'acord amb el PROCICAT, quin grup d'actuació s'encarrega de dirigir i organitzar, si cal, l'evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones?",
+      "options": [
+        "El Grup d'Intervenció.",
+        "El Grup d'Ordre.",
+        "El Grup Sanitari.",
+        "El Grup d'Atenció i Logístic."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 568,
+        "label": "Guia d'estudi · pàgina 568",
+        "anchor": "tasques d’acompanyament de vehicles o subministraments que es considerin bàsics. — Dirigir i organitzar, si cal, l’evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones. — Coordinar les seves actuacions amb els altres grups a través del CCA. — Exercir les funcions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 48,
+      "question": "Segons l'article 10 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina és la distància màxima a la qual es poden col·locar els cartells indicadors contigus que senyalitzen un terreny sotmès a règim cinegètic especial, sense circumstàncies topogràfiques o orogràfiques especials?",
+      "options": [
+        "50 metres.",
+        "200 metres",
+        "100 metres.",
+        "250 metres."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 48 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 168,
+        "label": "Guia d'estudi · pàgina 168",
+        "anchor": "separació entre cartells contigus excedeixi els 100 metres. Quan intervinguin circumstàncies topogràfiques o orogràfiques especials, el departament competent en matèria d’activitats cinegètiques, a petició de part interessada, pot autoritzar la col·locació de cartells la separació dels quals no s’ajusti",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 49,
+      "question": "Segons la informació sobre els sistemes de projecció cartogràfica, quina característica defineix a la projecció Universal Transversa de Mercator (UTM)?",
+      "options": [
+        "Conserva els angles entre els paral·lels i els meridians.",
+        "Té una distorsió elevada en els mapes d'escales grans.",
+        "Segueix una projecció cònica amb l'eix perpendicular a l'Equador.",
+        "S'utilitza principalment per a la cartografia de petites àrees polars."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 603,
+        "label": "Guia d'estudi · pàgina 603",
+        "anchor": "determinen la posició d’un altre punt homòleg sobre una superfície plana. La projecció universal transversa de Mercator (UTM) és un sistema de projecció molt utilitzat, que conserva els angles (tall paral·lels/meridians). S’hi fa una projecció cilíndrica amb l’eix paral·lel a l’equador. Té poca deformació",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 50,
+      "question": "Quin organisme té la competència per declarar un bé cultural d'interès local en municipis de menys de 5.000 habitants?",
+      "options": [
+        "El Ple del consell comarcal.",
+        "El Govern de la Generalitat.",
+        "El Departament de Cultura.",
+        "L'ajuntament del municipi afectat."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 470,
+        "label": "Guia d'estudi · pàgina 470",
+        "anchor": "culturals d’interès local correspon al ple de l’ajuntament, en els municipis de més de cinc mil habitants, i al ple del consell comarcal, en els municipis de fins a cinc mil habitants. La declaració s’ha de dur a terme amb la tramitació prèvia de l’expedient administratiu corresponent, en el qual ha de",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 51,
+      "question": "Segons el Decret legislatiu 1/2009, quins tipus de residus s'exclouen de l'aplicació de la Llei catalana de residus?",
+      "options": [
+        "Els residus radioactius i les aigües residuals.",
+        "Els residus municipals i industrials.",
+        "Els residus d'explotacions agrícoles no perillosos utilitzats fora del marc agrari.",
+        "Els residus procedents de la construcció."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 508,
+        "label": "Guia d'estudi · pàgina 508",
+        "anchor": "gestionen en el seu àmbit territorial. Queden exclosos de l’aplicació d’aquesta Llei els residus radioactius, els residus resultants de la prospecció, l’extracció, el tractament i l’emmagatzematge de recursos minerals i de l’explotació de pedreres, els residus d’explotacions agrícoles i ramaderes que no",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 52,
+      "question": "Qui coordina el Centre de Comandament Avançat (CCA) del PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995, en absència del màxim responsable del Grup d'Intervenció?",
+      "options": [
+        "El director o directora del Pla sempre que hi sigui present.",
+        "El màxim responsable del Grup d'Ordre present al lloc.",
+        "El representant del CECAT que coordini les comunicacions.",
+        "La persona designada pel Gabinet d'Informació"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 52 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 53,
+      "question": "Quin criteri classifica un arbre de Nadal en la 1a categoria?",
+      "options": [
+        "La conicitat del 30-50% i dues anomalies.",
+        "L'alçària superior a 2 metres.",
+        "La presència de líquens en <10%.",
+        "La conicitat del 50-60% sense defectes."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 407,
+        "label": "Guia d'estudi · pàgina 407",
+        "anchor": "Nadal es classifiquen en dues úniques categories: • Categoria 1a: integrada per arbres de conicitat compresa entre el 50% i el 60%, abundància de brancatge i fullatge i color propi de l’espècie. No poden tenir cap dels defectes assenyalats a l’article 3 de la mateixa Ordre de 2 de juliol de 1990.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 54,
+      "question": "Segons l'Ordre MAH/120/2006, per la qual es modifica l'Ordre de 21 de juny de 1993 sobre cremes controlades en zones d'alta muntanya, quin període és habilitat per a cremes controlades de pastures a la Cerdanya?",
+      "options": [
+        "Entre l'1 de març i el 30 de setembre.",
+        "Entre el 15 de juny i el 15 d'octubre.",
+        "Entre l'1 d'octubre i el 30 d'abril.",
+        "Entre el 15 de març i el 15 de setembre."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 19"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 55,
+      "question": "Segons el Decret 64/2014, pel qual s'aprova el Reglament sobre protecció de la legalitat urbanística, quina circumstància agreuja la responsabilitat en una infracció urbanística?",
+      "options": [
+        "Sol·licitar una llicència amb retard.",
+        "Incomplir una ordre de suspensió d'obres prèvia.",
+        "Rehabilitar una construcció amb materials tradicionals.",
+        "Realitzar obres en sòl urbà consolidat."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 55 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 56,
+      "question": "D’acord amb el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina acció està prohibida a les zones de seguretat de carreteres durant el període d'alt risc d'incendis?",
+      "options": [
+        "Aclarir els arbres, per evitar la continuïtat horitzontal entre les capçades, fins arribar al 75%.",
+        "Segar la vegetació herbàcia.",
+        "Deixar restes vegetals superiors a 5 centímetres durant més de 3 dies.",
+        "Fer estassades selectives de vegetació arbustiva."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 57,
+      "question": "Quina és la definició de corredor en línies elèctriques segons el Decret 268/1996, pel qual s'estableixen mesures de tallada periòdica i selectiva de vegetació en la zona d'influència de les línies aèries de conducció elèctrica per a la prevenció d'incendis forestals i la seguretat de les instal·lacions?",
+      "options": [
+        "El camí per al pas de vehicles que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "La franja de 2 metres al voltant dels suports d'alta tensió.",
+        "El camí per al pas de persones que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "La zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels conductors més externs de la línia en la posició de gàlib horitzontal més desfavorable."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 57 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 348,
+        "label": "Guia d'estudi · pàgina 348",
+        "anchor": "diferents fases i el neutre d’un circuit, recoberts amb una funda protectora aïllant. — Traça: línia trencada que uneix els punts mitjans de les bases dels suports d’una línia. — Corredor: zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels conductors",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 58,
+      "question": "Segons l'Ordre de 16 de juliol de 1990 per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia, què es considera una col·lecció d'animals naturalitzats que requereix ser legalitzada pel departament competent en matèria de biodiversitat?",
+      "options": [
+        "La possessió de 2 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "La possessió com a mínim de 5 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "La possessió de 2 exemplars d'espècie protegida i 1 exemplar d'espècie salvatge.",
+        "La possessió de més de 3 exemplars o parts d'exemplars naturalitzats d'espècies protegides."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 302,
+        "label": "Guia d'estudi · pàgina 302",
+        "anchor": "relacionada • Ordre de 16 de juliol de 1990, per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia. • Ordre de 3 d’octubre de 1990, per la qual es regula la pràctica de la falconeria. • Resolució MAB/3275/2002, de 28 d’octubre, per la qual es disposa",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 59,
+      "question": "D'acord amb l'article 44.5 del Decret 266/2007, pel qual s'aprova el Reglament del Cos d'Agents Rurals, quin requisit és necessari per sol·licitar un canvi d'àrea d'especialització dins de la mateixa categoria del Cos d'Agents Rurals?",
+      "options": [
+        "Portar un mínim de cinc anys en llur especialitat.",
+        "Superar un concurs general de mèrits i capacitats.",
+        "Portar un mínim de dos anys en llur especialitat.",
+        "No es permeten canvis d'especialització."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 118,
+        "label": "Guia d'estudi · pàgina 118",
+        "anchor": "d’Agents Rurals tenen dret a una revisió mèdica anual, en la qual cal tenir en compte l’especialitat i la problemàtica de les condicions de treball del col·lectiu.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 60,
+      "question": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), quin és l'organisme responsable de la classificació dels llacs, les llacunes i els embassaments d'acord amb les seves possibilitats per a la navegació i el bany?",
+      "options": [
+        "L'Agència Catalana de l'Aigua, exclusivament.",
+        "El departament competent en matèria de medi ambient.",
+        "Les entitats locals amb competència en aigües.",
+        "Els organismes de la conca corresponent."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 61,
+      "question": "Segons la disposició transitòria cinquena del Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les accions següents està permesa respecte als exemplars de les espècies de plantes incloses en el Catàleg esmentat que estiguin en possessió de particulars abans de l'entrada en vigor del Reial decret 630/2013?",
+      "options": [
+        "Comercialitzar-los si es disposa d'autorització administrativa.",
+        "Mantenir-los en recintes enjardinats amb límits definits, sempre que els exemplars no es propaguin fora d'aquests límits.",
+        "Reproduir-los per a ús particular sense comercialització.",
+        "Cedir-los a altres particulars si aquests signen una declaració responsable."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 318,
+        "label": "Guia d'estudi · pàgina 318",
+        "anchor": "ial decret, poden continuar sent mantinguts pels seus propietaris, localitzats en recintes enjardinats, amb límits definits, i sempre que els exemplars no es propaguin fora d’aquests límits. En aquest cas, els posseïdors han d’adoptar mesures de prevenció adequades per evitar la propagació d’aquests",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 62,
+      "question": "D'acord amb l'article 17 de la Resolució ARP/259/2025, per la qual s'ordena la pesca a les aigües continentals de Catalunya durant la temporada 2025, quina de les actuacions següents està expressament prohibida per evitar la propagació d'espècies exòtiques invasores com el musclo zebrat (Dreissena polymorpha)?",
+      "options": [
+        "Practicar la pesca amb soles de feltre.",
+        "Pescar des d'una embarcació inflable.",
+        "Utilitzar hams de plom.",
+        "Emprar esquers artificials en aigües de salmònids."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 22"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 63,
+      "question": "Segons la Llei 17/2003, del Cos d'Agents Rurals, qui té la competència per imposar sancions per faltes molt greus dins del Cos d'Agents Rurals?",
+      "options": [
+        "L'inspector en cap del Cos d'Agents Rurals.",
+        "El director o directora del Cos d'Agents Rurals.",
+        "El conseller o consellera del departament al qual és adscrit el Cos d'Agents Rurals.",
+        "El secretari o secretària general del Departament d'Interior i Seguretat Pública."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 121,
+        "label": "Guia d'estudi · pàgina 121",
+        "anchor": "jurídic, especialment les disposicions sobre els drets fonamentals i les llibertats públiques. Faltes greus Són faltes greus, a més de les tipificades per la legislació general de Catalunya en matèria de funció pública, les següents: a) Incórrer en actes i conductes que atemptin contra la dignitat dels",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 64,
+      "question": "Quin departament de la Generalitat és competent per expedir l'autorització administrativa per a l'aprofitament dels recursos minerals?",
+      "options": [
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "El Departament d'Interior i Seguretat Pública.",
+        "El Departament d'Empresa i Treball."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 23"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 65,
+      "question": "D'acord amb les diferents xarxes hidrogràfiques que hi ha a Catalunya, quina de les afirmacions següents és CORRECTA sobre el riu Garona?",
+      "options": [
+        "Forma part de la xarxa Pirineus-Mediterrània.",
+        "Pertany a la xarxa mediterrània i desemboca al delta de l'Ebre.",
+        "És un dels principals afluents del Segre.",
+        "És l'únic riu de Catalunya que pertany a la xarxa atlàntica."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 65 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 590,
+        "label": "Guia d'estudi · pàgina 590",
+        "anchor": "travessen pertanyen al vessant mediterrani. Aquesta afirmació, però, té una excepció: la Garona, que neix a la Vall d’Aran, i que acaba desguassant al vessant atlàntic. La xarxa hidrogràfica catalana és integrada per dues conques hidrogràfiques importants, la de l’Ebre (gestionada per la Confederació",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 66,
+      "question": "D’acord amb el Decret 198/2015, de gestió agrícola dels efluents produïts en cellers i almàsseres, quina dosi màxima d'aplicació anual de les vinasses està establerta per a la gestió agrícola en els cellers?",
+      "options": [
+        "30 m³ per hectàrea.",
+        "70 m³ per hectàrea.",
+        "60 m³ per hectàrea.",
+        "15 tones per hectàrea."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 23"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 67,
+      "question": "Segons la Llei d'aigües i el seu Reglament, quin organisme és l'autoritat hidràulica competent per autoritzar les activitats extractives a les lleres dels rius en les conques internes de Catalunya?",
+      "options": [
+        "El Departament d'Empresa i Treball.",
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "La Confederació Hidrogràfica de l'Ebre (CHE).",
+        "L’Agència Catalana de l'Aigua (ACA)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 547,
+        "label": "Guia d'estudi · pàgina 547",
+        "anchor": "Treball), caldrà una autorització de l’autoritat hidràulica competent (l’ACA, en conques internes, i la CHE, a la conca de l’Ebre). El seguiment i el control d’aquestes activitats extractives continuarà essent competència de la inspecció minera del departament competent en matèria de mines (Departament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 68,
+      "question": "Segons el Reial decret 849/1986, pel qual s'aprova el Reglament del domini públic hidràulic, quin tipus d'infracció constitueix l'incompliment de les condicions imposades a les concessions i autoritzacions administratives quan no donen lloc a caducitat o revocació?",
+      "options": [
+        "Una infracció administrativa menys greu.",
+        "Una infracció administrativa greu.",
+        "Una infracció administrativa lleu.",
+        "Una infracció administrativa molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 69,
+      "question": "Segons el Decret 261/1999, pel qual s'aprova el sistema de codificació de la xarxa de carreteres de Catalunya, què indica el primer dígit en una carretera codificada com a C-32?",
+      "options": [
+        "La direcció dominant sud-est a nord-oest (perpendicular a la costa) de la zona nord de Catalunya.",
+        "La direcció dominant sud-oest a nord-est (paral·lela a la costa).",
+        "La titularitat de la via (comunitat autònoma, estat o diputació).",
+        "La categoria de la via (autopista, autovia o carretera convencional)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 69 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 70,
+      "question": "Què s'entén per residu inert segons el Decret legislatiu 1/2009, pel qual s'aprova el text refós de la Llei reguladora dels residus?",
+      "options": [
+        "El residu que pot reaccionar químicament en contacte amb l'aigua.",
+        "El residu amb una baixa lixiviabilitat de contaminants.",
+        "El residu considerat especial per la seva perillositat, però que no necessita gestió.",
+        "El residu que no experimenta transformacions físiques, químiques o biològiques significatives."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 71,
+      "question": "Quin d'aquests conceptes es defineix com \"l'alerta programada del personal i dels mitjans adscrits al Pla en què es planteja una situació inclosa en l'àmbit d'actuació del Pla i implica la participació de tota l'estructura\" al PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995?",
+      "options": [
+        "El simulacre.",
+        "L'exercici.",
+        "La implantació.",
+        "L'homologació."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 25"
+      },
+      "studyReference": {
+        "page": 561,
+        "label": "Guia d'estudi · pàgina 561",
+        "anchor": "una fuita tòxica, la vulnerabilitat d’un ecosistema davant d’un incendi forestal, etc. • Simulacre: consisteix en l’alerta programada del personal i dels mitjans adscrits al Pla. Es planteja una situació inclosa en l’àmbit d’actuació del Pla, i els destinataris del simulacre han d’executar les actuacions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 72,
+      "question": "D'acord amb la disposició final primera del Reial decret 216/2019, pel qual s'aprova la llista d'espècies exòtiques invasores preocupants per a la regió ultraperifèrica de les illes Canàries i pel qual es modifica el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, fins a quina data es podia declarar la tinença d'animals d'espècies exòtiques invasores adquirides amb anterioritat a la seva inclusió en el Catàleg esmentat?",
+      "options": [
+        "L'1 de gener de 2021.",
+        "L'1 de gener de 2020.",
+        "L'1 de gener de 2022.",
+        "L'1 de gener de 2023."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 25"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 73,
+      "question": "Quina dels hàbitats següents pot estar inclòs dins del catàleg espanyol d'habitats en perill de desaparició, creat per la Llei 42/2007, del patrimoni natural i de la biodiversitat?",
+      "options": [
+        "Un hàbitat que hagi estat destruït en la major part de la seva àrea de distribució natural.",
+        "Una àrea de distribució molt reduïda, però constant.",
+        "Un hàbitat que hagi patit un deteriorament de la seva composició, estructura i funcions ecològiques en part de la seva àrea de distribució natural.",
+        "Una hàbitat que estigui en risc mitjà de transformació irreversible a curt termini en una part significativa de la seva àrea de distribució."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 25"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 74,
+      "question": "D'acord amb la relació de procediments que fa l'annex VII de la Llei 42/2007, del patrimoni natural i de la biodiversitat, per a la captura o la mort d'animals està prohibit l'ús:",
+      "options": [
+        "D'hams per a l'exercici de la caça.",
+        "D'armes d'avantcàrrega el carregador de les quals pugui contenir més de dos cartutxos.",
+        "D'armes de repetició el carregador de les quals pugui contenir més de dos cartutxos.",
+        "D'hams per a l'exercici de la pesca."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 26"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 75,
+      "question": "Segons el Decret 148/1992, pel qual es regulen les activitats fotogràfiques, científiques i esportives que poden afectar les espècies de la fauna salvatge, dins de l'espai d'interès natural de la serra d'Ensija-els rasos de Peguera cal demanar autorització per realitzar l'activitat següent:",
+      "options": [
+        "Banyar-se al riu.",
+        "Fer senderisme.",
+        "Practicar espeleologia.",
+        "Anar amb raquetes de neu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 26"
+      },
+      "studyReference": {
+        "page": 456,
+        "label": "Guia d'estudi · pàgina 456",
+        "anchor": "zones de caça controlada caldrà una autorització prèvia per a la realització d’escalada, espeleologia, vol i descens per l’aire i aterratge d’ultralleugers, parapent, ala delta i altres aparells, tripulats o no, i la navegació amb embarcacions o altres aparells nàutics, bicicleta tot terreny i",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 76,
+      "question": "Quin dels espais naturals protegits següents engloba diversos paratges naturals d'interès nacional?",
+      "options": [
+        "El Parc Natural del Montgrí, les Illes Medes i el Baix Ter.",
+        "Parc Natural del Cap de Creus.",
+        "El Parc Natural de la Muntanya de Montserrat.",
+        "Parc Natural del Delta de l'Ebre."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 26"
+      },
+      "studyReference": {
+        "page": 435,
+        "label": "Guia d'estudi · pàgina 435",
+        "anchor": "Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals Són reserves naturals els espais",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 77,
+      "question": "Segons el Decret 153/2019, quina quantitat màxima de nitrogen procedent de dejeccions ramaderes i altres fertilitzants orgànics es pot aplicar anualment en una instal·lació de producció agrària no ecològica en zones vulnerables?",
+      "options": [
+        "100 kg N/ha.",
+        "200 kg N/ha.",
+        "150 kg N/ha.",
+        "170 kg N/ha."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 27"
+      },
+      "studyReference": {
+        "page": 534,
+        "label": "Guia d'estudi · pàgina 534",
+        "anchor": "quantitat màxima de nitrogen que procedeixi de les dejeccions ramaderes i d’altres fertilitzants orgànics a aplicar anualment és la que figura a l’annex 12 del Decret 153/2019. El càlcul del nitrogen aportat per les dejeccions ramaderes s’ha d’efectuar d’acord amb els criteris establerts a l’annex 14 del",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 78,
+      "question": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), per quin termini màxim s'atorguen les concessions d'extracció d'àrids amb exclusivitat en el domini públic hidràulic d'un tram de riu?",
+      "options": [
+        "5 anys.",
+        "10 anys.",
+        "20 anys.",
+        "15 anys"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 27"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 79,
+      "question": "Una unitat dels agents rurals del Solsonès està fent una inspecció posterior a una competició de circulació motoritzada realitzada a l'espai d'interès natural de la serra del Turp i Mora Condal-Valldan. Quin termini tenen els promotors per retirar tot el material de senyalització?",
+      "options": [
+        "Un màxim de 10 dies un cop finalitzada la competició.",
+        "Un màxim de 20 dies un cop finalitzada la competició.",
+        "Un màxim de 7 dies un cop finalitzada la competició.",
+        "Un màxim de 15 dies un cop finalitzada la competició."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 27"
+      },
+      "studyReference": {
+        "page": 463,
+        "label": "Guia d'estudi · pàgina 463",
+        "anchor": "reparació impossible o difícil. 15.3.6.4. Retirada de material i reparació del terreny Un cop finalitzada la competició esportiva, les persones o entitats promotores estan obligades a retirar-ne, en el termini màxim de set dies, tot el material de senyalització i de protecció que s’hi hagi instal·lat",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    },
+    {
+      "id": 80,
+      "question": "Segons el Reial decret 1432/2008, de mesures de protecció de l'avifauna contra la col·lisió i l'electrocució en línies elèctriques d'alta tensió, a quina distància s'han de col·locar els salvaocells o senyalitzadors visuals en els cables de terra?",
+      "options": [
+        "Cada 15 metres si el cable de terra és únic",
+        "Cada 10 metres si el cable de terra és únic.",
+        "Cada 5 metres si el cable de terra és únic.",
+        "Cada 25 metres si el cable de terra és únic."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 28,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 28"
+      },
+      "studyReference": {
+        "page": 426,
+        "label": "Guia d'estudi · pàgina 426",
+        "anchor": "limitada, l’òrgan competent de la comunitat autònoma podrà reduir les distàncies anteriors. Els salvaocells o senyalitzadors seran de la mida mínima següent: Espirals: amb 30 cm de diàmetre × 1 metre de longitud. De 2 tires en X: de 5 × 35 cm. Es pot utilitzar un altre tipus de senyalitzadors, sempre que",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A."
+    }
+  ]
+}

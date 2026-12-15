@@ -210,7 +210,9 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
     const question = this.current();
     const page =
       document === 'study'
-        ? (question?.studyReference.page ?? 1)
+        ? (question?.studyReference.status === 'unmapped'
+          ? 1
+          : (question?.studyReference.page ?? 1))
         : (question?.pdfReference.page ?? 1);
     this.activeDocument.set(document);
     this.targetPage.set(page);
@@ -281,7 +283,7 @@ export class ExamRunner implements AfterViewInit, OnDestroy {
    * pestaña nueva en la página indicada.
    */
   protected openStudyReference(question: ExamQuestion | null = this.current()): void {
-    if (!question) {
+    if (!question || question.studyReference.status === 'unmapped') {
       return;
     }
     this.pdfNavigation.goToStudyPage(question.studyReference.page);

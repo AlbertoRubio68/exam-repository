@@ -65,6 +65,206 @@
         "label": "Temari específic · Tema 20 · 20.2 Els plans especials d’emergències a Catalunya",
         "anchor": "s tècnics i científics adequats per avaluar-los i tractar-los. Actualment, són objecte de plans especials a Catalunya: — Incendis forestals (INFOCAT). — Inundacions (INUNCAT). — Nevades (NEUCAT). — Allaus (ALLAUCAT). — Contaminació d’aigües marines (CAMCAT). — Ventades (VENTCAT). — Sism"
       }
+    },
+    {
+      "question": "Indiqueu quins dels plans següents tenen la consideració de plans especials d’emergències de Catalunya:",
+      "options": [
+        "INUNCAT, FERROCAT i VENTCAT.",
+        "PLASEQCAT, AMBIENTCAT i ALLAUCAT.",
+        "AEROCAT, CAMCAT i RADCAT.",
+        "SISMICAT, PROCICAT i NEUCAT."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 576,
+        "label": "Guia d'estudi · pàgina 576",
+        "anchor": "aigües marines (CAMCAT). — Ventades (VENTCAT). — Sismes (SISMICAT). — Accidents aeris (AEROCAT). — Accidents químics (PLASEQCAT). — Accidents radiològics no nuclears (RADCAT). — Transport de mercaderies perilloses per carretera (TRANSCAT). — Pandèmies. L’aprovació dels plans especials correspon",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 43
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 43,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 576,
+          "label": "Guia d'estudi · pàgina 576",
+          "heading": "Tema 20",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Dins de l’estructura que estableix el PROCICAT, de quin grup forma part el Cos d'Agents Rurals?",
+      "options": [
+        "Del grup d’intervenció.",
+        "Del grup d’ordre.",
+        "Del grup logístic.",
+        "Del grup expert en funció del risc."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 566,
+        "label": "Guia d'estudi · pàgina 566",
+        "anchor": "representants d’organismes supramunicipals. Concretament, les funcions del Gabinet d’Informació del PROCICAT són les següents: — Recaptar informació sobre l’emergència i la seva evolució. Contrastar-la amb el CECAT. Centralitzar aquesta informació, i preparar-la per facilitar-la als mitjans de comunicació",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 47
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 47,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 566,
+          "label": "Guia d'estudi · pàgina 566",
+          "heading": "Tema 20",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Catalunya té una extensió de 32.108 km² i, físicament, està delimitada:",
+      "options": [
+        "Al nord amb Andorra i l’estat francès, a l’oest amb l’Aragó i al sud amb el País Valencià.",
+        "Al nord per la serralada dels Pirineus, al sud i a l’est per la mar Mediterrània i a l’oest per la depressió de l’Ebre.",
+        "Al nord per l’Occitània, a l’est per la mar Mediterrània i a l’oest per la depressió de l’Ebre.",
+        "Al nord per la serralada dels Pirineus, al sud i a l’est per la mar Mediterrània i a l’oest per la comunitat autònoma de l’Aragó."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 587,
+        "label": "Guia d'estudi · pàgina 587",
+        "anchor": "nord-est de la península Ibèrica, en la coneguda per regió mediterrània. Físicament, està delimitada al nord per la serralada dels Pirineus; al sud i a l’est, per la mar Mediterrània, i a l’oest, per la depressió de l’Ebre. Políticament, limita al nord amb Andorra i l’Estat francès; a l’oest, amb",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 60
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 60,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 587,
+          "label": "Guia d'estudi · pàgina 587",
+          "heading": "Tema 20",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el PROCICAT, quin grup d'actuació s'encarrega de dirigir i organitzar, si cal, l'evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones?",
+      "options": [
+        "El Grup d'Intervenció.",
+        "El Grup d'Ordre.",
+        "El Grup Sanitari.",
+        "El Grup d'Atenció i Logístic."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 47 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 568,
+        "label": "Guia d'estudi · pàgina 568",
+        "anchor": "tasques d’acompanyament de vehicles o subministraments que es considerin bàsics. — Dirigir i organitzar, si cal, l’evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones. — Coordinar les seves actuacions amb els altres grups a través del CCA. — Exercir les funcions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 47
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 47,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 568,
+          "label": "Guia d'estudi · pàgina 568",
+          "heading": "Tema 20",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin d'aquests conceptes es defineix com \"l'alerta programada del personal i dels mitjans adscrits al Pla en què es planteja una situació inclosa en l'àmbit d'actuació del Pla i implica la participació de tota l'estructura\" al PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995?",
+      "options": [
+        "El simulacre.",
+        "L'exercici.",
+        "La implantació.",
+        "L'homologació."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 25"
+      },
+      "studyReference": {
+        "page": 561,
+        "label": "Guia d'estudi · pàgina 561",
+        "anchor": "una fuita tòxica, la vulnerabilitat d’un ecosistema davant d’un incendi forestal, etc. • Simulacre: consisteix en l’alerta programada del personal i dels mitjans adscrits al Pla. Es planteja una situació inclosa en l’àmbit d’actuació del Pla, i els destinataris del simulacre han d’executar les actuacions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 71
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 71,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 561,
+          "label": "Guia d'estudi · pàgina 561",
+          "heading": "Tema 20",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

@@ -66,6 +66,326 @@
         "label": "Temari específic · Tema 14 · 14.1 Protecció dels espais naturals terrestres i marítims: normativa i regulació d’aplicació a Catalunya",
         "anchor": "d’espais naturals (amb la seva modificació de l’any 2006), la declaració d’un espai com a zona d’especial conservació (ZEC) o com a zona d’es- pecial protecció per a les aus (ZEPA) comporta la seva inclusió automàtica en el pla d’espais d’interès natural."
       }
+    },
+    {
+      "question": "D’acord amb la Directiva 92/43/CEE del Consell, de 21 de maig, relativa a la conservació dels hàbitats naturals i de la fauna i flora silvestres, es crea una xarxa ecològica europea coherent de zones especials de conservació, anomenada Natura 2000, que inclourà:",
+      "options": [
+        "Tots els espais existents en el seu territori que incloguin els hàbitats de les espècies incloses als annexos II, IV i V d’aquesta Directiva que en garanteixin la conservació i recuperació.",
+        "Llocs suficients que seran determinats directament per la Comissió Europea mitjançant estudi i avaluació i que incloguin hàbitats de les espècies dels annexos I, II, IV i V d’aquesta Directiva.",
+        "Llocs que incloguin hàbitats naturals de l’annex I i hàbitats de les espècies de l’annex II d’aquesta Directiva, segons la seva representació en el territori, que garanteixin un estat de conservació favorable.",
+        "Tota la xarxa d’espais naturals de protecció especial existent a l’estat membre en les seves diferents modalitats, de manera que s’asseguri el manteniment de la biodiversitat."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 23
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 23,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 442,
+          "label": "Guia d'estudi · pàgina 442",
+          "heading": "Tema 14",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Els espais naturals que presenten valors naturals qualificats, la protecció dels quals es fa amb l'objectiu d'aconseguir-ne la conservació d'una manera compatible amb l'aprofitament ordenat dels seus recursos i l'activitat dels seus habitants s’anomenen:",
+      "options": [
+        "Reserves naturals.",
+        "Paratges naturals d’interès nacional.",
+        "Parcs naturals.",
+        "Parcs nacionals."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 43 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 43
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 43,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 436,
+          "label": "Guia d'estudi · pàgina 436",
+          "heading": "Tema 14",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "El Parc Nacional d’Aigüestortes i Estany de Sant Maurici té una superfície de 40.852 hectàrees dividides en 14.119 ha de Parc Nacional estricte i 26.733 de zona perifèrica de protecció. La seva superfície cau dins d’aquestes comarques:",
+      "options": [
+        "Pallars Sobirà, Pallars Jussà, Val d’Aran i Alt Urgell.",
+        "Alt Urgell, Alta Ribagorça, Pallars Sobirà i Val d’Aran.",
+        "Noguera, Pallars Sobirà, Pallars Jussà i Val d’Aran.",
+        "Alta Ribagorça, Pallars Sobirà, Pallars Jussà i Val d’Aran."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 46
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 46,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 435,
+          "label": "Guia d'estudi · pàgina 435",
+          "heading": "Tema 14",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La declaració d'un espai natural de protecció especial (ENPE):",
+      "options": [
+        "No exclou la possibilitat que a dins puguin ésser constituïts altres nuclis de protecció que prenguin alguna de les altres modalitats de protecció.",
+        "Obliga que dins sigui constituït un Parc Nacional.",
+        "Obliga, com a mínim, que dins siguin constituïts un paratge natural de més de 250 hectàrees i una reserva natural.",
+        "Exclou la possibilitat que a dins puguin ésser constituïts altres nuclis de protecció que prenguin alguna de les altres modalitats de protecció."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 434,
+        "label": "Guia d'estudi · pàgina 434",
+        "anchor": "exclou la possibilitat que a dins puguin ésser constituïts altres nuclis de protecció que prenguin alguna de les altres modalitats de protecció. Actualment, al territori català hi ha un total de 86 ENPES, distribuïts en parc nacional (1), parcs naturals (14), reserves naturals (64) i paratges naturals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 68
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 68,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 434,
+          "label": "Guia d'estudi · pàgina 434",
+          "heading": "Tema 14",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "La gestió dels parcs nacionals, de les reserves naturals integrals i dels paratges naturals d'interès nacional correspon a:",
+      "options": [
+        "L'Administració de la Generalitat.",
+        "Les entitats locals, els propietaris i les entitats afectades en els òrgans rectors amb la participació de la Generalitat.",
+        "La Xarxa Natura 2000.",
+        "Els seus promotors."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 74
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 74,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 440,
+          "label": "Guia d'estudi · pàgina 440",
+          "heading": "Tema 14",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina característica defineix el Pla d'espais d'interès natural (PEIN)?",
+      "options": [
+        "Només s'aplica en espais marins.",
+        "Té caràcter vinculant per a altres plans territorials.",
+        "És un instrument de gestió voluntària per als municipis.",
+        "Exclou automàticament els espais de la Xarxa Natura 2000."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 3"
+      },
+      "studyReference": {
+        "page": 440,
+        "label": "Guia d'estudi · pàgina 440",
+        "anchor": "Parlament de Catalunya l’any 1995). D’aquesta manera, les seves determinacions tenen caràcter vinculant per a tots els altres instruments de planificació física del territori.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 3
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 3,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 440,
+          "label": "Guia d'estudi · pàgina 440",
+          "heading": "Tema 14",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin d'aquests quatre indrets de Catalunya és un paratge natural d'interès nacional?",
+      "options": [
+        "La serra de Rodes.",
+        "Les illes Medes.",
+        "El delta del Llobregat.",
+        "L'estany de Sant Maurici."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 5 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 435,
+        "label": "Guia d'estudi · pàgina 435",
+        "anchor": "Pedraforca (no és inclòs al Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 5
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 5,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 435,
+          "label": "Guia d'estudi · pàgina 435",
+          "heading": "Tema 14",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin dels espais naturals protegits següents engloba diversos paratges naturals d'interès nacional?",
+      "options": [
+        "El Parc Natural del Montgrí, les Illes Medes i el Baix Ter.",
+        "Parc Natural del Cap de Creus.",
+        "El Parc Natural de la Muntanya de Montserrat.",
+        "Parc Natural del Delta de l'Ebre."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 76 · pàgina 26"
+      },
+      "studyReference": {
+        "page": 435,
+        "label": "Guia d'estudi · pàgina 435",
+        "anchor": "Parc Natural del Cadí-Moixeró). • Pinya de Rosa. • Serra de Rodes. • Cap Gros - cap de Creus. • Punta Falconera - cap de Norfeu (aquest, junt amb la serra de Rodes i el cap Gros - cap de Creus, inclosos al Parc Natural del Cap de Creus). 14.1.3.3. Reserves naturals Són reserves naturals els espais",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 76
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 76,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 435,
+          "label": "Guia d'estudi · pàgina 435",
+          "heading": "Tema 14",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

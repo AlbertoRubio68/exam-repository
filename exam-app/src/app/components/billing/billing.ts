@@ -4,13 +4,13 @@ import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { AuthService } from '../../services/auth.service';
-import { BillingService } from '../../services/billing.service';
+import { BillingService, type ActiveEntitlement } from '../../services/billing.service';
 
 /** Información comercial pública; el precio y la autorización efectiva se resuelven en el servidor. */
 const BILLING_PRODUCT = {
   code: 'premium',
   name: 'Pla Premium',
-  price: '9,99 € / mes',
+  price: '30,00 € / mes',
   benefits: [
     'Accés als exàmens premium disponibles',
     'Progrés i intents associats al teu compte',
@@ -35,6 +35,9 @@ export class BillingComponent {
 
   readonly product = BILLING_PRODUCT;
   readonly authenticated = computed(() => Boolean(this.auth.session()));
+  readonly activeEntitlements = signal<readonly ActiveEntitlement[]>([]);
+  readonly hasActiveEntitlement = computed(() => this.activeEntitlements().length > 0);
+  readonly entitlementsLoading = signal(false);
   readonly checkoutLoading = signal(false);
   readonly portalLoading = signal(false);
   readonly errorMessage = signal<string | null>(null);
@@ -80,6 +83,15 @@ export class BillingComponent {
   private async initialize(): Promise<void> {
     const session = await this.auth.whenReady();
     if (!session) return;
+
+    this.entitlementsLoading.set(true);
+    try {
+      this.activeEntitlements.set(await this.billing.loadActiveEntitlements());
+    } catch (error) {
+      this.showError(error);
+    } finally {
+      this.entitlementsLoading.set(false);
+    }
 
     const status = this.checkoutStatus();
     if (status === 'success') {

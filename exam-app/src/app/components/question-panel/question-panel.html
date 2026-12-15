@@ -41,6 +41,19 @@
       </h2>
 
       <div class="mt-3 flex flex-wrap items-center gap-2">
+        @if (question.studyReference.status === 'unmapped') {
+        <div
+          data-testid="question-study-reference-blocked"
+          class="inline-flex items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1.5 text-xs font-medium text-amber-800"
+          role="status"
+        >
+          <span aria-hidden="true">⚠️</span>
+          Guia no mapeada · revisión pendiente
+        </div>
+        <span class="min-w-0 truncate text-xs text-amber-700">{{
+          question.studyReference.reason
+        }}</span>
+      } @else {
         <button
           type="button"
           data-testid="question-study-reference"
@@ -62,6 +75,7 @@
         <span class="min-w-0 truncate text-xs text-slate-500">{{
           question.studyReference.label
         }}</span>
+        }
       </div>
 
       <fieldset class="mt-4">

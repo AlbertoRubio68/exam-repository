@@ -44,6 +44,486 @@
         "label": "Temari general · Tema 4 · 4.6 Incompatibilitats",
         "anchor": "leix els tres principis pels quals es regeix el règim d’incompatibilitats: 1. Principi de dedicació a un sol lloc de treball, d’acord amb el qual el personal comprès en l’àmbit d’aplicació de la Llei d’incompatibilitats no pot fer compatible la seva activitat amb l’exercici d’un seg"
       }
+    },
+    {
+      "question": "D’acord amb l’article 131.2 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, els contractes que subscriguin les administracions públiques s’han d’adjudicar ordinàriament utilitzant una pluralitat de criteris d’adjudicació basats en el principi de:",
+      "options": [
+        "Millor relació termini d’execució-qualitat.",
+        "Millor relació cost-benefici.",
+        "Millor relació termini d’execució-preu.",
+        "Millor relació qualitat-preu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 6"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 12
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 12,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 75,
+          "label": "Guia d'estudi · pàgina 75",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "De conformitat amb l’Acord GOV/25/2015, de 24 de febrer, pel qual s’aprova el Codi d’ètica de la Policia de Catalunya, la pràctica policial és:",
+      "options": [
+        "Un correcte exercici de les funcions de manera exemplar i eficient per preservar la necessària confiança amb la ciutadania.",
+        "Una predisposició a l’autodomini mental, al control emocional i a l’autoconsciència.",
+        "Un adequat desenvolupament de la funció que li correspon amb amabilitat i empatia, tot facilitant l’accessibilitat de la ciutadania.",
+        "Un servei públic que protegeix la integritat, els drets i les llibertats de les persones i que, a la vegada, vetlla per la pau i per la cohesió social."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 28 · pàgina 10"
+      },
+      "studyReference": {
+        "page": 67,
+        "label": "Guia d'estudi · pàgina 67",
+        "anchor": "resta de l’ordenament jurídic, i han d’actuar d’acord amb els principis d’objectivitat, integritat, neutralitat, responsabilitat, imparcialitat, confidencialitat, dedicació al servei públic, transparència, exemplaritat, austeritat, accessibilitat, eficàcia, honradesa, promoció de l’entorn cultural",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 28
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 28,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 67,
+          "label": "Guia d'estudi · pàgina 67",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El fet d’originar enfrontaments en els centres de treball o prendre-hi part és una falta disciplinària...",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 11"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 33
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 33,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 78,
+          "label": "Guia d'estudi · pàgina 78",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "El Reglament europeu (EU) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades, estableix una prohibició general del tractament de les categories especials de dades personals que revelin:",
+      "options": [
+        "Les dades retributives i les relatives a la vida laboral i sobre els drets de previsió social.",
+        "El tractament de dades bancàries o financeres, i les dades relatives a la participació en societats civils o mercantils.",
+        "Les opinions polítiques, les conviccions religioses i l’afiliació sindical.",
+        "Les dades acadèmiques i les titulacions assolides, i les dades relacionades amb la carrera professional."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 66,
+        "label": "Guia d'estudi · pàgina 66",
+        "anchor": "orientació i identitat sexual, expressió de gènere, característiques sexuals, religió o conviccions, opinió, discapacitat, edat o qualsevol altra condició o circumstància personal o social. j. A l’adopció de mesures que afavoreixin la conciliació de la vida personal, familiar i laboral. k. A la",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 34
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 34,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 66,
+          "label": "Guia d'estudi · pàgina 66",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Indiqueu quins dels següents sistemes de provisió dels funcionaris són extraordinaris:",
+      "options": [
+        "L’adscripció definitiva i la permuta de llocs de treball.",
+        "La redistribució d’efectius i la mobilitat per trasllat de llocs de treball.",
+        "El trasllat interdepartamental i l’encàrrec de superior categoria.",
+        "L’acumulació de serveis i la comissió de serveis."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 44 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 73,
+        "label": "Guia d'estudi · pàgina 73",
+        "anchor": "naturalesa de llurs funcions així es determini en la relació de llocs de treball. 2. Sistemes extraordinaris de provisió. Els llocs de treball reservats a funcionaris també es podran proveir de forma extraordinària per alguns dels sistemes següents (article 6): a. Comissió de serveis (article 101). Els",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 44
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 44,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 73,
+          "label": "Guia d'estudi · pàgina 73",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "L’agent rural que, en profit propi o d’un tercer, rebi o solꞏliciti, per si mateix o per una persona interposada, una donació, favor o retribució de qualsevol classe o accepti un oferiment o promesa per dur a terme en l’exercici del seu càrrec un acte contrari als deures inherents a aquest càrrec, incorre en el delicte de:",
+      "options": [
+        "Tràfic d’influències.",
+        "Frau.",
+        "Suborn.",
+        "Prevaricació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 68,
+        "label": "Guia d'estudi · pàgina 68",
+        "anchor": "obligacions. e. Han d’administrar els recursos i béns públics amb austeritat i no utilitzar-los en profit propi o de persones pròximes. Així mateix, tenen el deure de vetllar per la seva conservació. f. Han de rebutjar qualsevol regal, favor o servei en condicions avantatjoses que vagi més enllà dels usos",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 45
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 45,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 68,
+          "label": "Guia d'estudi · pàgina 68",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina de les circumstàncies següents NO està prevista per poder nomenar personal funcionari interí, d’acord amb el Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut bàsic de l’empleat públic (EBEP)?",
+      "options": [
+        "L’existència de places vacants quan no sigui possible la seva cobertura per funcionaris de carrera.",
+        "La substitució transitòria dels titulars.",
+        "L’execució de programes de caràcter temporal, que no poden tenir una durada superior a dos anys, ampliable fins a sis mesos més per les lleis de funció pública que es dictin en desplegament de l’EBEP.",
+        "L’excés o l’acumulació de tasques per un termini màxim de sis mesos, dins d’un període de dotze mesos."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 56 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 65,
+        "label": "Guia d'estudi · pàgina 65",
+        "anchor": "i drets que són comuns a tots dos però no al personal eventual o al personal funcionari interí. En qualsevol cas, l’article 14 TRLEBEP reconeix als empleats públics els drets de caràcter individual següents: a. A la inamovibilitat en la condició de funcionari de carrera. b. A l’exercici efectiu",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 56
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 56,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 65,
+          "label": "Guia d'estudi · pàgina 65",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Un agent rural adscrit a l’Àrea Bàsica de l’Urgell viu amb el seu germà a Bellpuig. El seu germà te programada a Lleida una intervenció quirúrgica sense hospitalització que requerirà repòs domiciliari. Quants dies de permís li correspondran a l’agent rural?",
+      "options": [
+        "Quatre dies hàbils.",
+        "Cinc dies hàbils.",
+        "Tres dies hàbils.",
+        "No li correspon cap dia de permís."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 68 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 66,
+        "label": "Guia d'estudi · pàgina 66",
+        "anchor": "rebre protecció eficaç en matèria de seguretat i salut en el treball. n. A les vacances, descansos, permisos i llicències. o. A la jubilació segons els termes i les condicions que estableixen les normes aplicables. p. A les prestacions de la Seguretat Social corresponents al règim que els sigui aplicable. q. A la lliure associació professional. r. I, finalment, als altres drets reconeguts per l’ordenament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 68
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 68,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 66,
+          "label": "Guia d'estudi · pàgina 66",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "L'article 16 del RDL 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut bàsic de l'empleat públic, estableix que la carrera horitzontal dels funcionaris de carrera consisteix en:",
+      "options": [
+        "L’ascens des d’un cos o escala d’un subgrup, o grup de classificació professional en el supòsit que aquest no tingui subgrup, a un altre de superior.",
+        "La progressió de grau, categoria, esglaó o altres conceptes anàlegs, sense necessitat de canviar de lloc de treball.",
+        "L’ascens en l’estructura de llocs de treball pels procediments de provisió.",
+        "L’accés a cossos o escales del mateix subgrup professional."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 23 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 23
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 23,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 72,
+          "label": "Guia d'estudi · pàgina 72",
+          "heading": "Tema 4",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La Llei 8/2006, de 5 de juliol, de mesures de conciliació de la vida personal, familiar i laboral del personal al servei de les administracions públiques de Catalunya indica que el període d’excedència voluntària per tenir cura d’un fill no pot ser superior a:",
+      "options": [
+        "Cinc anys per tenir cura de cada fill si ho és per naturalesa.",
+        "Tres anys per tenir cura de cada fill tant si ho és per naturalesa com si ho és per adopció i un any, per cada fill, si ho és per acolliment permanent.",
+        "Tres anys per tenir cura de cada fill si ho és per naturalesa i un any, per cada fill, si ho és per adopció o acolliment permanent o preadoptiu.",
+        "Tres anys per tenir cura de cada fill tant si ho és per naturalesa com si ho és per adopció o acolliment permanent o preadoptiu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 71,
+        "label": "Guia d'estudi · pàgina 71",
+        "anchor": "agent del Cos d’Agents Rurals Temari General - Tema 4 d. Excedència per tenir cura d’un fill. Els funcionaris tenen dret a un període d’excedència voluntària no superior a tres anys per tenir cura de cada fill, tant si ho és per naturalesa com si ho és per adopció o acolliment permanent o preadoptiu",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 73
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 73,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 71,
+          "label": "Guia d'estudi · pàgina 71",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina situació administrativa s'aplica a un funcionari que presta serveis en una organització internacional amb autorització de la Generalitat, segons l'article 88 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública?",
+      "options": [
+        "Servei actiu.",
+        "Serveis especials.",
+        "Excedència forçosa.",
+        "Excedència voluntària per incompatibilitats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 6 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 65,
+        "label": "Guia d'estudi · pàgina 65",
+        "anchor": "l’Estat, que configura el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP), com la norma fonamental d’estructuració i consolidació de la funció pública catalana",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 6
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 6,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 65,
+          "label": "Guia d'estudi · pàgina 65",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons l'article 115 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, quin tipus de falta representa l'abandonament del servei?",
+      "options": [
+        "Falta lleu.",
+        "Falta greu.",
+        "Falta molt greu.",
+        "Falta disciplinària menor."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 9 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 77,
+        "label": "Guia d'estudi · pàgina 77",
+        "anchor": "empleat públic (TRLEBEP), el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública (TRFP) i el Decret 243/1995, de 27 de juny, pel qual s’aprova el Reglament de règim disciplinari",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 9
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 9,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 77,
+          "label": "Guia d'estudi · pàgina 77",
+          "heading": "Tema 4",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

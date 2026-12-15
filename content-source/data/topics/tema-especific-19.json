@@ -44,6 +44,326 @@
         "label": "Temari específic · Tema 19 · 19.15 Infraccions i sancions",
         "anchor": "protegit. 2. Constitueixen infraccions greus: a) La realització d’activitats extractives sense tenir aprovat el programa de restauració o incomplint-ne el contingut. b) La realització d’activitats extractives sense haver dipositat la fiança inicial de restauració o qualsevol de"
       }
+    },
+    {
+      "question": "En relació amb la classificació de les armes reglamentades, a quin apartat de la categoria 7a pertanyen els arcs, segons el Reial decret 137/1993, de 29 de gener, pel qual s’aprova el Reglament d’armes?",
+      "options": [
+        "7a.4",
+        "7a.5",
+        "7a.3",
+        "7a.2"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 13"
+      },
+      "studyReference": {
+        "page": 542,
+        "label": "Guia d'estudi · pàgina 542",
+        "anchor": "aprofitament i benefici de tots els jaciments minerals i d’altres recursos geològics, sigui quin sigui el seu origen i estat físic. La investigació i l’aprofitament dels hidrocarburs líquids i gasosos i la investigació i l’aprofitament de minerals radioactius es regulen per les seves pròpies normatives",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 40
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 40,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 542,
+          "label": "Guia d'estudi · pàgina 542",
+          "heading": "Tema 19",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "L’article 9 bis del Reial decret 849/1986, d’11 d’abril, pel qual s’aprova el Reglament del Domini Públic Hidràulic (DPH), que desenvolupa els títols preliminar, I, IV, V, VI, VII i VIII del text refós de la Llei d’aigües, aprovat pel Reial decret legislatiu 1/2001, de 20 de juliol, estableix les limitacions als usos, en la situació bàsica de sòl rural, en la zona de flux preferent. Quins d’aquests usos són permesos?",
+      "options": [
+        "Les instalꞏlacions permanents d’aparcaments de vehicles en superfície.",
+        "La construcció de petites edificacions destinades a usos agrícoles, de 40 m² de superfície màxima, de manera excepcional.",
+        "Les granges d’animals que s’han d’incloure en el Registre d’Explotacions Ramaderes.",
+        "Les acampades, les zones destinades a l’allotjament en els càmpings i els edificis d’usos vinculats."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 46 · pàgina 14"
+      },
+      "studyReference": {
+        "page": 554,
+        "label": "Guia d'estudi · pàgina 554",
+        "anchor": "abril, pel qual s’aprova el Reglament del domini públic hidràulic, que desplega els títols preliminar I, IV, V, VI i VII de la Llei 29/1985, de 2 d’agost, d’aigües. • Reial decret 975/2009, de 12 de juny, sobre gestió dels residus de les indústries extractives i de protecció i rehabilitació de l’espai",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 46
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 46,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 554,
+          "label": "Guia d'estudi · pàgina 554",
+          "heading": "Tema 19",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, els plans de protecció civil són eines de planificació que estableixen el funcionament i l'organització dels recursos humans i materials per millorar la resposta davant d'emergències o risc greu. Els plans de protecció civil es classifiquen en:",
+      "options": [
+        "D’alerta, d’emergència i d’alarma.",
+        "Urgents, a mitjà termini i a llarg termini.",
+        "Municipals, regionals i nacionals.",
+        "Territorials, especials i d'autoprotecció."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 11 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 556,
+        "label": "Guia d'estudi · pàgina 556",
+        "anchor": "emergències o risc greu. Els plans de protecció civil poden ser territorials, especials i d’autoprotecció: • Els plans territorials preveuen, amb caràcter general, les emergències que es poden produir en el seu àmbit. Els nivells bàsics de planificació són el conjunt de Catalunya i els municipis, tot",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 11
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 11,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 556,
+          "label": "Guia d'estudi · pàgina 556",
+          "heading": "Tema 19",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "La realització d'activitats extractives sense haver dipositat la fiança inicial de restauració o qualsevol de les seves revisions anuals constitueix una infracció:",
+      "options": [
+        "Molt greu.",
+        "Greu.",
+        "Lleu.",
+        "Molt lleu."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 33 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 553,
+        "label": "Guia d'estudi · pàgina 553",
+        "anchor": "restauració o incomplint-ne el contingut. b) La realització d’activitats extractives sense haver dipositat la fiança inicial de restauració o qualsevol de les seves revisions anuals. c) L’execució de treballs fora de l’àrea autoritzada amb modificació del relleu original. d) Els incompliments de les condicions",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 33
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 33,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 553,
+          "label": "Guia d'estudi · pàgina 553",
+          "heading": "Tema 19",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 12/1981, de 24 de desembre, per la qual s'estableixen normes addicionals de protecció dels espais d'especial interès natural afectats per activitats extractives, les concessions d’explotació dels recursos miners que comporten activitats extractives han d’incloure dins el projecte d’explotació un programa de:",
+      "options": [
+        "Rehabilitació.",
+        "Recuperació.",
+        "Restauració.",
+        "Revegetació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 53
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 53,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 548,
+          "label": "Guia d'estudi · pàgina 548",
+          "heading": "Tema 19",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quin departament de la Generalitat és competent per expedir l'autorització administrativa per a l'aprofitament dels recursos minerals?",
+      "options": [
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "El Departament d'Interior i Seguretat Pública.",
+        "El Departament d'Empresa i Treball."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 64 · pàgina 23"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 64
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 64,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 545,
+          "label": "Guia d'estudi · pàgina 545",
+          "heading": "Tema 19",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei d'aigües i el seu Reglament, quin organisme és l'autoritat hidràulica competent per autoritzar les activitats extractives a les lleres dels rius en les conques internes de Catalunya?",
+      "options": [
+        "El Departament d'Empresa i Treball.",
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "La Confederació Hidrogràfica de l'Ebre (CHE).",
+        "L’Agència Catalana de l'Aigua (ACA)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 67 · pàgina 23"
+      },
+      "studyReference": {
+        "page": 547,
+        "label": "Guia d'estudi · pàgina 547",
+        "anchor": "Treball), caldrà una autorització de l’autoritat hidràulica competent (l’ACA, en conques internes, i la CHE, a la conca de l’Ebre). El seguiment i el control d’aquestes activitats extractives continuarà essent competència de la inspecció minera del departament competent en matèria de mines (Departament",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 67
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 67,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 547,
+          "label": "Guia d'estudi · pàgina 547",
+          "heading": "Tema 19",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), per quin termini màxim s'atorguen les concessions d'extracció d'àrids amb exclusivitat en el domini públic hidràulic d'un tram de riu?",
+      "options": [
+        "5 anys.",
+        "10 anys.",
+        "20 anys.",
+        "15 anys"
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 78 · pàgina 27"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 78
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 78,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 547,
+          "label": "Guia d'estudi · pàgina 547",
+          "heading": "Tema 19",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

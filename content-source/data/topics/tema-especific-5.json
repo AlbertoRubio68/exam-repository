@@ -107,6 +107,406 @@
         "label": "Temari específic · Tema 5 · 5.1 L’activitat piscícola a Catalunya: normativa i regulació de la pesca esportiva a les aigües continentals a Catalunya",
         "anchor": "a invasores, que s’han de sacrificar immediatament. Únicament es permet l’ús del viver o sac de retenció (rejón) per al manteniment en viu de les captures. Queda totalment prohibit l’ús de cubells, galledes, cordes, passadors (stringers) i materials similars passats per l’o"
       }
+    },
+    {
+      "question": "D’acord amb l’article 42.1 de la Llei 22/2009, del 23 de desembre, d’ordenació sostenible de la pesca en aigües continentals, cal estar en possessió de la llicència de pesca i d’un permís de pesca per a pescar en:",
+      "options": [
+        "Una zona de pesca lliure.",
+        "Un vedat de pesca.",
+        "Una zona de pesca controlada.",
+        "Un refugi de pesca."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 226,
+        "label": "Guia d'estudi · pàgina 226",
+        "anchor": "- tives i de la resta d’excepcions establertes per aquesta Llei. L’únic requeriment per pescar en les zones de pesca lliure sense mort és estar en possessió de la llicència pertinent. Les zones de pesca lliure sense mort han d’ésser establertes pel Pla d’ordenació de la pesca en aigües continentals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 15
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 15,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 226,
+          "label": "Guia d'estudi · pàgina 226",
+          "heading": "Tema 5",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Resolució anual per la qual s’ordena la pesca a les aigües continentals de Catalunya, les aigües de pesca de Catalunya es classifiquen, d’acord amb les espècies que s’hi pesquen i els moments de l’any en què la pesca està autoritzada en:",
+      "options": [
+        "Aigües de salmònids, aigües de ciprínids de baixa muntanya, aigües de ciprínids d’alta muntanya i aigües de pesca professional.",
+        "Zones de pesca professional, aigües de salmònids, aigües de ciprínids i aigües de pesca lliures.",
+        "Aigües de ciprínids, aigües de salmònids de baixa muntanya, aigües de salmònids d’alta muntanya i zones intensives.",
+        "Zones intensives, aigües de pesca lliures, aigües de ciprínids de baixa muntanya i aigües de salmònids d’alta muntanya."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 7"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 16
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 16,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 225,
+          "label": "Guia d'estudi · pàgina 225",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Dins de l'àmbit de la pesca, s'entén com a translocació:",
+      "options": [
+        "L'actuació consistent a capturar en el medi natural qualsevol exemplar d'espècie de peix, de crustaci o de mol·lusc, en qualsevol estadi biològic, i posteriorment alliberar-lo en un tram diferent al de captura, fins al qual l'espècie no podria arribar per si mateixa.",
+        "L'actuació d'alliberament en l'ecosistema de qualsevol exemplar d'espècie o subespècie autòctona de peix, de crustaci, de mol·lusc o d'altres organismes, en qualsevol estadi biològic, amb l'objectiu de recuperar-ne una població local allà on hagi desaparegut o s'hagi reduït fins a un nivell que la faci inviable.",
+        "L'actuació d'alliberament en l'ecosistema de qualsevol exemplar d'espècie de fauna piscícola, en qualsevol estadi biològic, en masses d'aigua en què l'espècie no és present d'una manera natural i a les quals els individus d'aquesta no podrien arribar per si mateixos.",
+        "Qualsevol conducta que, mitjançant l'ús d'arts, substàncies o altres mitjans adequats, tendeix a buscar, atreure o perseguir peixos o crustacis que habiten en l'ecosistema aquàtic continental amb la finalitat de capturar-los."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 22 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 210,
+        "label": "Guia d'estudi · pàgina 210",
+        "anchor": "alliberament d’exemplars d’espècies pescables per tal de satisfer la demanda de pesca. n) Translocació: l’actuació consistent a capturar en el medi natural qualsevol exemplar d’espècie de peix, de crustaci o de mol·lusc, en qualsevol estadi biològic, i posteriorment alliberar-lo en un tram diferent",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 22
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 22,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 210,
+          "label": "Guia d'estudi · pàgina 210",
+          "heading": "Tema 5",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona un pescador que acaba de capturar un silur ( Silurus glanis) viu amb una longitud de 45 cm al pantà de Riba-roja. A requeriment dels agents, mostra la llicència de pesca pertinent en vigor. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "Cal denunciar-lo per pescar espècies exòtiques invasores i fer el comís de l’exemplar i dels estris emprats.",
+        "No cal fer res si les captures són per a consum propi i no es comercialitzen, ja que disposa de la llicència corresponent en vigor.",
+        "Cal denunciar-lo per pescar il·legalment i retornar a l’aigua l’exemplar capturat.",
+        "Cal verificar que el pescador sacrifica l’exemplar capturat de forma immediata, atès que és una espècie declarada exòtica invasora."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 45 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 45
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 45,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 229,
+          "label": "Guia d'estudi · pàgina 229",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Es considera una infracció greu:",
+      "options": [
+        "Pescar sense el permís de pesca o la llicència de pesca pertinents.",
+        "Destruir o alterar les zones de fresa en trams de cursos o masses d'aigua classificades com a aigües de reserva genètica.",
+        "Ultrapassar el nombre de captures autoritzades en un percentatge igual o superior al 30%.",
+        "Danyar, destruir, inutilitzar o canviar de lloc els indicadors o els rètols que continguin senyalitzacions o informacions dels diversos trams, zones de pesca o masses d'aigua."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 18"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 63
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 63,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 233,
+          "label": "Guia d'estudi · pàgina 233",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La Resolució ACC/626/2022, de 7 de març, per la qual s'ordena la pesca a les aigües continentals de Catalunya durant la temporada 2022 estableix que cada zona de pesca controlada disposa d'una matrícula. L’aparició de la lletra A en aquesta matrícula indicaria:",
+      "options": [
+        "La conca hidrogràfica a la qual pertany.",
+        "Que el tram és amb mort.",
+        "Que el tram és sense mort.",
+        "Que en la zona es pot practicar la pesca amb mort o sense mort segons el permís obtingut."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 21"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 75
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 75,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 227,
+          "label": "Guia d'estudi · pàgina 227",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "En cas de reducció del cabal d'un curs d'aigua per obres hidràuliques, quina acció ha de fer obligatòriament el sol·licitant de l'autorització dels treballs?",
+      "options": [
+        "Notificar-ho als clubs de pesca locals.",
+        "Prohibir les activitats ludicorecreatives.",
+        "Presentar un pla de salvament de les espècies autòctones afectades.",
+        "Limitar la pesca recreativa durant un any."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 17 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 213,
+        "label": "Guia d'estudi · pàgina 213",
+        "anchor": "categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 5 5.1.6.3. Variació de cabals circulants: Tota variació del cabal d’un curs fluvial motivada per qualsevol tipus de concessió o aprofitament hidràulic que impliqui un augment sobtat del nivell de calat o del volum d’aigua s’ha d’efectuar",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 17
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 17,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 213,
+          "label": "Guia d'estudi · pàgina 213",
+          "heading": "Tema 5",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina espècie ha estat declarada protegida i exclosa de la llista d'espècies pescables segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada i de mesures de protecció i de conservació de la fauna autòctona protegida?",
+      "options": [
+        "La carpa (Cyprinus carpio).",
+        "La madrilla (Parachondrostoma miegii).",
+        "El barb de graells (Luciobarbus graellsii).",
+        "La bagra (Squalius laietanus)."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 13,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 13"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 34
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 34,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 228,
+          "label": "Guia d'estudi · pàgina 228",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "En la matrícula d'una zona de pesca controlada, què indica la lletra B després dels dígits numèrics?",
+      "options": [
+        "Que pertany a una conca hidrogràfica específica de la província de Barcelona.",
+        "Que es requereix un permís especial per a embarcacions.",
+        "Que està situada dins d'un espai natural protegit.",
+        "Que el tram és sense mort."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 42 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 42
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 42,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 227,
+          "label": "Guia d'estudi · pàgina 227",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb l'article 17 de la Resolució ARP/259/2025, per la qual s'ordena la pesca a les aigües continentals de Catalunya durant la temporada 2025, quina de les actuacions següents està expressament prohibida per evitar la propagació d'espècies exòtiques invasores com el musclo zebrat (Dreissena polymorpha)?",
+      "options": [
+        "Practicar la pesca amb soles de feltre.",
+        "Pescar des d'una embarcació inflable.",
+        "Utilitzar hams de plom.",
+        "Emprar esquers artificials en aigües de salmònids."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 62 · pàgina 22"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 62
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 62,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 224,
+          "label": "Guia d'estudi · pàgina 224",
+          "heading": "Tema 5",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

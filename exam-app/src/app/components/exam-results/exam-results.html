@@ -71,7 +71,12 @@
         <button
           type="button"
           class="flex w-full items-start gap-3 p-4 text-left transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-slate-900"
-          [attr.aria-label]="'Veure la pregunta ' + item.id + ' a la guia d’estudi'"
+          [attr.aria-label]="
+            item.studyReference.status === 'unmapped'
+              ? 'Pregunta ' + item.id + ' sin referencia trazable'
+              : 'Veure la pregunta ' + item.id + ' a la guia d’estudi'
+          "
+          [disabled]="item.studyReference.status === 'unmapped'"
           (click)="openStudyReference(item)"
         >
           <span
@@ -90,7 +95,11 @@
               >
                 {{ outcomeLabel(item.outcome) }}
               </span>
-              <span class="text-slate-500">{{ item.studyReference.label }}</span>
+              @if (item.studyReference.status === 'unmapped') {
+                <span class="text-amber-700">Guia no mapeada · revisión pendiente</span>
+              } @else {
+                <span class="text-slate-500">{{ item.studyReference.label }}</span>
+              }
               @if (item.studyReference.needsReview) {
                 <span
                   class="rounded-full bg-amber-100 px-2 py-0.5 font-semibold text-amber-800"
@@ -101,9 +110,15 @@
               }
             </span>
           </span>
-          <span class="hidden shrink-0 self-center text-xs font-medium text-slate-500 sm:block">
-            Guia pàg. {{ item.studyReference.page }} →
-          </span>
+          @if (item.studyReference.status === 'unmapped') {
+            <span class="hidden shrink-0 self-center text-xs font-medium text-amber-700 sm:block">
+              Sin referencia trazable
+            </span>
+          } @else {
+            <span class="hidden shrink-0 self-center text-xs font-medium text-slate-500 sm:block">
+              Guia pàg. {{ item.studyReference.page }} →
+            </span>
+          }
         </button>
 
         <div class="border-t border-slate-100 px-4 py-3 text-sm">
@@ -125,16 +140,26 @@
           }
           <p class="mt-2 text-slate-600">{{ item.explanation }}</p>
           <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
-            <a
-              class="font-medium text-sky-700 underline underline-offset-2 hover:text-sky-900"
-              data-testid="result-study-link"
-              [href]="studyLink(item)"
-              target="_blank"
-              rel="noopener"
-              (click)="openStudyReference(item, $event)"
-            >
-              Veure a la guia d’estudi (pàg. {{ item.studyReference.page }})
-            </a>
+            @if (item.studyReference.status === 'unmapped') {
+              <span
+                class="text-amber-700"
+                data-testid="result-study-link-blocked"
+                title="{{ item.studyReference.reason }}"
+              >
+                Guia no mapeada · revisión pendiente
+              </span>
+            } @else {
+              <a
+                class="font-medium text-sky-700 underline underline-offset-2 hover:text-sky-900"
+                data-testid="result-study-link"
+                [href]="studyLink(item)"
+                target="_blank"
+                rel="noopener"
+                (click)="openStudyReference(item, $event)"
+              >
+                Veure a la guia d’estudi (pàg. {{ item.studyReference.page }})
+              </a>
+            }
             <a
               class="text-slate-500 underline underline-offset-2 hover:text-slate-700"
               data-testid="result-questionnaire-link"

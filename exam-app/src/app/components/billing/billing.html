@@ -31,7 +31,7 @@
         <mat-card-subtitle>Subscripció mensual · Stripe Test</mat-card-subtitle>
       </mat-card-header>
       <mat-card-content>
-        <p class="price" aria-label="Preu del pla">{{ product.price }}</p>
+        <p class="price" [attr.aria-label]="'Preu del pla: ' + product.price">{{ product.price }}</p>
         <p>Una única subscripció per preparar-te amb tranquil·litat.</p>
         <ul class="benefits" aria-label="Beneficis del pla">
           @for (benefit of product.benefits; track benefit) {
@@ -40,7 +40,24 @@
         </ul>
       </mat-card-content>
       <mat-card-actions class="product-actions">
-        @if (authenticated()) {
+        @if (!authenticated()) {
+          <a
+            mat-flat-button
+            color="primary"
+            routerLink="/auth/login"
+            [queryParams]="{ redirect: '/billing' }"
+          >
+            <mat-icon aria-hidden="true">login</mat-icon>
+            Inicia sessió per comprar un pla
+          </a>
+        } @else if (entitlementsLoading()) {
+          <span data-testid="entitlements-loading">Comprovant l’accés…</span>
+        } @else if (hasActiveEntitlement()) {
+          <p class="access-state" data-testid="active-entitlement">
+            <mat-icon aria-hidden="true">verified_user</mat-icon>
+            Accés actiu
+          </p>
+        } @else {
           <button
             mat-flat-button
             color="primary"
@@ -52,16 +69,6 @@
             <mat-icon aria-hidden="true">lock_open</mat-icon>
             {{ checkoutLoading() ? 'Obrint Checkout…' : 'Comprar el pla' }}
           </button>
-        } @else {
-          <a
-            mat-flat-button
-            color="primary"
-            routerLink="/auth/login"
-            [queryParams]="{ redirect: '/billing' }"
-          >
-            <mat-icon aria-hidden="true">login</mat-icon>
-            Inicia sessió per comprar un pla
-          </a>
         }
       </mat-card-actions>
     </mat-card>

@@ -153,6 +153,9 @@ export class ExamResults {
 
   /** Enlace directo a la página de la guía de estudio de la pregunta. */
   studyLink(item: QuestionResult): string {
+    if (item.studyReference.status === 'unmapped') {
+      return '#';
+    }
     return buildPdfPageLink(this.studyPdfUrl(), item.studyReference.page);
   }
 
@@ -170,6 +173,9 @@ export class ExamResults {
    */
   openStudyReference(item: QuestionResult, event?: Event): void {
     event?.preventDefault();
+    if (item.studyReference.status === 'unmapped') {
+      return;
+    }
     this.referenceJumped.emit({ document: 'study', page: item.studyReference.page });
     this.pdfNavigation.goToStudyPage(item.studyReference.page);
     if (!this.pdfNavigation.hasViewer) {

@@ -45,6 +45,326 @@
         "anchor": "regressió de les poblacions. • Que siguin exemples representatius d’una o diverses de les set regions biogeogràfiques en què es troba la UE, és a dir, l’alpina, l’atlàntica, la continental, la macaronèsica, la mediter- rània, la boreal i la pannònica. Els hàbitats d’interès comunitari s",
         "needsReview": true
       }
+    },
+    {
+      "question": "D’acord amb l’article 26 de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, la inclusió d’un hàbitat en el Catàleg d’hàbitats en perill de desaparició té els efectes següents:",
+      "options": [
+        "Una superfície adient serà inclosa en algun instrument de gestió o figura de protecció d’espais naturals, nova o ja existent, i l’Administració competent definirà i prendrà les mesures necessàries per frenar-ne la recessió i eliminar el risc de desaparició d’aquests hàbitats.",
+        "Les comunitats autònomes prohibiran totes les activitats, incloses les tradicionals, en l’àmbit dels hàbitats en perill de desaparició per frenar-ne la recessió i eliminar el risc de desaparició d’aquests hàbitats en els instruments de planificació i d’altre tipus adequats a aquestes finalitats.",
+        "Tots els terrenys naturals o espais naturals de protecció especial sense excepció que incloguin hàbitats inclosos en el Catàleg d’hàbitats en perill de desaparició hauran de ser inclosos als espais de la xarxa Natura 2000 europea.",
+        "Aquests hàbitats no podran ser alterats o ésser objecte d’un aprofitament forestal, cinegètic, piscícola o de similar naturalesa, i caldrà elaborar i aprovar el Catàleg detallat d’hàbitats amenaçats i aplicar-lo a cada espai natural de protecció especial."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 6"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 3,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 13
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 13,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 412,
+          "label": "Guia d'estudi · pàgina 412",
+          "heading": "Tema 13",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quan la caça i el tir esportiu es realitzin en zones humides incloses al llistat del Conveni relatiu a zones humides d’importància internacional, a les incloses dins la Xarxa Natura 2000 i a les incloses en espais naturals protegits, es prohibeix la tinença i la utilització de munició que contingui:",
+      "options": [
+        "Alumini.",
+        "Plom.",
+        "Acer inoxidable.",
+        "Plàstic no biodegradable."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 34 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 423,
+        "label": "Guia d'estudi · pàgina 423",
+        "anchor": "termes genètics o de la població. j) Es prohibeix la tinença i l’ús de munició que contingui plom durant l’exercici de la caça i el tir esportiu, quan aquestes activitats s’exerceixin en zones humides incloses a la Llista del Conveni relatiu a zones humides d’importància internacional, a les de la Xarxa",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 34
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 34,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 423,
+          "label": "Guia d'estudi · pàgina 423",
+          "heading": "Tema 13",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, en funció dels béns i valors que s'han de protegir, i dels objectius de gestió que s'han de complir, els espais naturals protegits, ja siguin terrestres o marins, es classifiquen, almenys, en alguna de les categories següents:",
+      "options": [
+        "Parcs, reserves naturals, espais d'interès natural i paisatges protegits.",
+        "Parcs, reserves naturals, àrees marines protegides, monuments naturals i paisatges protegits.",
+        "Parcs, espais naturals, reserves marines, paisatges protegits i monument artístics.",
+        "Parcs naturals, reserves protegides, paisatges marins naturals, monuments paisatgístics protegits."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 50 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 412,
+        "label": "Guia d'estudi · pàgina 412",
+        "anchor": "categories següents: a. Parcs. b. Reserves naturals. c. Àrees marines protegides. d. Monuments naturals. e. Paisatges protegits. Correspon a les comunitats autònomes la declaració i la determinació de la fórmula de gestió dels espais naturals protegits en el seu àmbit territorial. 13.1.2.5.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 50
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 50,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 412,
+          "label": "Guia d'estudi · pàgina 412",
+          "heading": "Tema 13",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "A Catalunya hi són representades dues regions biogeogràfiques:",
+      "options": [
+        "La mediterrània i l’alpina.",
+        "La boreal i l’atlàntica.",
+        "La continental i l’alpina.",
+        "La mediterrània i la continental."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 54 · pàgina 16"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 54
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 54,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 416,
+          "label": "Guia d'estudi · pàgina 416",
+          "heading": "Tema 13",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la superfície total aproximada que ocupen els espais naturals protegits catalans que formen part de la Xarxa Natura 2000?",
+      "options": [
+        "530.314 hectàrees.",
+        "1.062.371 hectàrees.",
+        "782.115 hectàrees.",
+        "1.572.241 hectàrees."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 14,
+        "label": "Qüestionari Model A · pregunta 35 · pàgina 14"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 35
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 35,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 419,
+          "label": "Guia d'estudi · pàgina 419",
+          "heading": "Tema 13",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina dels hàbitats següents pot estar inclòs dins del catàleg espanyol d'habitats en perill de desaparició, creat per la Llei 42/2007, del patrimoni natural i de la biodiversitat?",
+      "options": [
+        "Un hàbitat que hagi estat destruït en la major part de la seva àrea de distribució natural.",
+        "Una àrea de distribució molt reduïda, però constant.",
+        "Un hàbitat que hagi patit un deteriorament de la seva composició, estructura i funcions ecològiques en part de la seva àrea de distribució natural.",
+        "Una hàbitat que estigui en risc mitjà de transformació irreversible a curt termini en una part significativa de la seva àrea de distribució."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 25"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 73
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 73,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 411,
+          "label": "Guia d'estudi · pàgina 411",
+          "heading": "Tema 13",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la relació de procediments que fa l'annex VII de la Llei 42/2007, del patrimoni natural i de la biodiversitat, per a la captura o la mort d'animals està prohibit l'ús:",
+      "options": [
+        "D'hams per a l'exercici de la caça.",
+        "D'armes d'avantcàrrega el carregador de les quals pugui contenir més de dos cartutxos.",
+        "D'armes de repetició el carregador de les quals pugui contenir més de dos cartutxos.",
+        "D'hams per a l'exercici de la pesca."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 26,
+        "label": "Qüestionari Model A · pregunta 74 · pàgina 26"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 74
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 74,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 422,
+          "label": "Guia d'estudi · pàgina 422",
+          "heading": "Tema 13",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Reial decret 1432/2008, de mesures de protecció de l'avifauna contra la col·lisió i l'electrocució en línies elèctriques d'alta tensió, a quina distància s'han de col·locar els salvaocells o senyalitzadors visuals en els cables de terra?",
+      "options": [
+        "Cada 15 metres si el cable de terra és únic",
+        "Cada 10 metres si el cable de terra és únic.",
+        "Cada 5 metres si el cable de terra és únic.",
+        "Cada 25 metres si el cable de terra és únic."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 28,
+        "label": "Qüestionari Model A · pregunta 80 · pàgina 28"
+      },
+      "studyReference": {
+        "page": 426,
+        "label": "Guia d'estudi · pàgina 426",
+        "anchor": "limitada, l’òrgan competent de la comunitat autònoma podrà reduir les distàncies anteriors. Els salvaocells o senyalitzadors seran de la mida mínima següent: Espirals: amb 30 cm de diàmetre × 1 metre de longitud. De 2 tires en X: de 5 × 35 cm. Es pot utilitzar un altre tipus de senyalitzadors, sempre que",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 80
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 80,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 426,
+          "label": "Guia d'estudi · pàgina 426",
+          "heading": "Tema 13",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

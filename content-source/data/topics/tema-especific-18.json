@@ -65,6 +65,446 @@
         "label": "Temari específic · Tema 18 · 18.1 Residus: residus municipals i residus industrials",
         "anchor": "a de tenir la freqüència mínima següent: a) Anàlisi agronòmica: inicial i cada 4 anys. b) Anàlisi de metalls pesants: inicial i cada 8 anys. L’aplicació agrícola de fangs de depuradora i d’altres residus orgànics requereix disposar per escrit de la conformitat de la persona titular de"
       }
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona uns terrenys afectats per una activitat extractiva fora d’ús, en fase de restauració. La persona titular de l’activitat, que no és propietària dels terrenys, està reblint l’excavació amb residus de la construcció sense classificar. Aquests residus, els hi porta una empresa constructora no inclosa al Registre de Gestors de Residus. En qui recau la responsabilitat de la infracció, d’acord amb el Decret legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el text refós de la Llei reguladora dels residus?",
+      "options": [
+        "Responsabilitat de l’empresa constructora com a productora, posseïdora i responsable de la classificació en origen i gestió correcta dels residus, i com a generadora d’un dipòsit ilꞏlegal de residus.",
+        "Responsabilitat subsidiària entre la persona titular de l’activitat extractiva fora d’ús, com a promotora/gestora no autoritzada d’un dipòsit ilꞏlegal de residus, i la persona propietària dels terrenys, com a posseïdora dels residus.",
+        "Responsabilitat solidària entre l’empresa constructora, com a posseïdora, i la persona titular de l’activitat extractiva, com a posseïdora i gestora no autoritzada i com a generadora d’un dipòsit ilꞏlegal de residus, amb responsabilitat subsidiària de la persona propietària dels terrenys.",
+        "Responsabilitat solidària entre l’empresa constructora, com a productora dels residus, i la persona propietària del terreny, com a posseïdora i gestora d’un dipòsit ilꞏlegal de residus, amb responsabilitat subsidiària municipal com a Administració competent en residus."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 3 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 521,
+        "label": "Guia d'estudi · pàgina 521",
+        "anchor": "persona física o jurídica que executa l’obra de construcció o demolició, com ara la persona constructora, els o les subcontractistes o els treballadors i treballadores autònoms. En tot cas, no tenen la consideració de persona posseïdora de residus de construcció i demolició els treballadors i les treballadores",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 4,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 3
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 3,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 521,
+          "label": "Guia d'estudi · pàgina 521",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina afirmació és falsa quant a les condicions que han de complir les instalꞏlacions d’emmagatzematge de dejeccions ramaderes líquides o semilíquides, d’acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d’aprovació́ del Programa d’actuació a les zones vulnerables en relació amb la contaminació per nitrats que procedeixen de fonts agràries?",
+      "options": [
+        "Els lixiviats dels ensitjats, les aigües de neteja de les instalꞏlacions ramaderes i els efluents de les àrees exteriors d’espera i exercici dels animals poden incorporar-se a les instalꞏ lacions d’emmagatzematge de dejeccions ramaderes i gestionar-se conjuntament amb les dejeccions.",
+        "Les aigües pluvials de les teulades de les instalꞏlacions no han d’entrar en contacte amb les dejeccions ramaderes i el sistema de recollida d’aquestes aigües no ha d’estar connectat a cap element del sistema d'emmagatzematge de les dejeccions.",
+        "Les explotacions ramaderes semiintensives no han de tenir cap instalꞏlació per a les dejeccions.",
+        "Les instalꞏlacions han de garantir la impermeabilitat, evitar la lixiviació, la percolació o el corrent, sense produir cap tipus d’afectació al domini públic hidràulic."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 16,
+        "label": "Qüestionari Model A · pregunta 53 · pàgina 16"
+      },
+      "studyReference": {
+        "page": 524,
+        "label": "Guia d'estudi · pàgina 524",
+        "anchor": "fertilitzant, i comporta problemes mediambientals com la contaminació d’aqüífers (sobretot per nitrats) o l’eutrofització d’algunes masses d’aigua. Aquesta situació afecta sobretot les zones amb una alta concentració d’explotacions porcines, que solen ser en comarques o àrees concretes, i sense una base",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 53
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 53,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 524,
+          "label": "Guia d'estudi · pàgina 524",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Una explotació ramadera porcina amb més de 2.000 caps gestiona els purins separant la fracció sòlida de la fracció líquida. La fracció sòlida és tractada per un gestor de residus autoritzat i la fracció líquida és aplicada per aspersió setmanal, durant tot l’any, en un bancal agrícola d’oliveres en Zona Vulnerable-B (ZV-B) a la contaminació per nitrats. Quina és la resposta correcta quant a la gestió d’aquests purins, d’acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d’aprovació́ del Programa d’actuació a les zones vulnerables en relació amb la contaminació per nitrats que procedeixen de fonts agràries?",
+      "options": [
+        "És una gestió incorrecta dels purins perquè el conreu agrícola es troba en ZV-B, i, consegüentment, no es poden aplicar purins, encara que en sigui la fracció líquida.",
+        "És una gestió correcta dels purins perquè gestiona la part sòlida mitjançant un gestor de residus contractat, i la part líquida la gestiona en una base agrícola en el marc agrari i en ZV- B, on és permesa l’aplicació de purins durant tot l’any.",
+        "És una gestió incorrecta dels purins perquè s’aplica la part líquida dels purins sense respectar la temporalitat en el conreu d’oliveres.",
+        "És una gestió correcta dels purins, ja que es fa dintre del marc agrari, separa la fracció sòlida on hi ha el contingut de nitrats i té contractat un gestor de residus per gestionar-la, atès que es troba en ZV-B."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 73 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 524,
+        "label": "Guia d'estudi · pàgina 524",
+        "anchor": "suporti. A Catalunya, aquesta problemàtica té una rellevància especial, atès que la producció porcina hi està desenvolupada particularment, amb un cens de gairebé 7 milions de caps, i se sacrifiquen cada any més de 17 milions de porcs. El sector de la producció ramadera representa gairebé el 60% de tota",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 73
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 73,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 524,
+          "label": "Guia d'estudi · pàgina 524",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d'aprovació del programa d'actuació a les zones vulnerables en relació amb la contaminació de nitrats que procedeixen de fonts agràries, no s'han d'aplicar fertilitzants nitrogenats líquids o semilíquids al sòl en terrenys de pendent local superior al:",
+      "options": [
+        "5%.",
+        "15%.",
+        "30%.",
+        "20%."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 19 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 524,
+        "label": "Guia d'estudi · pàgina 524",
+        "anchor": "fertilitzant, i comporta problemes mediambientals com la contaminació d’aqüífers (sobretot per nitrats) o l’eutrofització d’algunes masses d’aigua. Aquesta situació afecta sobretot les zones amb una alta concentració d’explotacions porcines, que solen ser en comarques o àrees concretes, i sense una base",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 19
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 19,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 524,
+          "label": "Guia d'estudi · pàgina 524",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb el Decret 153/2019, de 3 de juliol, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d'aprovació del programa d'actuació a les zones vulnerables en relació amb la contaminació de nitrats que procedeixen de fonts agràries, què és el compostatge?",
+      "options": [
+        "Un procés de transformació biològica controlada de dejeccions ramaderes sòlides i líquides, en condicions anaeròbiques, de manera que s'assoleixen temperatures termòfobes com a resultat de la captació d'energia calorífica d'origen químic.",
+        "L’aportació de fertilitzant orgànic a un sòl per tal de mantenir o incrementar el seu contingut de matèria orgànica.",
+        "Un procés de transformació biològica controlada de dejeccions ramaderes sòlides, en condicions aeròbies, de manera que s'assoleixen temperatures termòfiles com a resultat de la generació d'energia calorífica d'origen biològic.",
+        "Un procés de transformació química controlada de dejeccions ramaderes sòlides i líquides, en condicions anaeròbiques, de manera que s'emeten gasos com a resultat de la generació d'energia calorífica d'origen bacterià."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 26 · pàgina 9"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 26
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 26,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 525,
+          "label": "Guia d'estudi · pàgina 525",
+          "heading": "Tema 18",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Dintre de la gestió dels residus municipals, es consideren residus no especials i inerts:",
+      "options": [
+        "Les bateries.",
+        "Els pneumàtics.",
+        "Les pintures.",
+        "Les piles i acumuladors."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 27 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 515,
+        "label": "Guia d'estudi · pàgina 515",
+        "anchor": "acumuladors. • Electrodomèstics que contenen substàncies perilloses. Residus no especials i inerts: • Paper i cartró. • Vidre. • Plàstics. • Ferralla i metalls. • Fustes. • Tèxtils. • Electrodomèstics que no contenen substàncies perilloses. • Pneumàtics. • Enderrocs d’obres menors i de reparació",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 27
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 27,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 515,
+          "label": "Guia d'estudi · pàgina 515",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Les explotacions ramaderes han de disposar d'un pla de gestió que empari la totalitat de la seva capacitat de bestiar i que reflecteixi la gestió de les dejeccions. De les quatre següents, quina en queda exempta?",
+      "options": [
+        "Les explotacions ultra intensives.",
+        "Les explotacions que generen menys de 5.000 kg de nitrogen anuals.",
+        "Les explotacions extensives.",
+        "Les explotacions intensives."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 537,
+        "label": "Guia d'estudi · pàgina 537",
+        "anchor": "disposar d’un pla de gestió que empari la totalitat de la seva capacitat de bestiar, que reflecteixi la gestió de les dejeccions. En queden exemptes les explotacions ramaderes i les orientacions productives següents: a) Explotacions extensives. b) Explotacions d’autoconsum. c) Explotacions que",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 71
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 71,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 537,
+          "label": "Guia d'estudi · pàgina 537",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret legislatiu 1/2009, quins tipus de residus s'exclouen de l'aplicació de la Llei catalana de residus?",
+      "options": [
+        "Els residus radioactius i les aigües residuals.",
+        "Els residus municipals i industrials.",
+        "Els residus d'explotacions agrícoles no perillosos utilitzats fora del marc agrari.",
+        "Els residus procedents de la construcció."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 19,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 19"
+      },
+      "studyReference": {
+        "page": 508,
+        "label": "Guia d'estudi · pàgina 508",
+        "anchor": "gestionen en el seu àmbit territorial. Queden exclosos de l’aplicació d’aquesta Llei els residus radioactius, els residus resultants de la prospecció, l’extracció, el tractament i l’emmagatzematge de recursos minerals i de l’explotació de pedreres, els residus d’explotacions agrícoles i ramaderes que no",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 51
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 51,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 508,
+          "label": "Guia d'estudi · pàgina 508",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb el Decret 198/2015, de gestió agrícola dels efluents produïts en cellers i almàsseres, quina dosi màxima d'aplicació anual de les vinasses està establerta per a la gestió agrícola en els cellers?",
+      "options": [
+        "30 m³ per hectàrea.",
+        "70 m³ per hectàrea.",
+        "60 m³ per hectàrea.",
+        "15 tones per hectàrea."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 23,
+        "label": "Qüestionari Model A · pregunta 66 · pàgina 23"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 66
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 66,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 512,
+          "label": "Guia d'estudi · pàgina 512",
+          "heading": "Tema 18",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Què s'entén per residu inert segons el Decret legislatiu 1/2009, pel qual s'aprova el text refós de la Llei reguladora dels residus?",
+      "options": [
+        "El residu que pot reaccionar químicament en contacte amb l'aigua.",
+        "El residu amb una baixa lixiviabilitat de contaminants.",
+        "El residu considerat especial per la seva perillositat, però que no necessita gestió.",
+        "El residu que no experimenta transformacions físiques, químiques o biològiques significatives."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 24,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 24"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 70
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 70,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 520,
+          "label": "Guia d'estudi · pàgina 520",
+          "heading": "Tema 18",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Decret 153/2019, quina quantitat màxima de nitrogen procedent de dejeccions ramaderes i altres fertilitzants orgànics es pot aplicar anualment en una instal·lació de producció agrària no ecològica en zones vulnerables?",
+      "options": [
+        "100 kg N/ha.",
+        "200 kg N/ha.",
+        "150 kg N/ha.",
+        "170 kg N/ha."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 27,
+        "label": "Qüestionari Model A · pregunta 77 · pàgina 27"
+      },
+      "studyReference": {
+        "page": 534,
+        "label": "Guia d'estudi · pàgina 534",
+        "anchor": "quantitat màxima de nitrogen que procedeixi de les dejeccions ramaderes i d’altres fertilitzants orgànics a aplicar anualment és la que figura a l’annex 12 del Decret 153/2019. El càlcul del nitrogen aportat per les dejeccions ramaderes s’ha d’efectuar d’acord amb els criteris establerts a l’annex 14 del",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 77
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 77,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 534,
+          "label": "Guia d'estudi · pàgina 534",
+          "heading": "Tema 18",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }

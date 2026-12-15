@@ -87,6 +87,446 @@
         "label": "Temari específic · Tema 8 · 8.1 Espècies exòtiques invasores de flora i fauna: Catàleg espanyol d’espècies invasores",
         "anchor": "cta Tortuga pintada. SI NO NO SI Lampropeltis getula NO SI NO SI Pseudemys peninsu- laris Tortuga de la península SI NO NO SI Python regius Pitó reial SI NO NO SI Trachemys scripta Tortuga de Florida SI SI SI SI Varanus exanthema- ticus Varà de Sabana SI NO NO SI Amfibis Bufo marinu"
       }
+    },
+    {
+      "question": "Una unitat del Cos d’Agents Rurals inspecciona un ciutadà que ha capturat 10 kg de crancs blaus americans (Callinectes sapidus) en una cala de la Costa Daurada, que manté vius. A requeriment dels agents, mostra com a única documentació la llicència de pesca marítima recreativa en vigor. Quina ha de ser l’actuació correcta per part dels agents rurals?",
+      "options": [
+        "No cal fer res si les captures són per a consum propi i no es comercialitzen, ja que disposa de la llicència corresponent en vigor.",
+        "Cal denunciar-lo per pescar espècies exòtiques invasores i fer el comís dels exemplars i dels estris emprats.",
+        "Cal informar-lo que ha de sacrificar els exemplars capturats immediatament, atès que és una espècie declarada exòtica invasora.",
+        "Cal denunciar-lo per mariscar ilꞏlegalment i comissar tots els exemplars capturats i els estris emprats."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 3,
+        "label": "Qüestionari Model A · pregunta 1 · pàgina 3"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 1
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 1,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 316,
+          "label": "Guia d'estudi · pàgina 316",
+          "heading": "Tema 8",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Quina espècie de flora correspon a la descripció següent? Arbre perennifoli de creixement ràpid; escorça grisenca o blanca; molt ramificat, branques anguloses i pubescents; fulles bipinnades, cadascuna dividida en 25-40 parells de folíols, amb l’anvers glabre i el revers tomentós; inflorescències en glomèruls globosos; flors grogues; fruit en llegum; floreix d’hivern a començaments de primavera.",
+      "options": [
+        "Ailant (Ailanthus altíssima).",
+        "Robínia (Robinia pseudoacacia).",
+        "Negundo (Acer negundo).",
+        "Mimosa (Acacia dealbata)."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 4,
+        "label": "Qüestionari Model A · pregunta 4 · pàgina 4"
+      },
+      "studyReference": {
+        "page": 312,
+        "label": "Guia d'estudi · pàgina 312",
+        "anchor": "Wakame SI, per sentència TS NO NO Womersleyella setacea SI NO SI Flora Acacia dealbata Mimosa SI NO SI Acacia melanoxylon Acàcia de fusta negra SI NO SI Acacia saligna Mimosa blava NO SI SI Agave americana Atzavara, Figuerassa SI NO SI Ailanthus altissima Ailant, arbre pudent SI SI SI Alternanthera",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 4
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 4,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 312,
+          "label": "Guia d'estudi · pàgina 312",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb l’article 64.5 de la Llei 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat, la declaració d’una espècie com a Espècie Exòtica Invasora implica la prohibició genèrica de...",
+      "options": [
+        "El seu consum, comerç, importació i explotació d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva possessió, transport, tràfic i comerç d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva exhibició, captura, ús i aprofitament d’exemplars vius, de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior.",
+        "La seva caça, pesca, explotació forestal i qualsevol altre aprofitament de les seves restes o propàguls que puguin sobreviure o reproduir-se, inclòs el comerç exterior."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 8"
+      },
+      "studyReference": {
+        "page": 316,
+        "label": "Guia d'estudi · pàgina 316",
+        "anchor": "el risc d’accidents de trànsit que representen i el fet que està esdevenint una espècie invasora, s’autoritza les persones caçadores per a la caça del porc vietnamita ensalvatgit i dels híbrids amb el porc senglar, tant durant la temporada hàbil de caça com en l’exercici de les autoritzacions excepcionals",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 18
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 18,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 316,
+          "label": "Guia d'estudi · pàgina 316",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Un mamífer rosegador exòtic, semiaquàtic, espècie invasora, que en estat adult fa aproximadament 1 m de longitud (cua inclosa) i més de 5 kg de pes, present al territori de Catalunya en estat salvatge actualment, és un:",
+      "options": [
+        "Capibara.",
+        "Carpincho.",
+        "Coipú.",
+        "Coatí."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 70 · pàgina 20"
+      },
+      "studyReference": {
+        "page": 307,
+        "label": "Guia d'estudi · pàgina 307",
+        "anchor": "es constati l’existència d’una amenaça greu produïda per l’aparició d’una espècie exòtica invasora, inclosa o no en el Catàleg, se n’ha d’informar la xarxa d’alerta, i s’han d’aplicar de manera urgent les mesures necessàries per al seguiment, el control i la possible erradicació de l’espècie, en el",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 70
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 70,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 307,
+          "label": "Guia d'estudi · pàgina 307",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Les sigles CEEEI signifiquen:",
+      "options": [
+        "Comissió europea per l’estudi de espècies invasores.",
+        "Catàleg espanyol d’espècies exòtiques invasores.",
+        "Catàleg europeu d’espècies exòtiques invasores.",
+        "Comissió espanyola per l’estudi de espècies invasores."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 10,
+        "label": "Qüestionari Model A · pregunta 31 · pàgina 10"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 31
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 31,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 305,
+          "label": "Guia d'estudi · pàgina 305",
+          "heading": "Tema 8",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "La resolució anual de vedes de pesca (Resolució ACC/626/2022 per la qual s'ordena la pesca a les aigües continentals de Catalunya) estableix que, en el cas de captura accidental d’una perca ( Perca fluviatilis):",
+      "options": [
+        "Depenent de la longitud han de sacrificar-se en el moment de la captura, els exemplars adults poden mantenir-se vius en sacs de retenció i mai ser retornats al medi natural.",
+        "No poden transportar-se mortes, exceptuant el transport fins a instal·lacions en el context de l’erradicació.",
+        "Han de sacrificar-se en el moment de la captura i no es poden utilitzar per a consum propi.",
+        "Han de sacrificar-se en el moment de la captura, sigui quina sigui la longitud, i en cap cas no poden mantenir-se vives en sacs de retenció o ser retornades al medi natural."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 11,
+        "label": "Qüestionari Model A · pregunta 32 · pàgina 11"
+      },
+      "studyReference": {
+        "page": 316,
+        "label": "Guia d'estudi · pàgina 316",
+        "anchor": "de la captura, sigui quina sigui la longitud, i en cap cas no poden mantenir-se vives en sacs de retenció o ser retornades al medi natural, incloent-hi les següents: la carpa, la truita irisada, la perca americana, el salvelí, el silur i la sandra. • L’aprofitament piscícola de les espècies exòtiques",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 32
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 32,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 316,
+          "label": "Guia d'estudi · pàgina 316",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb el RD 630/2013, de 2 d'agost, pel qual es regula el Catàleg espanyol d’espècies invasores, es defineix com espècie exòtica invasora:",
+      "options": [
+        "Les espècies i subespècies existents dins de la seva àrea de distribució i dispersió natural.",
+        "L’espècie exòtica que s'introdueix o s'estableix en un ecosistema o hàbitat natural o semi- natural, i que és un agent de canvi i amenaça per a la diversitat biològica nativa, ja sigui pel comportament invasor o pel risc de contaminació genètica.",
+        "Les espècies i subespècies, incloent-hi les seves parts, gàmetes, llavors, ous o propàguls que poguessin sobreviure o reproduir-se, introduïts fora de la seva àrea de distribució natural i de la seva àrea potencial de dispersió, que no hagués pogut ocupar sense la introducció directa o indirecta, o sense la cura de l’ésser humà.",
+        "L’espècie exòtica que es podria convertir en invasora a Espanya, i en especial aquella que ha demostrat aquest caràcter en altres països o regions de condicions ecològiques semblants a les d'Espanya."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 12,
+        "label": "Qüestionari Model A · pregunta 38 · pàgina 12"
+      },
+      "studyReference": {
+        "page": 305,
+        "label": "Guia d'estudi · pàgina 305",
+        "anchor": "diferenciar les diferents categories de les espècies exòtiques o al·lòctones: • Espècie nativa o autòctona: l’existent dins de la seva àrea de distribució i dispersió natural. • Espècie exòtica o al·lòctona: es refereix a espècies i subespècies, incloent-hi les seves parts, gàmetes, llavors, ous",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 38
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 38,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 305,
+          "label": "Guia d'estudi · pàgina 305",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons el CEEEI (Reial decret 630/2013) i les de la Llista de la Unió (Reglament UE núm. 1143/2014) a 01.05.2022, quin d'aquests mamífers invasors és present a Catalunya?:",
+      "options": [
+        "Eriçó orellut ( Hemiechinus auritus).",
+        "Rata mesquera ( Ondatra zibethicus).",
+        "Coipú ( Myocastor coypus).",
+        "Eriçó africà o de panxa blanca ( Atelerix albiventris)."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 79 · pàgina 22"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 79
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 79,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 308,
+          "label": "Guia d'estudi · pàgina 308",
+          "heading": "Tema 8",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les afirmacions següents és CORRECTA respecte als exemplars de les espècies animals i vegetals incloses en el Catàleg que siguin extrets de la natura?",
+      "options": [
+        "No poden ser tornats al medi natural, excepte en supòsits de recerca, salut o seguretat de les persones, amb autorització prèvia.",
+        "No poden ser tornats al medi natural en cap cas.",
+        "Poden ser tornats al medi natural si es compta amb autorització de l'ajuntament corresponent.",
+        "Poden ser tornats al medi natural si es tracta d'espècies vegetals no reproductores."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 8,
+        "label": "Qüestionari Model A · pregunta 18 · pàgina 8"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 18
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 18,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 317,
+          "label": "Guia d'estudi · pàgina 317",
+          "heading": "Tema 8",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Segons la disposició transitòria cinquena del Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les accions següents està permesa respecte als exemplars de les espècies de plantes incloses en el Catàleg esmentat que estiguin en possessió de particulars abans de l'entrada en vigor del Reial decret 630/2013?",
+      "options": [
+        "Comercialitzar-los si es disposa d'autorització administrativa.",
+        "Mantenir-los en recintes enjardinats amb límits definits, sempre que els exemplars no es propaguin fora d'aquests límits.",
+        "Reproduir-los per a ús particular sense comercialització.",
+        "Cedir-los a altres particulars si aquests signen una declaració responsable."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 61 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 318,
+        "label": "Guia d'estudi · pàgina 318",
+        "anchor": "ial decret, poden continuar sent mantinguts pels seus propietaris, localitzats en recintes enjardinats, amb límits definits, i sempre que els exemplars no es propaguin fora d’aquests límits. En aquest cas, els posseïdors han d’adoptar mesures de prevenció adequades per evitar la propagació d’aquests",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 61
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 61,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 318,
+          "label": "Guia d'estudi · pàgina 318",
+          "heading": "Tema 8",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la disposició final primera del Reial decret 216/2019, pel qual s'aprova la llista d'espècies exòtiques invasores preocupants per a la regió ultraperifèrica de les illes Canàries i pel qual es modifica el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, fins a quina data es podia declarar la tinença d'animals d'espècies exòtiques invasores adquirides amb anterioritat a la seva inclusió en el Catàleg esmentat?",
+      "options": [
+        "L'1 de gener de 2021.",
+        "L'1 de gener de 2020.",
+        "L'1 de gener de 2022.",
+        "L'1 de gener de 2023."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 25,
+        "label": "Qüestionari Model A · pregunta 72 · pàgina 25"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 72
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 72,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 318,
+          "label": "Guia d'estudi · pàgina 318",
+          "heading": "Tema 8",
+          "status": "unmapped"
+        }
+      ]
     }
   ]
 }

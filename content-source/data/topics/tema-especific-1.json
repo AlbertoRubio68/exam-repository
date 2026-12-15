@@ -86,6 +86,606 @@
         "label": "Temari específic · Tema 1 · 1.3 Normativa bàsica reguladora del Cos d’Agents Rurals",
         "anchor": "inaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiterada i no justificada, o de de- sídia o desinterès en el compliment dels deures, si constitueix una conducta continuada o ocasiona un perjudici greu als ciutadans"
       }
+    },
+    {
+      "question": "D’acord amb el Decret 266/2007, de 4 de desembre, pel qual s’aprova el Reglament del Cos d’Agents Rurals, l’escala bàsica comprèn les categories següents:",
+      "options": [
+        "Agent auxiliar, agent i agent major.",
+        "Agent, agent major i inspector o inspectora.",
+        "Agent, agent major i sotsinspector o sotsinspectora.",
+        "Agent, agent major i oficial o oficiala."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 10 · pàgina 6"
+      },
+      "studyReference": {
+        "page": 108,
+        "label": "Guia d'estudi · pàgina 108",
+        "anchor": "següents: a) Escala bàsica, que comprèn les categories d’agent, agent major i oficial o oficiala. b) Escala executiva, que comprèn la categoria de sotsinspector o sotsinspectora. c) Escala superior, que comprèn la categoria d’inspector o inspectora.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 5,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 10
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 10,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 108,
+          "label": "Guia d'estudi · pàgina 108",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "D’acord amb la Llei 17/2003, de 4 de juliol, del Cos d’Agents Rurals, el fet de denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinàries en què sigui obligada o necessària llur actuació urgent està tipificada com a falta:",
+      "options": [
+        "Lleu.",
+        "Molt lleu.",
+        "Greu.",
+        "Molt greu."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 9,
+        "label": "Qüestionari Model A · pregunta 24 · pàgina 9"
+      },
+      "studyReference": {
+        "page": 120,
+        "label": "Guia d'estudi · pàgina 120",
+        "anchor": "depengui, i desobeir o incomplir les legítimes ordres o instruccions donades per aquests. d) Denegar l’auxili o no intervenir en els fets o les circumstàncies greus o extraordinaris en què sigui obligada o necessària llur actuació urgent. e) Adoptar una actitud de manca de rendiment manifesta, reiterada",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 6,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 24
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 24,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 120,
+          "label": "Guia d'estudi · pàgina 120",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin és l’òrgan competent per al desenvolupament dels concursos específics de mèrits i capacitats?",
+      "options": [
+        "El Tribunal Qualificador.",
+        "La Junta de Mèrits i Capacitats.",
+        "L’Òrgan Tècnic de Provisió de Llocs.",
+        "La Comissió d’Avaluació."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 51 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 118,
+        "label": "Guia d'estudi · pàgina 118",
+        "anchor": "accès a la categoria d’agent del Cos d’Agents Rurals Temari Específic - Tema 1 Per a la provisió per concurs específic de mèrits i capacitats dels llocs de coordinador/a nacional de les àrees d’especialització, coordinador/a regional de les àrees d’especialització i cap d’àrea bàsica, a més de la categoria exigida com a requisit a la relació de llocs de treball, cal tenir una antiguitat de dos anys",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 7,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 51
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 51,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 118,
+          "label": "Guia d'estudi · pàgina 118",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina és la funció dels indicadors definits a les memòries d’un programa pressupostari?",
+      "options": [
+        "Permetre fer un seguiment del grau d’assoliment dels objectius.",
+        "Identificar els colꞏlectius de ciutadans a qui van adreçats els programes pressupostaris.",
+        "Els programes pressupostaris no tenen previst cap indicador.",
+        "Diagnosticar la situació o el problema en què la política pública ha d’actuar."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 17,
+        "label": "Qüestionari Model A · pregunta 58 · pàgina 17"
+      },
+      "studyReference": {
+        "page": 96,
+        "label": "Guia d'estudi · pàgina 96",
+        "anchor": "infraestructures i de TIC, la gestió de la despesa centralitzada i la gestió dels programes pressupostaris de la Direcció General. c) Dirigir i supervisar la gestió del programa pressupostari de la Direcció General, tramitant els documents de gestió econòmica ordinària i els expedients de despesa, els",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 8,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 58
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 58,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 96,
+          "label": "Guia d'estudi · pàgina 96",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quina resposta és incorrecta en relació amb el concepte jurídic de cadena de custòdia?",
+      "options": [
+        "L’acreditació de la cadena de custòdia es pot fer documentalment o mitjançant testimoni directe, amb l’objectiu d’assegurar l’autenticitat, la inalterabilitat i la indemnitat de les fonts de prova.",
+        "És obligació de la Policia Judicial recollir tots els efectes, els instruments o les proves del delicte sota perill de desaparició i posar-les a disposició de l’autoritat judicial.",
+        "Garanteix que els vestigis presentats en el moment del judici, o al laboratori, són exactament els que es van recollir en la investigació i hi arriben sense cap alteració.",
+        "Un vestigi quedarà anulꞏlat automàticament com a prova de convicció si falta alguna dada bàsica en les actes que acrediten la cadena de custòdia, encara que es pugui demostrar i/o esmenar posteriorment aquesta dada."
+      ],
+      "correctAnswer": 3,
+      "pdfReference": {
+        "page": 18,
+        "label": "Qüestionari Model A · pregunta 60 · pàgina 18"
+      },
+      "studyReference": {
+        "page": 100,
+        "label": "Guia d'estudi · pàgina 100",
+        "anchor": "corporativa específica, té encomanades, entre altres funcions, les de vigilància, policia i custòdia dels béns jurídics de naturalesa forestal i la de policia judicial en sentit genèric, tal com estableix l’apartat 6 de l’article 283 de la Llei d’enjudiciament criminal, i que actua de manera auxiliar",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 9,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 60
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 60,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 100,
+          "label": "Guia d'estudi · pàgina 100",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Un ocell forestal d’alta muntanya, de la Família dels Tetraònids, entre 1,5 i 5 kg de pes (segons el sexe i els individus), d’aproximadament 1 m d’envergadura, color general negre, bec fort, cella vermella, ales marrons fosques, taca blanca al colze de l’ala i tonalitats verd metàlꞏlic a la zona del pit és:",
+      "options": [
+        "Un bitó o avetoro.",
+        "Un gall fer o gall salvatge.",
+        "Un grèvol o faisà de muntanya.",
+        "Un picot negre o ocell negre."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 20,
+        "label": "Qüestionari Model A · pregunta 71 · pàgina 20"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Ambigüedad: la página declarada conserva dos ocurrencias compatibles; no se publica un anchor inequívoco."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 10,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 71
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 71,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 128,
+          "label": "Guia d'estudi · pàgina 128",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "Una unitat d’Agents Rurals és el primer efectiu oficial en arribar a un incendi forestal actiu. Quina actuació NO seria correcta que fes, d’acord amb les funcions que els assigna el Pla especial d’emergències per incendis forestals a Catalunya (INFOCAT)?",
+      "options": [
+        "Realitzar la primera intervenció per extingir l’incendi.",
+        "Auxiliar les víctimes i facilitar-ne l’evacuació en coordinació amb el Grup Sanitari.",
+        "Coordinar el trasllat dels ferits als centres assistencials adients.",
+        "Garantir el control d’accessos a la zona afectada, l’orientació i, si cal, l’acomboiament dels grups d’actuació en aquesta zona."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 75 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 104,
+        "label": "Guia d'estudi · pàgina 104",
+        "anchor": "provocar, i l’execució de les accions adients per a la seva prevenció. d) La captura, el trasllat i l’alliberament de la fauna silvestre i la protegida. e) La col·laboració en la conservació i el manteniment de punts d’alimentació (canyets) per a la fauna salvatge, i també els de reproducció i cria",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 11,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 75
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-20-model-a",
+          "questionId": 75,
+          "source": "content-source/references/agents-rurals-01-20-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 104,
+          "label": "Guia d'estudi · pàgina 104",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Les faltes disciplinàries que poden cometre els membres del Cos d'Agents Rurals es classifiquen en molt greus, greus i lleus. Es considera una falta molt greu:",
+      "options": [
+        "Perdre les armes, els distintius o les credencials del Cos d'Agents Rurals o deixar que els siguin sostrets per negligència simple.",
+        "Incomplir l'obligació de donar compte a la superioritat de qualsevol assumpte que hagi de conèixer per raó del servei.",
+        "Negar-se a col·laborar, d'una manera manifesta, amb altres cossos de funcionaris, en els casos en què s'hagi de prestar col·laboració de conformitat amb la legislació vigent.",
+        "Negar-se a prestar servei o no comparèixer per prestar-lo, estant lliure de servei, en el cas de fets o circumstàncies extraordinaris, si se n'ha rebut l'ordre."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 5,
+        "label": "Qüestionari Model A · pregunta 12 · pàgina 5"
+      },
+      "studyReference": {
+        "page": 121,
+        "label": "Guia d'estudi · pàgina 121",
+        "anchor": "j) Sol·licitar o rebre gratificacions per la prestació de qualsevol tipus de servei. k) Negar-se a col·laborar, d’una manera manifesta, amb altres cossos de funcionaris, en els casos en què s’hagi de prestar col·laboració de conformitat amb la legislació vigent. l) L’incompliment manifest de la",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 12,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 12
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 12,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 121,
+          "label": "Guia d'estudi · pàgina 121",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "El 16 de juliol de 2019 el Govern de la Generalitat va aprovar el Pla estratègic del Cos d’Agents Rurals 2019-2024 (PECAR). Dues de les mesures previstes en el seu termini de vigència són:",
+      "options": [
+        "Un augment de 10 places de personal tècnic i administratiu i la renovació del parc de vehicles i d’embarcacions.",
+        "L’aprovació del Reglament d’armes del cos i la implantació de noves tecnologies (com ara els drons o les tauletes).",
+        "Sistematitzar i consolidar estàndards d'excel·lència a través de la transversalitat i d’un procés d'aprenentatge mutu dins de l'organització i consolidar un procediment de participació interna en projectes estratègics clau.",
+        "Renovació i manteniment del vestuari (renovació i manteniment de l’equip de protecció individual) i valoració econòmica del Pla d’inversió en infraestructures."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 13 · pàgina 6"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 13,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 13
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 13,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 98,
+          "label": "Guia d'estudi · pàgina 98",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "El Cos d'Agents Rurals s'estructura en una línia jeràrquica ascendent, segons les escales i les categories següents:",
+      "options": [
+        "Escala bàsica, que comprèn les categories d'agent, agent major i oficial o oficiala. Escala executiva, que comprèn la categoria de sotsinspector o sotsinspectora. Escala superior, que comprèn la categoria d'inspector o inspectora.",
+        "Escala superior, que comprèn la categoria d'inspector. Escala executiva, que comprèn la categoria de sotsinspector. Escala tècnica, que comprèn les categories d'oficial, de sergent, de caporal. Escala bàsica, que comprèn la categoria d’agent.",
+        "Escala bàsica, que comprèn les categories d'agent i agent major. Escala intermèdia que comprèn les categories de sergent i caporal o caporala. Escala executiva, que comprèn la categoria de sotsinspector o sotsinspectora. Escala superior, que comprèn la categoria d'inspector o inspectora.",
+        "Escala inferior, que comprèn la categoria d'agent. Escala bàsica, que comprèn la categoria d’agent major i oficial o oficiala. Escala executiva, que comprèn la categoria de sotsinspector o sotsinspectora. Escala superior, que comprèn la categoria d'inspector o inspectora."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 6,
+        "label": "Qüestionari Model A · pregunta 15 · pàgina 6"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 14,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 15
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 15,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 108,
+          "label": "Guia d'estudi · pàgina 108",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb la Llei 17/2003, de 4 de juliol, del Cos d'Agents Rurals, les funcions generals del Cos d'Agents Rurals són:",
+      "options": [
+        "Funcions de vigilància, inspecció i col·laboració en la gestió en matèria de medi ambient, funcions de salvament fluvial, de rescat i el salvament de muntanya, funcions de divulgació i educació ambiental.",
+        "Funcions de vigilància, inspecció i col·laboració en la gestió en matèria de medi ambient, funcions d'investigació, funcions d'informació i assessorament a la ciutadania, funcions de divulgació i educació ambiental.",
+        "Funcions de vigilància, inspecció i col·laboració en la gestió en matèria de medi ambient i canvi climàtic, i funcions de divulgació i educació ambiental.",
+        "Funcions de vigilància, inspecció i col·laboració en la gestió en matèria de medi ambient, funcions de seguretat ciutadana i ordre públic en l’entorn forestal, funcions de divulgació i educació ambiental."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 49 · pàgina 15"
+      },
+      "studyReference": {
+        "page": 103,
+        "label": "Guia d'estudi · pàgina 103",
+        "anchor": "els aspectes relacionats amb el medi natural siguin gestionats correctament. Funcions de divulgació i educació ambiental El Cos d’Agents Rurals ha de contribuir a l’aplicació de la normativa ambiental, mitjançant actuacions d’assessorament i conscienciació ciutadana, ha d’impulsar conductes respectuoses",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 15,
+      "provenance": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 49
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-04-22-model-a",
+          "questionId": 49,
+          "source": "content-source/references/agents-rurals-04-22-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 103,
+          "label": "Guia d'estudi · pàgina 103",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons la disposició addicional 1a, de la Llei 17/2003, del Cos d'Agents Rurals, quin és el percentatge mínim i màxim de places que es poden reservar per a dones en les convocatòries d'accés al Cos d'Agents Rurals?",
+      "options": [
+        "Un mínim del 10% i un màxim del 40%.",
+        "Un mínim del 25% i un màxim del 40%.",
+        "Un mínim del 15% i un màxim del 40%.",
+        "Un mínim del 20 i un màxim del 40%."
+      ],
+      "correctAnswer": 1,
+      "pdfReference": {
+        "page": 7,
+        "label": "Qüestionari Model A · pregunta 16 · pàgina 7"
+      },
+      "studyReference": {
+        "page": 122,
+        "label": "Guia d'estudi · pàgina 122",
+        "anchor": "d’Agents Rurals aprovades a partir de l’1 de gener de 2022 poden determinar el nombre de places reservades per a dones per complir l’objectiu d’equilibrar la presència de dones i homes en les diferents categories. El nombre de places reservades per a dones ha d’ésser proporcional als objectius perseguits",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 16,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 16
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 16,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 122,
+          "label": "Guia d'estudi · pàgina 122",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Quin departament té competències sobre les polítiques de muntanya i litoral segons el Decret 133/2024, de creació, denominació i determinació de l'àmbit de competència dels departaments en què s'organitza el Govern i l'Administració de la Generalitat de Catalunya?",
+      "options": [
+        "El Departament d'Interior i Seguretat Pública.",
+        "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "El Departament de d'Agricultura, Ramaderia, Pesca i Alimentació."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 15,
+        "label": "Qüestionari Model A · pregunta 40 · pàgina 15"
+      },
+      "studyReference": {
+        "status": "unmapped",
+        "page": 0,
+        "label": "No mapeada · revisión editorial pendiente",
+        "reason": "Anchor no localizado literalmente en la página declarada por PDF.js; requiere mapeo editorial."
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 17,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 40
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 40,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 97,
+          "label": "Guia d'estudi · pàgina 97",
+          "heading": "Tema 1",
+          "status": "unmapped"
+        }
+      ]
+    },
+    {
+      "question": "D'acord amb l'article 44.5 del Decret 266/2007, pel qual s'aprova el Reglament del Cos d'Agents Rurals, quin requisit és necessari per sol·licitar un canvi d'àrea d'especialització dins de la mateixa categoria del Cos d'Agents Rurals?",
+      "options": [
+        "Portar un mínim de cinc anys en llur especialitat.",
+        "Superar un concurs general de mèrits i capacitats.",
+        "Portar un mínim de dos anys en llur especialitat.",
+        "No es permeten canvis d'especialització."
+      ],
+      "correctAnswer": 0,
+      "pdfReference": {
+        "page": 21,
+        "label": "Qüestionari Model A · pregunta 59 · pàgina 21"
+      },
+      "studyReference": {
+        "page": 118,
+        "label": "Guia d'estudi · pàgina 118",
+        "anchor": "d’Agents Rurals tenen dret a una revisió mèdica anual, en la qual cal tenir en compte l’especialitat i la problemàtica de les condicions de treball del col·lectiu.",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 18,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 59
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 59,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 118,
+          "label": "Guia d'estudi · pàgina 118",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "question": "Segons la Llei 17/2003, del Cos d'Agents Rurals, qui té la competència per imposar sancions per faltes molt greus dins del Cos d'Agents Rurals?",
+      "options": [
+        "L'inspector en cap del Cos d'Agents Rurals.",
+        "El director o directora del Cos d'Agents Rurals.",
+        "El conseller o consellera del departament al qual és adscrit el Cos d'Agents Rurals.",
+        "El secretari o secretària general del Departament d'Interior i Seguretat Pública."
+      ],
+      "correctAnswer": 2,
+      "pdfReference": {
+        "page": 22,
+        "label": "Qüestionari Model A · pregunta 63 · pàgina 22"
+      },
+      "studyReference": {
+        "page": 121,
+        "label": "Guia d'estudi · pàgina 121",
+        "anchor": "jurídic, especialment les disposicions sobre els drets fonamentals i les llibertats públiques. Faltes greus Són faltes greus, a més de les tipificades per la legislació general de Catalunya en matèria de funció pública, les següents: a) Incórrer en actes i conductes que atemptin contra la dignitat dels",
+        "status": "verified"
+      },
+      "explanation": "Resposta correcta segons la plantilla oficial de correcció Model A.",
+      "id": 19,
+      "provenance": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 63
+        }
+      ],
+      "topicReferences": [
+        {
+          "examId": "agents-rurals-01-24-model-a",
+          "questionId": 63,
+          "source": "content-source/references/agents-rurals-01-24-model-a-study-references.json",
+          "document": "content-source/documents/guia-estudi-agentrural.pdf",
+          "page": 121,
+          "label": "Guia d'estudi · pàgina 121",
+          "heading": "Tema 1",
+          "status": "verified"
+        }
+      ]
     }
   ]
 }
