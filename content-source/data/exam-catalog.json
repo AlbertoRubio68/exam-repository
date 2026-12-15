@@ -66,7 +66,8 @@
     "durationMinutes": 20,
     "available": true,
     "dataFile": "data/topics/tema-especific-1.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-10",
@@ -77,7 +78,8 @@
     "durationMinutes": 35,
     "available": true,
     "dataFile": "data/topics/tema-especific-10.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-11",
@@ -88,7 +90,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-11.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-12",
@@ -99,7 +102,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-12.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-13",
@@ -110,7 +114,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-13.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-14",
@@ -121,7 +126,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-14.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-15",
@@ -132,7 +138,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-15.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-16",
@@ -143,7 +150,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-16.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-17",
@@ -154,7 +162,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-17.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-18",
@@ -165,7 +174,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-18.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-19",
@@ -176,7 +186,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-19.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-2",
@@ -187,7 +198,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-2.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-20",
@@ -198,7 +210,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-20.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-21",
@@ -209,7 +222,8 @@
     "durationMinutes": 20,
     "available": true,
     "dataFile": "data/topics/tema-especific-21.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-3",
@@ -220,7 +234,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-3.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-4",
@@ -231,7 +246,8 @@
     "durationMinutes": 20,
     "available": true,
     "dataFile": "data/topics/tema-especific-4.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-5",
@@ -242,7 +258,8 @@
     "durationMinutes": 25,
     "available": true,
     "dataFile": "data/topics/tema-especific-5.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-6",
@@ -253,7 +270,8 @@
     "durationMinutes": 25,
     "available": true,
     "dataFile": "data/topics/tema-especific-6.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-7",
@@ -264,7 +282,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-7.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-8",
@@ -275,7 +294,8 @@
     "durationMinutes": 20,
     "available": true,
     "dataFile": "data/topics/tema-especific-8.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-especific-9",
@@ -286,7 +306,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-especific-9.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-general-1",
@@ -297,7 +318,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-general-1.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-general-1-practica",
@@ -308,7 +330,8 @@
     "durationMinutes": 50,
     "available": true,
     "dataFile": "data/topics/tema-general-1-practica.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-general-2",
@@ -319,7 +342,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-general-2.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-general-3",
@@ -330,7 +354,8 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-general-3.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   },
   {
     "id": "tema-general-4",
@@ -341,6 +366,7 @@
     "durationMinutes": 15,
     "available": true,
     "dataFile": "data/topics/tema-general-4.json",
-    "pdfFile": "documents/guia-estudi-agentrural.pdf"
+    "pdfFile": "documents/guia-estudi-agentrural.pdf",
+    "sharedPdf": true
   }
 ]

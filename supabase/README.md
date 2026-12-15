@@ -65,6 +65,13 @@ entries, question counts, study references, and source checksums without making
 network requests. The service-role key is read only from the environment and
 must never be committed.
 
+Catalog entries that reuse the shared study guide declare `pdfFile:
+"documents/guia-estudi-agentrural.pdf"` with `"sharedPdf": true` and are stored
+once at `guides/guia-estudi-agentrural.pdf`; exam-specific PDFs keep independent
+`pdf/<examId>/...` paths. The prepared, not-yet-applied deduplication migration
+and rollback procedure are documented in
+[`docs/shared-guide-dedup.md`](../docs/shared-guide-dedup.md).
+
 The migration contains no content payloads, PDF bytes, hosted-project IDs, or
 credentials.
 

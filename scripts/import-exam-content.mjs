@@ -24,12 +24,12 @@ import {
 } from "./study-reference-validation.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const BUCKET = "exam-content";
-const GUIDE_SOURCE = "documents/guia-estudi-agentrural.pdf";
-const GUIDE_STORAGE_PATH = "guides/guia-estudi-agentrural.pdf";
-const ID_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/;
+export const BUCKET = "exam-content";
+export const GUIDE_SOURCE = "documents/guia-estudi-agentrural.pdf";
+export const GUIDE_STORAGE_PATH = "guides/guia-estudi-agentrural.pdf";
+export const ID_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/;
 
-function parseArgs(argv) {
+export function parseArgs(argv) {
   const args = { source: join(ROOT, "content-source"), version: "v1" };
   for (let index = 0; index < argv.length; index += 1) {
     const value = argv[index];
@@ -41,7 +41,7 @@ function parseArgs(argv) {
   return args;
 }
 
-function safeSourcePath(sourceRoot, relativePath) {
+export function safeSourcePath(sourceRoot, relativePath) {
   if (!relativePath || isAbsolute(relativePath)) {
     throw new Error(`Ruta de contenido inválida: ${relativePath ?? "<vacía>"}`);
   }
@@ -56,7 +56,7 @@ async function readJson(path) {
   return JSON.parse(await readFile(path, "utf8"));
 }
 
-async function filePayload(path) {
+export async function filePayload(path) {
   const bytes = await readFile(path);
   return {
     bytes,
@@ -64,8 +64,32 @@ async function filePayload(path) {
   };
 }
 
-async function request(url, options = {}) {
-  const response = await fetch(url, options);
+export function assertSharedPdfItem(item) {
+  const id = item?.id ?? "<vacío>";
+  if (item?.sharedPdf !== undefined && typeof item.sharedPdf !== "boolean") {
+    throw new Error(`${id}: sharedPdf debe ser booleano`);
+  }
+  if (item?.sharedPdf === true) {
+    if (!item.pdfFile) {
+      throw new Error(`${id}: sharedPdf requiere pdfFile`);
+    }
+    if (item.pdfFile !== GUIDE_SOURCE) {
+      throw new Error(
+        `${id}: sharedPdf solo es válido para ${GUIDE_SOURCE}; recibido ${item.pdfFile}`,
+      );
+    }
+    return true;
+  }
+  if (item?.pdfFile === GUIDE_SOURCE) {
+    throw new Error(
+      `${id}: la guía compartida ${GUIDE_SOURCE} debe declarar sharedPdf: true`,
+    );
+  }
+  return false;
+}
+
+export async function request(url, options = {}, fetchImpl = fetch) {
+  const response = await fetchImpl(url, options);
   const body = await response.text();
   if (!response.ok)
     throw new Error(
@@ -74,17 +98,20 @@ async function request(url, options = {}) {
   return body ? JSON.parse(body) : null;
 }
 
-async function download(url, serviceRole, path) {
-  const response = await fetch(`${url}/storage/v1/object/${BUCKET}/${path}`, {
-    headers: apiHeaders(serviceRole),
-  });
+export async function download(url, serviceRole, path, fetchImpl = fetch) {
+  const response = await fetchImpl(
+    `${url}/storage/v1/object/${BUCKET}/${path}`,
+    {
+      headers: apiHeaders(serviceRole),
+    },
+  );
   if (!response.ok) {
     throw new Error(`GET ${path}: ${response.status} ${await response.text()}`);
   }
   return Buffer.from(await response.arrayBuffer());
 }
 
-function apiHeaders(serviceRole, extra = {}) {
+export function apiHeaders(serviceRole, extra = {}) {
   return {
     Authorization: `Bearer ${serviceRole}`,
     apikey: serviceRole,
@@ -92,31 +119,48 @@ function apiHeaders(serviceRole, extra = {}) {
   };
 }
 
-async function ensureBucket(url, serviceRole, dryRun) {
+export async function ensureBucket(
+  url,
+  serviceRole,
+  dryRun,
+  fetchImpl = fetch,
+) {
   if (dryRun) return;
   try {
-    await request(`${url}/storage/v1/bucket`, {
-      method: "POST",
-      headers: {
-        ...apiHeaders(serviceRole),
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ id: BUCKET, name: BUCKET, public: false }),
-    });
-  } catch (error) {
-    if (!String(error.message).includes("409")) throw error;
-    const existing = await request(`${url}/storage/v1/bucket/${BUCKET}`, {
-      headers: apiHeaders(serviceRole),
-    });
-    if (existing?.public === true) {
-      await request(`${url}/storage/v1/bucket/${BUCKET}`, {
-        method: "PUT",
+    await request(
+      `${url}/storage/v1/bucket`,
+      {
+        method: "POST",
         headers: {
           ...apiHeaders(serviceRole),
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ public: false }),
-      });
+        body: JSON.stringify({ id: BUCKET, name: BUCKET, public: false }),
+      },
+      fetchImpl,
+    );
+  } catch (error) {
+    if (!String(error.message).includes("409")) throw error;
+    const existing = await request(
+      `${url}/storage/v1/bucket/${BUCKET}`,
+      {
+        headers: apiHeaders(serviceRole),
+      },
+      fetchImpl,
+    );
+    if (existing?.public === true) {
+      await request(
+        `${url}/storage/v1/bucket/${BUCKET}`,
+        {
+          method: "PUT",
+          headers: {
+            ...apiHeaders(serviceRole),
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ public: false }),
+        },
+        fetchImpl,
+      );
     }
   }
 }
@@ -170,185 +214,220 @@ async function clearCurrentVersion(url, serviceRole, examId, dryRun) {
   );
 }
 
-const args = parseArgs(process.argv.slice(2));
-await verifyStudyReferences({ sourceRoot: args.source });
-await verifyStudyReferenceReport({ sourceRoot: args.source });
-const supabaseUrl = (process.env.SUPABASE_URL ?? "").replace(/\/$/, "");
-const serviceRole = process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!supabaseUrl && !args.dryRun) throw new Error("Falta SUPABASE_URL");
-if (!serviceRole && !args.dryRun)
-  throw new Error("Falta SUPABASE_SERVICE_ROLE_KEY");
-if (!args.version || !/^[A-Za-z0-9._-]+$/.test(args.version))
-  throw new Error("Versión inválida");
+export async function buildImportPlan({ sourceRoot, version = "v1" }) {
+  if (!version || !/^[A-Za-z0-9._-]+$/.test(version))
+    throw new Error("Versión inválida");
 
-const catalog = await readJson(join(args.source, "data/exam-catalog.json"));
-if (!Array.isArray(catalog) || catalog.length === 0)
-  throw new Error("Catálogo vacío o inválido");
-const guide = await filePayload(safeSourcePath(args.source, GUIDE_SOURCE));
-const entries = [];
-const ids = new Set();
+  const catalog = await readJson(join(sourceRoot, "data/exam-catalog.json"));
+  if (!Array.isArray(catalog) || catalog.length === 0)
+    throw new Error("Catálogo vacío o inválido");
+  const guide = await filePayload(safeSourcePath(sourceRoot, GUIDE_SOURCE));
+  const entries = [];
+  const ids = new Set();
 
-for (const item of catalog) {
-  if (!item || typeof item.id !== "string" || ids.has(item.id)) {
-    throw new Error(
-      `Identificador de catálogo duplicado o inválido: ${item?.id ?? "<vacío>"}`,
-    );
+  for (const item of catalog) {
+    if (!item || typeof item.id !== "string" || ids.has(item.id)) {
+      throw new Error(
+        `Identificador de catálogo duplicado o inválido: ${item?.id ?? "<vacío>"}`,
+      );
+    }
+    if (!ID_PATTERN.test(item.id)) {
+      throw new Error(`Identificador de catálogo inválido: ${item.id}`);
+    }
+    ids.add(item.id);
+    const sharedPdf = assertSharedPdfItem(item);
+    const exam = await validateCatalogItem(item, sourceRoot);
+    validateExamConfig(exam, item);
+    // Legacy topic files use accented ids. The catalog id is the stable route and
+    // database key; all question data and references are kept unchanged.
+    const importedExam = { ...exam, examId: item.id };
+    const content = Buffer.from(`${JSON.stringify(importedExam)}\n`, "utf8");
+    const contentPayload = {
+      bytes: content,
+      checksum: createHash("sha256").update(content).digest("hex"),
+    };
+    const contentPath = `exams/${item.id}/${version}.json`;
+
+    let pdf = null;
+    let pdfPath = null;
+    let pdfChecksum = null;
+    if (item.pdfFile) {
+      if (sharedPdf) {
+        // The shared guide is uploaded once to GUIDE_STORAGE_PATH. Reusing its
+        // payload avoids per-topic copies in Storage.
+        pdfPath = GUIDE_STORAGE_PATH;
+        pdfChecksum = guide.checksum;
+      } else {
+        pdf = await filePayload(safeSourcePath(sourceRoot, item.pdfFile));
+        pdfPath = `pdf/${item.id}/${basename(item.pdfFile)}`;
+        pdfChecksum = pdf.checksum;
+      }
+    }
+
+    let correctionPdf = null;
+    let correctionPdfPath = null;
+    let correctionPdfChecksum = null;
+    if (item.correctionPdfFile) {
+      correctionPdf = await filePayload(
+        safeSourcePath(sourceRoot, item.correctionPdfFile),
+      );
+      correctionPdfPath = `corrections/${item.id}/${basename(item.correctionPdfFile)}`;
+      correctionPdfChecksum = correctionPdf.checksum;
+    }
+
+    entries.push({
+      item,
+      exam,
+      contentPayload,
+      contentPath,
+      pdf,
+      pdfPath,
+      pdfChecksum,
+      sharedPdf,
+      correctionPdf,
+      correctionPdfPath,
+      correctionPdfChecksum,
+    });
   }
-  if (!ID_PATTERN.test(item.id)) {
-    throw new Error(`Identificador de catálogo inválido: ${item.id}`);
-  }
-  ids.add(item.id);
-  const exam = await validateCatalogItem(item, args.source);
-  validateExamConfig(exam, item);
-  // Legacy topic files use accented ids. The catalog id is the stable route and
-  // database key; all question data and references are kept unchanged.
-  const importedExam = { ...exam, examId: item.id };
-  const content = Buffer.from(`${JSON.stringify(importedExam)}\n`, "utf8");
-  const contentPayload = {
-    bytes: content,
-    checksum: createHash("sha256").update(content).digest("hex"),
-  };
-  const contentPath = `exams/${item.id}/${args.version}.json`;
 
-  let pdf = null;
-  let pdfPath = null;
-  let pdfChecksum = null;
-  if (item.pdfFile) {
-    pdf = await filePayload(safeSourcePath(args.source, item.pdfFile));
-    pdfPath = `pdf/${item.id}/${basename(item.pdfFile)}`;
-    pdfChecksum = pdf.checksum;
-  }
+  const catalogRows = entries.map(({ item }) => ({
+    id: item.id,
+    title: item.title,
+    subtitle: item.subtitle,
+    category: item.category,
+    question_count: item.questionCount,
+    duration_minutes: item.durationMinutes,
+    available: item.available,
+  }));
+  const versionRows = entries.map(
+    ({ item, contentPayload, contentPath, pdfPath }) => ({
+      exam_id: item.id,
+      version,
+      content_path: contentPath,
+      pdf_path: pdfPath,
+      checksum: contentPayload.checksum,
+      is_current: true,
+    }),
+  );
+  const imported = entries.map(
+    ({
+      item,
+      exam,
+      contentPayload,
+      pdfChecksum,
+      sharedPdf,
+      correctionPdfChecksum,
+    }) => ({
+      id: item.id,
+      questions: exam.questions.length,
+      contentChecksum: contentPayload.checksum,
+      pdfChecksum,
+      sharedPdf: sharedPdf === true,
+      correctionPdfChecksum,
+      studyPdfChecksum: guide.checksum,
+    }),
+  );
 
-  let correctionPdf = null;
-  let correctionPdfPath = null;
-  let correctionPdfChecksum = null;
-  if (item.correctionPdfFile) {
-    correctionPdf = await filePayload(
-      safeSourcePath(args.source, item.correctionPdfFile),
-    );
-    correctionPdfPath = `corrections/${item.id}/${basename(item.correctionPdfFile)}`;
-    correctionPdfChecksum = correctionPdf.checksum;
-  }
-
-  entries.push({
-    item,
-    exam,
-    contentPayload,
-    contentPath,
-    pdf,
-    pdfPath,
-    pdfChecksum,
-    correctionPdf,
-    correctionPdfPath,
-    correctionPdfChecksum,
-  });
+  return { guide, entries, catalogRows, versionRows, imported, version };
 }
 
-const catalogRows = entries.map(({ item }) => ({
-  id: item.id,
-  title: item.title,
-  subtitle: item.subtitle,
-  category: item.category,
-  question_count: item.questionCount,
-  duration_minutes: item.durationMinutes,
-  available: item.available,
-}));
-const versionRows = entries.map(
-  ({ item, contentPayload, contentPath, pdfPath }) => ({
-    exam_id: item.id,
-    version: args.version,
-    content_path: contentPath,
-    pdf_path: pdfPath,
-    checksum: contentPayload.checksum,
-    is_current: true,
-  }),
-);
+export async function main(argv = process.argv.slice(2)) {
+  const args = parseArgs(argv);
+  await verifyStudyReferences({ sourceRoot: args.source });
+  await verifyStudyReferenceReport({ sourceRoot: args.source });
+  const supabaseUrl = (process.env.SUPABASE_URL ?? "").replace(/\/$/, "");
+  const serviceRole = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!supabaseUrl && !args.dryRun) throw new Error("Falta SUPABASE_URL");
+  if (!serviceRole && !args.dryRun)
+    throw new Error("Falta SUPABASE_SERVICE_ROLE_KEY");
 
-await ensureBucket(supabaseUrl, serviceRole, args.dryRun);
-await upload(
-  supabaseUrl,
-  serviceRole,
-  GUIDE_STORAGE_PATH,
-  guide,
-  "application/pdf",
-  args.dryRun,
-);
-for (const entry of entries) {
+  const plan = await buildImportPlan({
+    sourceRoot: args.source,
+    version: args.version,
+  });
+
+  await ensureBucket(supabaseUrl, serviceRole, args.dryRun);
   await upload(
     supabaseUrl,
     serviceRole,
-    entry.contentPath,
-    entry.contentPayload,
-    "application/json",
+    GUIDE_STORAGE_PATH,
+    plan.guide,
+    "application/pdf",
     args.dryRun,
   );
-  if (entry.pdf && entry.pdfPath) {
+  for (const entry of plan.entries) {
     await upload(
       supabaseUrl,
       serviceRole,
-      entry.pdfPath,
-      entry.pdf,
-      "application/pdf",
+      entry.contentPath,
+      entry.contentPayload,
+      "application/json",
       args.dryRun,
     );
+    if (entry.pdf && entry.pdfPath) {
+      await upload(
+        supabaseUrl,
+        serviceRole,
+        entry.pdfPath,
+        entry.pdf,
+        "application/pdf",
+        args.dryRun,
+      );
+    }
+    if (entry.correctionPdf && entry.correctionPdfPath) {
+      await upload(
+        supabaseUrl,
+        serviceRole,
+        entry.correctionPdfPath,
+        entry.correctionPdf,
+        "application/pdf",
+        args.dryRun,
+      );
+    }
   }
-  if (entry.correctionPdf && entry.correctionPdfPath) {
-    await upload(
-      supabaseUrl,
-      serviceRole,
-      entry.correctionPdfPath,
-      entry.correctionPdf,
-      "application/pdf",
-      args.dryRun,
-    );
-  }
-}
 
-// The catalog row must exist before exam_versions because of its foreign key.
-await upsert(
-  supabaseUrl,
-  serviceRole,
-  "exam_catalog",
-  catalogRows,
-  args.dryRun,
-);
-for (const entry of entries) {
-  await clearCurrentVersion(
+  // The catalog row must exist before exam_versions because of its foreign key.
+  await upsert(
     supabaseUrl,
     serviceRole,
-    entry.item.id,
+    "exam_catalog",
+    plan.catalogRows,
     args.dryRun,
   );
+  for (const entry of plan.entries) {
+    await clearCurrentVersion(
+      supabaseUrl,
+      serviceRole,
+      entry.item.id,
+      args.dryRun,
+    );
+  }
+  await upsert(
+    supabaseUrl,
+    serviceRole,
+    "exam_versions",
+    plan.versionRows,
+    args.dryRun,
+  );
+
+  console.log(
+    JSON.stringify(
+      {
+        dryRun: Boolean(args.dryRun),
+        bucket: BUCKET,
+        guide: { path: GUIDE_STORAGE_PATH, checksum: plan.guide.checksum },
+        version: plan.version,
+        imported: plan.imported,
+      },
+      null,
+      2,
+    ),
+  );
 }
-await upsert(
-  supabaseUrl,
-  serviceRole,
-  "exam_versions",
-  versionRows,
-  args.dryRun,
-);
 
-const imported = entries.map(
-  ({ item, exam, contentPayload, pdfChecksum, correctionPdfChecksum }) => ({
-    id: item.id,
-    questions: exam.questions.length,
-    contentChecksum: contentPayload.checksum,
-    pdfChecksum,
-    correctionPdfChecksum,
-    studyPdfChecksum: guide.checksum,
-  }),
-);
-
-console.log(
-  JSON.stringify(
-    {
-      dryRun: Boolean(args.dryRun),
-      bucket: BUCKET,
-      guide: { path: GUIDE_STORAGE_PATH, checksum: guide.checksum },
-      version: args.version,
-      imported,
-    },
-    null,
-    2,
-  ),
-);
+if (
+  process.argv[1] &&
+  resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+) {
+  await main();
+}
