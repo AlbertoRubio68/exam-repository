@@ -71,7 +71,7 @@ describe("import gate studyReference", () => {
       await assert.rejects(
         execFileAsync(
           process.execPath,
-          ["scripts/import-exam-content.mjs", "--source", sourceRoot],
+          ["scripts/import-exam-content.mjs", "--source", sourceRoot, "--dry-run"],
           {
             cwd: ROOT,
             env: {

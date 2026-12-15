@@ -43,27 +43,35 @@ project reference. Never put `SUPABASE_ACCESS_TOKEN`, an anon key, a
   answers are server-owned and are written by Edge Functions with
   `service_role` after authorization.
 - Stripe customers, subscriptions, and webhook events have no client grants.
-- The `exam-content` Storage bucket is created as a private bucket by
-  `scripts/import-exam-content.mjs` when content is imported. The importer
-  uploads the JSON and PDF bytes with the service-role key, stores only paths
-  and checksums in `exam_versions`, and verifies every uploaded object by
-  downloading it back and comparing its SHA-256 checksum.
+- Content uses the existing private `exam-content` Storage bucket. Legacy
+  initialization used `scripts/import-exam-content.mjs`; that write route is now
+  disabled. The candidate update route only creates new JSON objects and verifies
+  their SHA-256 by readback before requesting the proposed SQL promotion.
 
 ## Content import
 
-The legacy JSON and PDF files are kept under `content-source/` as the versioned
-source for reproducible imports. From the repository root:
+The legacy JSON and PDF files remain under `content-source/` as versioned inputs.
+The legacy importer is now **validation-only**: non-dry writes (including initial
+imports) fail closed before dependency/content/network access, because its
+separate current-clearing PATCH and version upsert cannot satisfy safe promotion.
+Use `node scripts/import-exam-content.mjs --dry-run` for the existing validation
+contract; it does not certify the separate pending legacy-topic reference audit.
+
+A proposed backend-only update route, receipt ledger and migration are described in
+[`docs/private-version-promotion.md`](../docs/private-version-promotion.md).
+**PREPARED, NOT APPLIED / NOT APPROVED FOR OPERATION.** PostgreSQL engine execution
+is pending the dedicated ephemeral CI job; mocks are not transactional evidence.
+The offline candidate runner accepts a bounded, previously validated local plan:
 
 ```sh
-SUPABASE_URL="https://<project>.supabase.co" \
-SUPABASE_SERVICE_ROLE_KEY="<service-role-key>" \
-node scripts/import-exam-content.mjs --version v1
+node scripts/promote-private-content.mjs --plan local-plan.json
 ```
 
-Use `node scripts/import-exam-content.mjs --dry-run` to validate all catalog
-entries, question counts, study references, and source checksums without making
-network requests. The service-role key is read only from the environment and
-must never be committed.
+Only separately authorized future execution with `--apply` reads the service-role
+key from the secure environment. It creates immutable JSON objects, reads/hashes
+them, then requests one CAS batch promotion; it does not rewrite documents,
+catalog or prices. Initialization and historical reactivation are not supported.
+Never commit keys or execution plans containing private operational inputs.
 
 The migration contains no content payloads, PDF bytes, hosted-project IDs, or
 credentials.

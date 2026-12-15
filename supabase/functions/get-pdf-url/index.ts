@@ -52,6 +52,7 @@ Deno.serve((request) =>
       .select("content_path, pdf_path")
       .eq("id", attempt.exam_version_id)
       .eq("exam_id", attempt.exam_id)
+      .eq("is_current", true)
       .maybeSingle<{ content_path: string; pdf_path: string | null }>();
     if (versionError || !version) {
       throw new HttpError(

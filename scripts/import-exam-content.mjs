@@ -18,10 +18,6 @@ import {
   validateCatalogItem,
   validateExamConfig,
 } from "./exam-content-validation.mjs";
-import {
-  verifyStudyReferenceReport,
-  verifyStudyReferences,
-} from "./study-reference-validation.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const BUCKET = "exam-content";
@@ -171,6 +167,10 @@ async function clearCurrentVersion(url, serviceRole, examId, dryRun) {
 }
 
 const args = parseArgs(process.argv.slice(2));
+// Separate update route: no unsafe PATCH/full-row upsert or shared-object writes.
+// This also disables legacy initialization writes; dry-run compatibility remains.
+if (!args.dryRun) throw new Error('Legacy writes disabled: use the reviewed promotion route; initialization requires a separate authorized procedure');
+const { verifyStudyReferenceReport, verifyStudyReferences } = await import('./study-reference-validation.mjs');
 await verifyStudyReferences({ sourceRoot: args.source });
 await verifyStudyReferenceReport({ sourceRoot: args.source });
 const supabaseUrl = (process.env.SUPABASE_URL ?? "").replace(/\/$/, "");
