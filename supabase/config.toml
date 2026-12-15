@@ -5,7 +5,7 @@ project_id = "exam-repository"
 [api]
 enabled = true
 port = 54321
-schemas = ["public", "storage", "graphql_public", "exam_private"]
+schemas = ["public", "storage", "graphql_public"]
 extra_search_path = ["public", "extensions"]
 
 [db]

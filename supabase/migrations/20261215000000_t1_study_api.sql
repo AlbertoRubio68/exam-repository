@@ -1,111 +1,263 @@
--- Additive private study workflow for the untimed Tema 1 pilot.
-revoke all on schema exam_private from public, anon, authenticated;
+-- Local untimed pilot. The only API entry point is public.t1_pilot.
+alter table exam_private.attempts
+  add column deadline_at timestamptz check (deadline_at is null),
+  add column revision integer not null default 0,
+  add column presentation_id uuid not null default gen_random_uuid(),
+  add column availability_revision text;
+alter table exam_private.attempt_questions add column viewed_at timestamptz;
 
-alter table exam_private.attempts add column if not exists deadline_at timestamptz;
-alter table exam_private.attempts add column if not exists revision integer not null default 0;
-alter table exam_private.attempts add column if not exists presentation_id uuid not null default gen_random_uuid();
-alter table exam_private.attempt_questions add column if not exists viewed_at timestamptz;
-create table exam_private.study_checks (
-  attempt_id uuid not null references exam_private.attempts(attempt_id) on delete cascade,
-  ordinal integer not null,
-  selected_option smallint check (selected_option between 0 and 3),
-  correct boolean not null,
-  checked_at timestamptz not null default clock_timestamp(),
-  primary key (attempt_id, ordinal),
-  foreign key (attempt_id, ordinal) references exam_private.attempt_questions(attempt_id, ordinal)
-);
 create table exam_private.response_revisions (
   attempt_id uuid not null,
   ordinal integer not null,
   revision integer not null,
   selected_option smallint check (selected_option between 0 and 3),
   saved_at timestamptz not null default clock_timestamp(),
-  primary key (attempt_id, ordinal, revision),
+  primary key (attempt_id, revision),
   foreign key (attempt_id, ordinal) references exam_private.attempt_questions(attempt_id, ordinal)
 );
-revoke all on all tables in schema exam_private from public, anon, authenticated;
+create table exam_private.study_checks (
+  attempt_id uuid not null,
+  ordinal integer not null,
+  revision integer not null,
+  selected_option smallint not null check (selected_option between 0 and 3),
+  correct boolean not null,
+  checked_at timestamptz not null default clock_timestamp(),
+  primary key (attempt_id, ordinal),
+  foreign key (attempt_id, revision) references exam_private.response_revisions,
+  foreign key (attempt_id, ordinal) references exam_private.attempt_questions(attempt_id, ordinal)
+);
+create table exam_private.receipts (
+  user_id uuid not null,
+  operation text not null,
+  request_key uuid not null,
+  fingerprint bytea not null,
+  attempt_id uuid not null references exam_private.attempts,
+  revision integer not null,
+  primary key (user_id, operation, request_key)
+);
+create table exam_private.retained (
+  user_id uuid not null,
+  topic_key text not null,
+  mode text not null,
+  closed_at timestamptz not null,
+  attempt_id uuid not null references exam_private.results,
+  primary key (user_id, topic_key, mode)
+);
 
-create or replace function exam_private.start_study(p_user_id uuid,p_size integer,p_allow_seen boolean)
-returns table(attempt_id uuid,question_id text,ordinal integer,presentation_id uuid,deadline timestamptz)
-language plpgsql security definer set search_path=pg_catalog,exam_private as $$
-declare v_id uuid; v_total int; v_unseen int;
+create function exam_private.availability(p_actor uuid, p_mode text, p_size integer)
+returns jsonb language plpgsql set search_path=pg_catalog,exam_private,pg_temp as $$
+declare
+  total int;
+  unseen int;
+  bank_row exam_private.bank;
+  token text;
 begin
- if p_size not in (10,20,30,50) then raise exception using message='INVALID_SIZE'; end if;
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- select count(*),count(*) filter(where s.question_id is null) into v_total,v_unseen from exam_private.questions q left join exam_private.seen_questions s on s.user_id=p_user_id and s.question_id=q.question_id where q.topic_key='tema-1-general' and q.approved;
- if v_total<p_size then raise exception using message='INSUFFICIENT_QUESTIONS'; end if;
- if v_unseen<p_size and not coalesce(p_allow_seen,false) then raise exception using message='CONSENT_REQUIRED'; end if;
- insert into exam_private.attempts(user_id,topic_key,mode,question_count,allow_seen,consented_at,deadline_at) values(p_user_id,'tema-1-general','study',p_size,coalesce(p_allow_seen,false),case when p_allow_seen then clock_timestamp() end,null) returning exam_private.attempts.attempt_id into v_id;
- insert into exam_private.attempt_questions(attempt_id,ordinal,question_id)
- select v_id,row_number() over(order by x.bucket,random())::int,x.question_id from (select q.question_id,case when s.question_id is null then 0 else 1 end bucket from exam_private.questions q left join exam_private.seen_questions s on s.user_id=p_user_id and s.question_id=q.question_id where q.topic_key='tema-1-general' and q.approved order by bucket,random() limit p_size) x;
- return query select a.attempt_id,aq.question_id,aq.ordinal,a.presentation_id,a.deadline_at from exam_private.attempts a join exam_private.attempt_questions aq using(attempt_id) where a.attempt_id=v_id order by aq.ordinal;
+  select * into strict bank_row from exam_private.bank for share;
+  select count(*), count(*) filter (where s.question_id is null)
+    into total, unseen from exam_private.questions q
+    left join exam_private.seen_questions s on s.user_id=p_actor and s.question_id=q.question_id
+    where q.approved and q.topic_key='tema-1-general';
+  -- History only grows, and any bank edit rotates the opaque generation.
+  token := encode(sha256(convert_to(jsonb_build_array('v1',p_actor,p_mode,p_size,
+    bank_row.version,bank_row.guide_version,total,unseen)::text,'UTF8')),'hex');
+  return jsonb_build_object('total',total,'unseen',unseen,'availabilityRevision',token,
+    'needsConsent',total>=p_size and unseen<p_size,'possibleSizes',
+    array(select n from unnest(array[10,20,30,50]) n where n<=total));
 end $$;
 
-create or replace function exam_private.view_question(p_user_id uuid,p_attempt uuid,p_ordinal integer,p_presentation uuid)
-returns table(question_id text,ordinal integer,prompt text,options jsonb,first_check jsonb)
-language plpgsql security definer set search_path=pg_catalog,exam_private as $$
-declare v_attempt exam_private.attempts%rowtype;
-begin
- select * into v_attempt from exam_private.attempts where attempt_id=p_attempt and user_id=p_user_id for update;
- if not found or v_attempt.status<>'in_progress' then raise exception using message='ATTEMPT_UNAVAILABLE'; end if;
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- if v_attempt.presentation_id<>p_presentation then raise exception using message='PRESENTATION_MISMATCH'; end if;
- update exam_private.attempt_questions aq set viewed_at=coalesce(aq.viewed_at,clock_timestamp()) where aq.attempt_id=p_attempt and aq.ordinal=p_ordinal;
- insert into exam_private.seen_questions(user_id,question_id) select p_user_id,aq.question_id from exam_private.attempt_questions aq where aq.attempt_id=p_attempt and aq.ordinal=p_ordinal on conflict do nothing;
- return query select q.question_id,aq.ordinal,q.prompt,q.options,(select jsonb_build_object('selectedOption',c.selected_option,'correct',c.correct,'checkedAt',c.checked_at) from exam_private.study_checks c where c.attempt_id=p_attempt and c.ordinal=p_ordinal) from exam_private.attempt_questions aq join exam_private.questions q using(question_id) where aq.attempt_id=p_attempt and aq.ordinal=p_ordinal;
- if not found then raise exception using message='QUESTION_NOT_FOUND'; end if;
-end $$;
-
-create or replace function exam_private.save_response(p_user_id uuid,p_attempt uuid,p_ordinal integer,p_option smallint,p_revision integer)
-returns integer language plpgsql security definer set search_path=pg_catalog,exam_private as $$
-declare v_revision integer;
-begin
- if not exists(select 1 from exam_private.attempts where attempt_id=p_attempt and user_id=p_user_id and status='in_progress' and revision=p_revision for update) then raise exception using message='REVISION_CONFLICT'; end if;
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- if not exists(select 1 from exam_private.attempt_questions where attempt_id=p_attempt and ordinal=p_ordinal) then raise exception using message='QUESTION_NOT_FOUND'; end if;
- v_revision:=p_revision+1;
- insert into exam_private.responses(attempt_id,ordinal,selected_option) values(p_attempt,p_ordinal,p_option) on conflict(attempt_id,ordinal) do update set selected_option=excluded.selected_option,saved_at=clock_timestamp();
- insert into exam_private.response_revisions(attempt_id,ordinal,revision,selected_option) values(p_attempt,p_ordinal,v_revision,p_option);
- update exam_private.attempts set revision=v_revision where attempt_id=p_attempt;
- return v_revision;
-end $$;
-
-create or replace function exam_private.check_study(p_user_id uuid,p_attempt uuid,p_ordinal integer,p_option smallint)
-returns table(correct boolean)
-language plpgsql security definer set search_path=pg_catalog,exam_private as $$
-declare v_correct smallint; v_saved smallint;
-begin
- if not exists(select 1 from exam_private.attempts where attempt_id=p_attempt and user_id=p_user_id and status='in_progress' and mode='study') then raise exception using message='ATTEMPT_UNAVAILABLE'; end if;
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- select q.correct_option,r.selected_option into v_correct,v_saved from exam_private.attempt_questions aq join exam_private.questions q using(question_id) left join exam_private.responses r using(attempt_id,ordinal) where aq.attempt_id=p_attempt and aq.ordinal=p_ordinal;
- if not found then raise exception using message='QUESTION_NOT_FOUND'; end if;
- insert into exam_private.study_checks(attempt_id,ordinal,selected_option,correct) values(p_attempt,p_ordinal,coalesce(p_option,v_saved),coalesce(p_option,v_saved)=v_correct) on conflict do nothing;
- return query select c.correct from exam_private.study_checks c where c.attempt_id=p_attempt and c.ordinal=p_ordinal;
-end $$;
-
-create or replace function exam_private.restore_attempt(p_user_id uuid,p_attempt uuid)
-returns table(attempt_id uuid,mode text,question_count integer,revision integer,presentation_id uuid,deadline timestamptz,ordinal integer,question_id text,prompt text,options jsonb,selected_option smallint,first_check jsonb)
-language plpgsql security definer set search_path=pg_catalog,exam_private as $$
-begin
- if not exists(select 1 from exam_private.attempts where attempt_id=p_attempt and user_id=p_user_id) then raise exception using message='ATTEMPT_NOT_FOUND'; end if;
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- return query select a.attempt_id,a.mode,a.question_count,a.revision,a.presentation_id,a.deadline_at,aq.ordinal,q.question_id,q.prompt,q.options,r.selected_option,(select jsonb_build_object('correct',c.correct,'selectedOption',c.selected_option,'checkedAt',c.checked_at) from exam_private.study_checks c where c.attempt_id=a.attempt_id and c.ordinal=aq.ordinal) from exam_private.attempts a join exam_private.attempt_questions aq using(attempt_id) join exam_private.questions q using(question_id) left join exam_private.responses r using(attempt_id,ordinal) where a.attempt_id=p_attempt order by aq.ordinal;
-end $$;
-
-create or replace function exam_private.latest_result(p_user_id uuid,p_topic text,p_mode text)
-returns table(attempt_id uuid,completed_at timestamptz,correct_count integer,incorrect_count integer,blank_count integer,score numeric,deadline timestamptz)
-language sql security definer set search_path=pg_catalog,exam_private as $$
- select a.attempt_id,r.completed_at,r.correct_count,r.incorrect_count,r.blank_count,r.score,a.deadline_at from exam_private.attempts a join exam_private.results r using(attempt_id) where a.user_id=p_user_id and a.topic_key=p_topic and a.mode=p_mode and a.status='submitted' order by r.completed_at desc limit 1
+-- Only called under the actor and owned-attempt locks. Never project global IDs or keys.
+create function exam_private.project_attempt(a exam_private.attempts, initial boolean)
+returns jsonb language sql stable set search_path=pg_catalog,exam_private,pg_temp as $$
+  select jsonb_build_object('attemptId',a.attempt_id,'presentationId',a.presentation_id,
+    'mode',a.mode,'deadline',a.deadline_at,'size',a.question_count,
+    'status',case when initial then 'in_progress' else a.status end,
+    'revision',case when initial then 0 else a.revision end,
+    'questions',jsonb_agg(jsonb_build_object('ordinal',q.ordinal,'prompt',q.prompt,'options',q.options)
+      || case when initial then '{}'::jsonb else jsonb_build_object('selectedOption',r.selected_option,
+        'firstCheck',case when c.correct is not null then jsonb_build_object('correct',c.correct,
+          'selectedOption',c.selected_option,'revision',c.revision) end) end order by q.ordinal))
+  from exam_private.attempt_questions q
+  left join exam_private.responses r using(attempt_id,ordinal)
+  left join exam_private.study_checks c using(attempt_id,ordinal)
+  where q.attempt_id=a.attempt_id
 $$;
 
-create or replace function exam_private.submit_owned(p_user_id uuid,p_attempt_id uuid)
-returns table(correct_count integer,incorrect_count integer,blank_count integer,score numeric)
-language plpgsql security definer set search_path=pg_catalog,exam_private as $$
+create function exam_private.summary(p_id uuid) returns jsonb
+language sql stable set search_path=pg_catalog,exam_private,pg_temp as $$
+  select jsonb_build_object('attemptId',r.attempt_id,'completedAt',r.completed_at,
+    'correct',r.correct_count,'incorrect',r.incorrect_count,'blank',r.blank_count,
+    'score',r.score,'checked',c.n,'gradedAtClose',r.correct_count+r.incorrect_count-c.n)
+  from exam_private.results r cross join lateral (
+    select count(*) n from exam_private.study_checks where attempt_id=r.attempt_id
+  ) c where r.attempt_id=p_id
+$$;
+
+create function exam_private.write_answer(a exam_private.attempts, req jsonb)
+returns jsonb language plpgsql set search_path=pg_catalog,exam_private,pg_temp as $$
+declare
+  checking boolean := req->>'action'='check';
+  pos int := (req->>'ordinal')::int;
+  choice smallint := (req->>'selectedOption')::smallint;
+  expected int := (req->>'revision')::int;
+  next_rev int := a.revision+1;
+  answer smallint;
+  prior exam_private.study_checks;
 begin
- if not exists(select 1 from exam_private.pilot_access where user_id=p_user_id and active) then raise exception using message='PILOT_ACCESS_REQUIRED'; end if;
- if not exists(select 1 from exam_private.attempts where attempt_id=p_attempt_id and user_id=p_user_id) then raise exception using message='ATTEMPT_NOT_FOUND'; end if;
- return query select * from exam_private.submit_attempt(p_attempt_id);
+  if checking and a.mode<>'study' then raise exception 'ATTEMPT_UNAVAILABLE'; end if;
+  select correct_option into answer from exam_private.attempt_questions
+    where attempt_id=a.attempt_id and ordinal=pos;
+  if not found then raise exception 'QUESTION_NOT_FOUND'; end if;
+  if checking and choice is null then
+    select selected_option into choice from exam_private.responses where attempt_id=a.attempt_id and ordinal=pos;
+    if choice is null then raise exception 'ANSWER_REQUIRED'; end if;
+  end if;
+  select * into prior from exam_private.study_checks where attempt_id=a.attempt_id and ordinal=pos;
+  if found then
+    if not checking or prior.selected_option is distinct from choice then raise exception 'ANSWER_LOCKED'; end if;
+    if expected not in (prior.revision-1,a.revision) then raise exception 'REVISION_CONFLICT'; end if;
+    return jsonb_build_object('revision',prior.revision,'correct',prior.correct);
+  end if;
+  if expected is distinct from a.revision then raise exception 'REVISION_CONFLICT'; end if;
+  insert into exam_private.responses(attempt_id,ordinal,selected_option) values(a.attempt_id,pos,choice)
+    on conflict(attempt_id,ordinal) do update set selected_option=excluded.selected_option,saved_at=clock_timestamp();
+  insert into exam_private.response_revisions(attempt_id,ordinal,revision,selected_option)
+    values(a.attempt_id,pos,next_rev,choice);
+  update exam_private.attempts set revision=next_rev where attempt_id=a.attempt_id;
+  if checking then
+    insert into exam_private.study_checks(attempt_id,ordinal,revision,selected_option,correct)
+      values(a.attempt_id,pos,next_rev,choice,choice=answer);
+    return jsonb_build_object('revision',next_rev,'correct',choice=answer);
+  end if;
+  return jsonb_build_object('revision',next_rev);
 end $$;
 
-revoke all on all functions in schema exam_private from public,anon,authenticated;
-grant execute on function exam_private.start_study(uuid,integer,boolean),exam_private.view_question(uuid,uuid,integer,uuid),exam_private.save_response(uuid,uuid,integer,smallint,integer),exam_private.check_study(uuid,uuid,integer,smallint),exam_private.restore_attempt(uuid,uuid),exam_private.latest_result(uuid,text,text),exam_private.submit_owned(uuid,uuid) to service_role;
+create function public.t1_pilot(p_actor uuid, p_request jsonb) returns jsonb
+language plpgsql security definer set search_path=pg_catalog,exam_private,pg_temp as $$
+declare
+  op text := p_request->>'action';
+  starting boolean := op in ('start_exam','start_study');
+  topic constant text := 'tema-1-general';
+  modality text := case when starting then substr(op,7) else p_request->>'mode' end;
+  sz int;
+  avail jsonb;
+  id uuid;
+  pos int;
+  key_id uuid;
+  digest bytea;
+  receipt exam_private.receipts;
+  a exam_private.attempts;
+  q exam_private.attempt_questions;
+  reply jsonb;
+  unavailable constant jsonb := '{"processed":true,"detailAvailable":false}';
+begin
+  -- A single row serializes all modes, seen history, retries and revocation per learner.
+  perform 1 from exam_private.pilot_access where user_id=p_actor and active for update;
+  if not found then raise exception 'PILOT_ACCESS_REQUIRED'; end if;
+  if op is null or op not in ('availability','start_exam','start_study','view','save','check','restore','submit','latest') then
+    raise exception 'UNKNOWN_ACTION';
+  end if;
+  if starting or op in ('availability','latest') then
+    if modality is null or modality not in ('exam','study') then raise exception 'INVALID_INPUT'; end if;
+    if op='latest' then
+      select r.attempt_id into id from exam_private.retained r
+        join exam_private.attempts owned using(user_id,topic_key,mode,attempt_id)
+        where r.user_id=p_actor and r.topic_key=topic and r.mode=modality and owned.status='submitted';
+      return exam_private.summary(id);
+    end if;
+    if jsonb_typeof(p_request->'size') is distinct from 'number' or (p_request->>'size')::int not in (10,20,30,50)
+      then raise exception 'INVALID_SIZE'; end if;
+    sz := (p_request->>'size')::int;
+    if op='availability' then return exam_private.availability(p_actor,modality,sz); end if;
+    if jsonb_typeof(p_request->'allowSeen') is distinct from 'boolean' or
+       jsonb_typeof(p_request->'availabilityRevision') is distinct from 'string' then raise exception 'INVALID_INPUT'; end if;
+    digest := sha256(convert_to(jsonb_build_array('v1',op,sz,p_request->'allowSeen',p_request->'availabilityRevision')::text,'UTF8'));
+  else
+    id := (p_request->>'attemptId')::uuid;
+  end if;
+  if op in ('save','check','view') then
+    if jsonb_typeof(p_request->'ordinal') is distinct from 'number' then raise exception 'INVALID_INPUT'; end if;
+    pos := (p_request->>'ordinal')::int;
+  end if;
+  if op in ('save','check') then
+    if jsonb_typeof(p_request->'revision') is distinct from 'number' or (p_request->>'revision')::int<0
+       or not (p_request ? 'selectedOption') or jsonb_typeof(p_request->'selectedOption') not in ('number','null')
+       or (p_request->>'selectedOption')::int not between 0 and 3 then raise exception 'INVALID_INPUT'; end if;
+    digest := sha256(convert_to(jsonb_build_array('v1',op,id,pos,p_request->'revision',p_request->'selectedOption')::text,'UTF8'));
+  end if;
+  if starting or op='save' then
+    key_id := (p_request->>'idempotencyKey')::uuid;
+    if key_id is null then raise exception 'INVALID_INPUT'; end if;
+    select * into receipt from exam_private.receipts
+      where user_id=p_actor and operation=op and request_key=key_id;
+    if found then
+      if receipt.fingerprint<>digest then raise exception 'IDEMPOTENCY_CONFLICT'; end if;
+      id := receipt.attempt_id;
+    end if;
+  end if;
+  if starting and id is null then
+    avail := exam_private.availability(p_actor,modality,sz);
+    if avail->>'availabilityRevision' is distinct from p_request->>'availabilityRevision' then
+      raise exception 'AVAILABILITY_CHANGED';
+    end if;
+    select s.attempt_id into id from exam_private.start_untimed_exam(p_actor,topic,sz,(p_request->>'allowSeen')::boolean) s limit 1;
+    update exam_private.attempts set mode=modality,availability_revision=avail->>'availabilityRevision'
+      where attempt_id=id;
+    insert into exam_private.receipts values(p_actor,op,key_id,digest,id,0);
+  end if;
+  select * into a from exam_private.attempts where attempt_id=id and user_id=p_actor for update;
+  if not found then raise exception 'ATTEMPT_NOT_FOUND'; end if;
+  if a.status='submitted' and not exists(select 1 from exam_private.retained where user_id=p_actor
+      and topic_key=topic and mode=a.mode and attempt_id=id) then return unavailable; end if;
+  if starting or op='restore' then return exam_private.project_attempt(a,starting); end if;
+  if op='save' and receipt.attempt_id is not null then return jsonb_build_object('revision',receipt.revision); end if;
+  if op='submit' then
+    if a.status='in_progress' then
+      perform exam_private.submit_attempt(id);
+      insert into exam_private.retained as current_result
+        select p_actor,topic,a.mode,r.completed_at,id from exam_private.results r where r.attempt_id=id
+        on conflict(user_id,topic_key,mode) do update set closed_at=excluded.closed_at,attempt_id=excluded.attempt_id
+        where (excluded.closed_at,excluded.attempt_id)>(current_result.closed_at,current_result.attempt_id);
+      if not found then return unavailable; end if;
+    end if;
+    return exam_private.summary(id);
+  end if;
+  if a.status<>'in_progress' then raise exception 'ATTEMPT_UNAVAILABLE'; end if;
+  if op='view' then
+    if a.presentation_id is distinct from (p_request->>'presentationId')::uuid then raise exception 'PRESENTATION_MISMATCH'; end if;
+    update exam_private.attempt_questions set viewed_at=coalesce(viewed_at,clock_timestamp())
+      where attempt_id=id and ordinal=pos returning * into q;
+    if not found then raise exception 'QUESTION_NOT_FOUND'; end if;
+    insert into exam_private.seen_questions(user_id,question_id) values(p_actor,q.question_id) on conflict do nothing;
+    return (exam_private.project_attempt(a,false)->'questions')->(pos-1);
+  end if;
+  reply := exam_private.write_answer(a,p_request);
+  if op='save' then
+    insert into exam_private.receipts values(p_actor,op,key_id,digest,id,(reply->>'revision')::int);
+  end if;
+  return reply;
+end $$;
+
+revoke all on all tables in schema exam_private from public,anon,authenticated,service_role;
+revoke all on all functions in schema exam_private from public,anon,authenticated,service_role;
+revoke all on function public.t1_pilot(uuid,jsonb) from public,anon,authenticated,service_role;
+create role t1_executor nologin noinherit nobypassrls;
+grant usage on schema exam_private to t1_executor;
+grant select on exam_private.questions,exam_private.bank,exam_private.pilot_access to t1_executor;
+-- PostgreSQL requires UPDATE on at least one column for row locks.
+grant update(singleton) on exam_private.bank to t1_executor;
+grant update(lock_guard) on exam_private.pilot_access to t1_executor;
+grant select,insert on exam_private.attempts,exam_private.attempt_questions,exam_private.responses,
+  exam_private.results,exam_private.seen_questions,exam_private.response_revisions,exam_private.receipts,
+  exam_private.study_checks,exam_private.retained to t1_executor;
+grant update(viewed_at) on exam_private.attempt_questions to t1_executor;
+grant update(mode,availability_revision,revision,status,submitted_at) on exam_private.attempts to t1_executor;
+grant update(selected_option,saved_at) on exam_private.responses to t1_executor;
+grant update(closed_at,attempt_id) on exam_private.retained to t1_executor;
+grant execute on function exam_private.start_untimed_exam(uuid,text,integer,boolean),
+  exam_private.submit_attempt(uuid),exam_private.availability(uuid,text,integer),
+  exam_private.project_attempt(exam_private.attempts,boolean),exam_private.summary(uuid),
+  exam_private.write_answer(exam_private.attempts,jsonb) to t1_executor;
+grant create on schema public to t1_executor;
+alter function public.t1_pilot(uuid,jsonb) owner to t1_executor;
+revoke create on schema public from t1_executor;
+grant execute on function public.t1_pilot(uuid,jsonb) to service_role;
