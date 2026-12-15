@@ -65,11 +65,11 @@ update exam_private.questions set approved=true where question_id in (
 );
 
 -- Score tests use a controlled fixture selection, not the random picker.
-insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status)
+insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status,allow_seen)
 values ('20000000-0000-0000-0000-000000000001','10000000-0000-0000-0000-000000000001',
-        'tema-1-general','exam',20,'in_progress');
+        'tema-1-general','exam',20,'in_progress',true);
 insert into exam_private.attempt_questions(attempt_id, ordinal, question_id)
-select '20000000-0000-0000-0000-000000000001', n, 'q-' || (n-1)
+select '20000000-0000-0000-0000-000000000001', n, 'q-' || n
 from generate_series(1,20) n;
 insert into exam_private.responses(attempt_id,ordinal,selected_option)
 select '20000000-0000-0000-0000-000000000001', aq.ordinal,
@@ -88,20 +88,20 @@ select is((exam_private.submit_attempt('20000000-0000-0000-0000-000000000001')).
 select is((exam_private.submit_attempt('20000000-0000-0000-0000-000000000001')).score,7.00::numeric,
   'matches canonical 15/3/2 exam score without per-item rounding');
 
-insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status)
+insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status,allow_seen)
 values ('30000000-0000-0000-0000-000000000001','10000000-0000-0000-0000-000000000001',
-        'tema-1-general','exam',10,'in_progress');
+        'tema-1-general','exam',10,'in_progress',true);
 insert into exam_private.attempt_questions(attempt_id, ordinal, question_id)
-select '30000000-0000-0000-0000-000000000001', n, 'q-' || (n-1)
+select '30000000-0000-0000-0000-000000000001', n, 'q-' || n
 from generate_series(1,10) n;
 select is((exam_private.submit_attempt('30000000-0000-0000-0000-000000000001')).score,0.00::numeric,
   'score floor is zero');
 
-insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status)
+insert into exam_private.attempts(attempt_id,user_id,topic_key,mode,question_count,status,allow_seen)
 values ('40000000-0000-0000-0000-000000000001','10000000-0000-0000-0000-000000000001',
-        'tema-1-general','study',10,'in_progress');
+        'tema-1-general','study',10,'in_progress',true);
 insert into exam_private.attempt_questions(attempt_id, ordinal, question_id)
-select '40000000-0000-0000-0000-000000000001', n, 'q-' || (n-1)
+select '40000000-0000-0000-0000-000000000001', n, 'q-' || n
 from generate_series(1,10) n;
 select ok((exam_private.submit_attempt('40000000-0000-0000-0000-000000000001')).score is null,
   'study summary omits exam score');
