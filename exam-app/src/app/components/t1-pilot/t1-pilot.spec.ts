@@ -81,6 +81,7 @@ type PilotMock = {
   restore: ReturnType<typeof vi.fn>;
   submit: ReturnType<typeof vi.fn>;
   latest: ReturnType<typeof vi.fn>;
+  guide: ReturnType<typeof vi.fn>;
 };
 
 describe('T1PilotComponent', () => {
@@ -91,6 +92,7 @@ describe('T1PilotComponent', () => {
 
   beforeEach(() => {
     sessionStorage.clear();
+    localStorage.clear();
     pilot = {
       availability: vi.fn().mockResolvedValue(availability()),
       start: vi.fn().mockImplementation(async (mode: T1PilotMode) => attempt(mode)),
@@ -102,12 +104,17 @@ describe('T1PilotComponent', () => {
       latest: vi.fn().mockImplementation(async (mode: T1PilotMode) =>
         mode === 'exam' ? summary() : null,
       ),
+      guide: vi.fn().mockResolvedValue({
+        url: 'https://example.invalid/guia.pdf',
+        expiresAt: '2026-12-15T11:00:00.000Z',
+      }),
     };
   });
 
   afterEach(() => {
     vi.restoreAllMocks();
     sessionStorage.clear();
+    localStorage.clear();
     TestBed.resetTestingModule();
   });
 
@@ -316,6 +323,124 @@ describe('T1PilotComponent', () => {
     expect(component.currentAnswerLocked()).toBe(true);
     expect(button('check-button')?.disabled).toBe(true);
     expect(button('save-button')?.disabled).toBe(true);
+  });
+
+  it('oculta explicacions i referències en estudi fins a la primera comprovació i després les mostra amb la guia', async () => {
+    pilot.view
+      .mockResolvedValueOnce(viewFor(1))
+      .mockResolvedValueOnce(
+        viewFor(1, {
+          selectedOption: 2,
+          firstCheck: { correct: true, selectedOption: 2, revision: 2 },
+          correctOption: 2,
+          explanation: 'Explicació sintètica',
+          reference: 'Tema 1, pàgina 4',
+        }),
+      );
+    await createComponent();
+    component.selectMode('study');
+    await stabilize();
+    button('start-button')?.click();
+    await stabilize();
+
+    component.selectOption(2);
+    fixture.detectChanges();
+    expect(element.querySelector('[data-testid="check-explanation"]')).toBeNull();
+    expect(element.querySelector('[data-testid="check-reference"]')).toBeNull();
+    expect(element.querySelector('[data-testid="study-guide-link"]')).toBeNull();
+    expect(pilot.guide).not.toHaveBeenCalled();
+
+    button('check-button')?.click();
+    await stabilize();
+
+    expect(element.querySelector('[data-testid="check-explanation"]')?.textContent).toContain(
+      'Explicació sintètica',
+    );
+    expect(element.querySelector('[data-testid="check-reference"]')?.textContent).toContain(
+      'Referència: Tema 1, pàgina 4',
+    );
+    expect(pilot.guide).toHaveBeenCalledWith('attempt-1');
+    expect(
+      element.querySelector<HTMLAnchorElement>('[data-testid="study-guide-link"]')?.getAttribute('href'),
+    ).toBe('https://example.invalid/guia.pdf');
+    expect(localStorage.length).toBe(0);
+    expect(sessionStorage.getItem('t1-pilot-active-attempt')).toBe('attempt-1');
+  });
+
+  it('no expone solución, referència ni guia durant un examen actiu', async () => {
+    pilot.view.mockImplementation(async (_attemptId: string, ordinal: number) =>
+      viewFor(ordinal, { correctOption: null, explanation: null, reference: null }),
+    );
+    await startExamWithoutConsent();
+
+    expect(element.querySelector('[data-testid="exam-reveal-notice"]')?.textContent).toContain(
+      'quan tanquis l’examen',
+    );
+    expect(element.querySelector('[data-testid="check-explanation"]')).toBeNull();
+    expect(element.querySelector('[data-testid="check-reference"]')).toBeNull();
+    expect(element.querySelector('[data-testid="study-guide-link"]')).toBeNull();
+    expect(element.querySelector('[data-testid="study-guide-button"]')).toBeNull();
+    expect(pilot.guide).not.toHaveBeenCalled();
+  });
+
+  it('muestra la revisión del intento cerrado con respuesta correcta, explicación, referencia y guía', async () => {
+    pilot.restore.mockResolvedValueOnce(
+      attempt('study', {
+        status: 'submitted',
+        questions: attempt('study').questions.map((question, index) =>
+          index === 0
+            ? {
+                ...question,
+                selectedOption: 2,
+                firstCheck: { correct: true, selectedOption: 2, revision: 2 },
+                correctOption: 2,
+                explanation: 'Explicació de tancament',
+                reference: 'Tema 1, pàgina 8',
+              }
+            : question,
+        ),
+      }),
+    );
+    await createComponent();
+    component.selectMode('study');
+    await stabilize();
+    button('start-button')?.click();
+    await stabilize();
+    pilot.submit.mockResolvedValueOnce(summary({ score: null, checked: 1 }));
+    button('submit-button')?.click();
+    await stabilize();
+
+    expect(element.querySelector('[data-testid="summary-card"]')).not.toBeNull();
+    const review = element.querySelector('[data-testid="summary-review"]');
+    expect(review?.textContent).toContain('Resposta correcta: Opció C');
+    expect(review?.textContent).toContain('Explicació de tancament');
+    expect(review?.textContent).toContain('Referència: Tema 1, pàgina 8');
+    expect(
+      element
+        .querySelector<HTMLAnchorElement>('[data-testid="summary-guide-link"]')
+        ?.getAttribute('href'),
+    ).toBe('https://example.invalid/guia.pdf');
+    expect(pilot.restore).toHaveBeenCalledWith('attempt-1');
+    expect(pilot.guide).toHaveBeenCalledWith('attempt-1');
+    expect(localStorage.length).toBe(0);
+    expect(sessionStorage.getItem('t1-pilot-active-attempt')).toBeNull();
+  });
+
+  it('mantiene el resumen aunque falle la revisión o la guía', async () => {
+    await startExamWithoutConsent();
+    pilot.restore.mockRejectedValueOnce(
+      new T1PilotServiceError('Revisión no disponible', 'INTERNAL_ERROR', 500),
+    );
+    pilot.guide.mockRejectedValueOnce(
+      new T1PilotServiceError('Guía no disponible', 'GUIDE_UNAVAILABLE', 409),
+    );
+    button('submit-button')?.click();
+    await stabilize();
+
+    expect(element.querySelector('[data-testid="summary-card"]')).not.toBeNull();
+    expect(element.querySelector('[data-testid="summary-correct"]')?.textContent?.trim()).toBe('7');
+    expect(element.querySelector('[data-testid="summary-review"]')).toBeNull();
+    expect(element.querySelector('[data-testid="summary-review-error"]')).not.toBeNull();
   });
 
   it('limpia el intento activo si view devuelve un intento no disponible', async () => {

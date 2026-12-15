@@ -25,6 +25,9 @@ export interface T1QuestionProjection {
   ordinal: number;
   prompt: string;
   options: string[];
+  correctOption?: number | null;
+  explanation?: string | null;
+  reference?: string | null;
 }
 
 export interface T1QuestionView extends T1QuestionProjection {
@@ -76,6 +79,11 @@ export interface T1Summary {
   score: number | null;
 }
 
+export interface T1Guide {
+  url: string;
+  expiresAt: string;
+}
+
 export type T1PilotErrorCode =
   | 'PILOT_ACCESS_REQUIRED'
   | 'ATTEMPT_NOT_FOUND'
@@ -88,6 +96,7 @@ export type T1PilotErrorCode =
   | 'PRESENTATION_MISMATCH'
   | 'REVISION_CONFLICT'
   | 'ATTEMPT_UNAVAILABLE'
+  | 'GUIDE_UNAVAILABLE'
   | 'CONSENT_REQUIRED'
   | 'INSUFFICIENT_QUESTIONS'
   | 'AVAILABILITY_CHANGED'

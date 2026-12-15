@@ -40,7 +40,7 @@ do $$
 declare
   u uuid:=gen_random_uuid(); other uuid:=gen_random_uuid();
   initial jsonb; start_req jsonb; target jsonb; view_req jsonb; save_req jsonb; check_req jsonb;
-  restore_req jsonb; submit_req jsonb; latest_req jsonb:='{"action":"latest","mode":"study"}';
+  restore_req jsonb; submit_req jsonb; guide_req jsonb; latest_req jsonb:='{"action":"latest","mode":"study"}';
   result jsonb; first_result jsonb; req jsonb; second jsonb; exam jsonb; unrelated jsonb;
   id uuid; winner uuid; loser uuid; role_name text; modality text; sz int;
   legacy_count int := (select count(*) from public.exam_attempts);
@@ -60,8 +60,8 @@ begin
   insert into auth.users(id,email) values(u,'a@example.invalid'),(other,'b@example.invalid');
   insert into exam_private.pilot_access values(u,true),(other,true);
   update exam_private.bank set guide_version='guide-v1';
-  insert into exam_private.questions(question_id,topic_key,prompt,options,correct_option,approved)
-    select 'synthetic-'||i,'tema-1-general','v1','["a","b","c","d"]',0,true from generate_series(1,50) i;
+  insert into exam_private.questions(question_id,topic_key,prompt,options,correct_option,approved,reference,explanation)
+    select 'synthetic-'||i,'tema-1-general','v1','["a","b","c","d"]',0,true,'ref-'||i,'exp-'||i from generate_series(1,50) i;
   declare
     bad jsonb; failed_constraint text;
     generation uuid := (select version from exam_private.bank);
@@ -100,21 +100,29 @@ begin
   assert initial->'deadline'='null' and initial->>'revision'='0';
   assert jsonb_array_length(initial->'questions')=10;
   assert not exists(select from jsonb_array_elements(initial->'questions') item
-    where item-array['ordinal','prompt','options']<>'{}');
+    where item-array['ordinal','prompt','options','correctOption','explanation','reference']<>'{}');
+  assert not exists(select from jsonb_array_elements(initial->'questions') item
+    where item->'correctOption'<>'null' or item->'explanation'<>'null' or item->'reference'<>'null');
   assert public.t1_pilot(u,start_req)=initial;
   assert (select count(*) from exam_private.attempts where user_id=u)=1;
   assert public.t1_pilot(u,latest_req) is null;
   perform pg_temp.expect_error(u,start_req||'{"size":20}','IDEMPOTENCY_CONFLICT');
   id:=(initial->>'attemptId')::uuid;
+  assert (select bool_and(aq.reference='ref-'||substr(aq.question_id,11)
+      and aq.explanation='exp-'||substr(aq.question_id,11))
+    from exam_private.attempt_questions aq where attempt_id=id);
   target:=jsonb_build_object('attemptId',id);
+  guide_req:=target||'{"action":"guide"}';
   view_req:=target||jsonb_build_object('action','view','ordinal',1,'presentationId',initial->'presentationId');
   restore_req:=target||'{"action":"restore"}';
   submit_req:=target||'{"action":"submit"}';
   check_req:=target||'{"action":"check","ordinal":1,"selectedOption":0,"revision":0}';
   save_req:=target||jsonb_build_object('action','save','ordinal',2,'selectedOption',1,'revision',1,'idempotencyKey',gen_random_uuid());
-  foreach req in array array[view_req,restore_req,check_req,save_req,submit_req] loop
+  foreach req in array array[view_req,restore_req,check_req,save_req,submit_req,guide_req] loop
     perform pg_temp.expect_error(other,req||jsonb_build_object('userId',u),'ATTEMPT_NOT_FOUND');
   end loop;
+  assert public.t1_pilot(u,guide_req)=jsonb_build_object('path','guides/guia-estudi-agentrural.pdf',
+    'guideVersion','guide-v1');
   perform pg_temp.expect_error(u,view_req-'presentationId','PRESENTATION_MISMATCH');
   perform pg_temp.expect_error(u,view_req||'{"presentationId":null}','PRESENTATION_MISMATCH');
   perform pg_temp.expect_error(u,view_req||jsonb_build_object('presentationId',gen_random_uuid()),'PRESENTATION_MISMATCH');
@@ -131,21 +139,24 @@ begin
   assert (select count(*) from exam_private.attempts where user_id=u)=1;
   assert (public.t1_pilot(other,'{"action":"availability","mode":"exam","size":50}')->>'unseen')='50';
   exam:=public.t1_pilot(u,pg_temp.start_request(u,'exam',50,true));
+  perform pg_temp.expect_error(u,jsonb_build_object('action','guide','attemptId',exam->>'attemptId'),'GUIDE_UNAVAILABLE');
   assert (select ordinal from exam_private.attempt_questions join exam_private.seen_questions using(question_id)
     where user_id=u and attempt_id=(exam->>'attemptId')::uuid)=50;
   -- View the already seen question so the shared history remains unchanged.
   result:=public.t1_pilot(u,jsonb_build_object('action','view','attemptId',exam->'attemptId',
     'presentationId',exam->'presentationId','ordinal',50));
-  assert result='{"ordinal":50,"prompt":"v1","options":["a","b","c","d"],"selectedOption":null,"firstCheck":null}';
+  assert result='{"ordinal":50,"prompt":"v1","options":["a","b","c","d"],"selectedOption":null,"firstCheck":null,"correctOption":null,"explanation":null,"reference":null}';
   result:=public.t1_pilot(u,jsonb_build_object('action','restore','attemptId',exam->'attemptId'));
   assert jsonb_array_length(exam->'questions')=50 and jsonb_array_length(result->'questions')=50;
   for i in 1..50 loop
-    assert exam->'questions'->(i-1)=jsonb_build_object('ordinal',i,'prompt','v1','options','["a","b","c","d"]'::jsonb);
+    assert exam->'questions'->(i-1)=jsonb_build_object('ordinal',i,'prompt','v1','options','["a","b","c","d"]'::jsonb,
+      'correctOption',null::int,'explanation',null::text,'reference',null::text);
     assert result->'questions'->(i-1)=(exam->'questions'->(i-1))||'{"selectedOption":null,"firstCheck":null}'::jsonb;
   end loop;
   req:=pg_temp.start_request(u,'study',10,false);
   update exam_private.bank set guide_version='guide-v2';
-  update exam_private.questions set prompt='v2',options='["d","c","b","a"]',correct_option=3,approved=false;
+  update exam_private.questions set prompt='v2',options='["d","c","b","a"]',correct_option=3,approved=false,
+    reference='ref-v2',explanation='exp-v2';
   perform pg_temp.expect_error(u,req,'AVAILABILITY_CHANGED');
   perform pg_temp.expect_error(u,pg_temp.start_request(u,'study',10,true),'INSUFFICIENT_QUESTIONS');
   assert public.t1_pilot(u,start_req)=initial;
@@ -153,6 +164,9 @@ begin
   assert public.t1_pilot(u,restore_req)#>'{questions,0,options}'='["a","b","c","d"]';
   assert (select bool_and(guide_version='guide-v1' and bank_version<>(select version from exam_private.bank))
     from exam_private.attempt_questions where attempt_id=id);
+  assert (select bool_and(aq.reference='ref-'||substr(aq.question_id,11)
+      and aq.explanation='exp-'||substr(aq.question_id,11))
+    from exam_private.attempt_questions aq where attempt_id=id);
   perform pg_temp.expect_error(u,check_req||'{"selectedOption":null}','ANSWER_REQUIRED');
   perform pg_temp.expect_error(u,check_req||'{"selectedOption":4}','INVALID_INPUT');
   perform pg_temp.expect_error(u,save_req-'selectedOption','INVALID_INPUT');
@@ -161,6 +175,15 @@ begin
   perform pg_temp.expect_error(u,check_req||'{"ordinal":11}','QUESTION_NOT_FOUND');
   assert public.t1_pilot(u,check_req)='{"correct":true,"revision":1}';
   assert public.t1_pilot(u,check_req)='{"correct":true,"revision":1}';
+  assert public.t1_pilot(u,restore_req)#>>'{questions,0,reference}' =
+    (select 'ref-'||substr(question_id,11) from exam_private.attempt_questions where attempt_id=id and ordinal=1);
+  assert public.t1_pilot(u,restore_req)#>>'{questions,0,explanation}' =
+    (select 'exp-'||substr(question_id,11) from exam_private.attempt_questions where attempt_id=id and ordinal=1);
+  assert public.t1_pilot(u,restore_req)#>>'{questions,0,correctOption}' =
+    (select correct_option::text from exam_private.attempt_questions where attempt_id=id and ordinal=1);
+  assert public.t1_pilot(u,restore_req)#>'{questions,1,correctOption}'='null'
+    and public.t1_pilot(u,restore_req)#>'{questions,1,explanation}'='null'
+    and public.t1_pilot(u,restore_req)#>'{questions,1,reference}'='null';
   perform pg_temp.expect_error(u,check_req||'{"selectedOption":3}','ANSWER_LOCKED');
   perform pg_temp.expect_error(u,save_req||'{"ordinal":1,"selectedOption":null}','ANSWER_LOCKED');
   assert (select selected_option from exam_private.responses where attempt_id=id and ordinal=1)=0;
@@ -177,12 +200,20 @@ begin
   perform pg_temp.expect_error(u,save_req||jsonb_build_object('idempotencyKey',gen_random_uuid()),'REVISION_CONFLICT');
   assert public.t1_pilot(u,restore_req)#>>'{questions,0,firstCheck,correct}'='true';
   assert public.t1_pilot(u,restore_req)#>>'{questions,1,selectedOption}'='1';
+  assert public.t1_pilot(u,restore_req)#>'{questions,1,correctOption}'='null'
+    and public.t1_pilot(u,restore_req)#>'{questions,1,explanation}'='null'
+    and public.t1_pilot(u,restore_req)#>'{questions,1,reference}'='null';
   assert public.t1_pilot(u,start_req)=initial;
   set local test.closed='2026-01-01 UTC';
   first_result:=public.t1_pilot(u,submit_req);
   assert first_result @> '{"correct":1,"incorrect":1,"blank":8,"checked":1,"gradedAtClose":1,"score":null}';
   assert public.t1_pilot(u,submit_req)=first_result;
   assert public.t1_pilot(u,restore_req)->>'status'='submitted';
+  assert public.t1_pilot(u,guide_req)=jsonb_build_object('path','guides/guia-estudi-agentrural.pdf',
+    'guideVersion','guide-v2');
+  assert public.t1_pilot(u,restore_req)#>>'{questions,1,reference}'<>'null'
+    and public.t1_pilot(u,restore_req)#>>'{questions,1,explanation}'<>'null'
+    and public.t1_pilot(u,restore_req)#>>'{questions,1,correctOption}'<>'null';
   assert public.t1_pilot(u,latest_req)=first_result;
   assert public.t1_pilot(u,save_req)='{"revision":2}';
   perform pg_temp.expect_error(u,check_req,'ATTEMPT_UNAVAILABLE');
@@ -191,6 +222,8 @@ begin
     'revision',0,'selectedOption',0));
   result:=public.t1_pilot(u,submit_req||jsonb_build_object('attemptId',exam->'attemptId'));
   assert result @> '{"correct":1,"score":0.20}';
+  assert public.t1_pilot(u,jsonb_build_object('action','guide','attemptId',exam->>'attemptId'))
+    =jsonb_build_object('path','guides/guia-estudi-agentrural.pdf','guideVersion','guide-v2');
   update exam_private.questions set approved=true;
   unrelated:=public.t1_pilot(other,pg_temp.start_request(other,'study',10,false));
   perform public.t1_pilot(other,submit_req||jsonb_build_object('attemptId',unrelated->'attemptId'));
@@ -210,6 +243,7 @@ begin
   loser:=least(id,(second->>'attemptId')::uuid);
   assert public.t1_pilot(u,latest_req)->>'attemptId'=winner::text;
   assert public.t1_pilot(u,restore_req||jsonb_build_object('attemptId',loser))='{"processed":true,"detailAvailable":false}';
+  assert public.t1_pilot(u,jsonb_build_object('action','guide','attemptId',loser))='{"processed":true,"detailAvailable":false}';
   set local test.closed='2025-01-01 UTC';
   second:=public.t1_pilot(u,pg_temp.start_request(u,'study',10,false));
   assert public.t1_pilot(u,submit_req||jsonb_build_object('attemptId',second->'attemptId'))='{"processed":true,"detailAvailable":false}';
@@ -221,7 +255,7 @@ begin
   assert public.t1_pilot(other,latest_req)->'attemptId'=unrelated->'attemptId';
   assert public.t1_pilot(u,latest_req||'{"mode":"exam"}')=result;
   update exam_private.pilot_access set active=false where user_id=u;
-  foreach req in array array[latest_req,restore_req,start_req,save_req,check_req,submit_req,view_req] loop
+  foreach req in array array[latest_req,restore_req,start_req,save_req,check_req,submit_req,view_req,guide_req] loop
     perform pg_temp.expect_error(u,req,'PILOT_ACCESS_REQUIRED');
   end loop;
   update exam_private.pilot_access set active=true where user_id=u;
