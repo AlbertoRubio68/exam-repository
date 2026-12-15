@@ -318,6 +318,63 @@ describe('T1PilotComponent', () => {
     expect(button('save-button')?.disabled).toBe(true);
   });
 
+  it('limpia el intento activo si view devuelve un intento no disponible', async () => {
+    await startExamWithoutConsent();
+    expect(sessionStorage.getItem('t1-pilot-active-attempt')).toBe('attempt-1');
+
+    pilot.view.mockRejectedValueOnce(
+      new T1PilotServiceError('Aquest intent ja no està disponible.', 'ATTEMPT_UNAVAILABLE', 409),
+    );
+    pilot.restore.mockResolvedValueOnce({ processed: true, detailAvailable: false });
+    button('question-nav-2')?.click();
+    await stabilize();
+
+    expect(pilot.restore).toHaveBeenCalledWith('attempt-1');
+    expect(component.attempt()).toBeNull();
+    expect(component.currentQuestion()).toBeNull();
+    expect(component.selection()).toBeNull();
+    expect(sessionStorage.getItem('t1-pilot-active-attempt')).toBeNull();
+    expect(element.textContent).toContain('ja no està disponible');
+    expect(element.textContent).not.toContain('no és vàlida');
+    expect(button('start-button')).not.toBeNull();
+  });
+
+  it('bloquea navegación y cierre con selección sin guardar y los reanuda tras guardar', async () => {
+    await startExamWithoutConsent();
+    component.selectOption(2);
+    fixture.detectChanges();
+
+    expect(component.hasUnsavedSelection()).toBe(true);
+    expect(element.querySelector('[data-testid="unsaved-selection"]')).not.toBeNull();
+
+    const viewCalls = pilot.view.mock.calls.length;
+    button('question-nav-2')?.click();
+    await stabilize();
+    expect(pilot.view).toHaveBeenCalledTimes(viewCalls);
+    expect(component.currentOrdinal()).toBe(1);
+    expect(element.textContent).toContain('selecció sense desar');
+
+    button('submit-button')?.click();
+    await stabilize();
+    expect(pilot.submit).not.toHaveBeenCalled();
+    expect(component.attempt()).not.toBeNull();
+    expect(component.summary()).toBeNull();
+
+    pilot.save.mockResolvedValueOnce({ revision: 1 });
+    button('save-button')?.click();
+    await stabilize();
+    expect(component.hasUnsavedSelection()).toBe(false);
+    expect(element.querySelector('[data-testid="unsaved-selection"]')).toBeNull();
+
+    button('question-nav-2')?.click();
+    await stabilize();
+    expect(pilot.view).toHaveBeenLastCalledWith('attempt-1', 2, 'presentation-1');
+
+    button('submit-button')?.click();
+    await stabilize();
+    expect(pilot.submit).toHaveBeenCalledWith('attempt-1');
+  });
+
   it('restaura el intento ante REVISION_CONFLICT y reutiliza la revisión vigente', async () => {
     const restored = attempt('exam', {
       revision: 4,

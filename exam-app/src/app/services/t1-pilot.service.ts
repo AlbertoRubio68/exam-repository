@@ -125,16 +125,19 @@ export class T1PilotService {
     presentationId: string,
   ): Promise<T1QuestionView> {
     const data = await this.invoke({ action: 'view', attemptId, ordinal, presentationId });
+    if (isUnavailable(data)) throw attemptUnavailable();
     return readQuestionView(data);
   }
 
   async save(request: T1SaveRequest): Promise<T1SaveResult> {
     const data = await this.invoke({ action: 'save', ...request });
+    if (isUnavailable(data)) throw attemptUnavailable();
     return readRevision(data, false);
   }
 
   async check(request: T1CheckRequest): Promise<T1CheckResult> {
     const data = await this.invoke({ action: 'check', ...request });
+    if (isUnavailable(data)) throw attemptUnavailable();
     const revision = readNumber(data, 'revision');
     const correct = readBoolean(data, 'correct');
     return { revision, correct };
@@ -262,6 +265,14 @@ export class T1PilotService {
 
 function invalidResponse(): never {
   throw new T1PilotServiceError('La resposta del pilot no és vàlida.', 'INVALID_RESPONSE');
+}
+
+function attemptUnavailable(): T1PilotServiceError {
+  return new T1PilotServiceError(
+    'Aquest intent ja no està disponible.',
+    'ATTEMPT_UNAVAILABLE',
+    409,
+  );
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {

@@ -209,6 +209,34 @@ describe('T1PilotService', () => {
     });
   });
 
+  it('mapea la proyección de intento no disponible de view, save y check a ATTEMPT_UNAVAILABLE', async () => {
+    const unavailable = {
+      data: { data: { processed: true, detailAvailable: false } },
+      error: null,
+    };
+
+    client.functions.invoke.mockResolvedValueOnce(unavailable);
+    await expect(
+      service.view('attempt-1', 1, 'presentation-1'),
+    ).rejects.toMatchObject({ code: 'ATTEMPT_UNAVAILABLE' });
+
+    client.functions.invoke.mockResolvedValueOnce(unavailable);
+    await expect(
+      service.save({
+        attemptId: 'attempt-1',
+        ordinal: 1,
+        selectedOption: 0,
+        revision: 0,
+        idempotencyKey: '55555555-5555-4555-8555-555555555555',
+      }),
+    ).rejects.toMatchObject({ code: 'ATTEMPT_UNAVAILABLE' });
+
+    client.functions.invoke.mockResolvedValueOnce(unavailable);
+    await expect(
+      service.check({ attemptId: 'attempt-1', ordinal: 1, selectedOption: 0, revision: 0 }),
+    ).rejects.toMatchObject({ code: 'ATTEMPT_UNAVAILABLE' });
+  });
+
   it('restaura el estado y reconoce un intento ya no disponible', async () => {
     client.functions.invoke.mockResolvedValueOnce({
       data: {

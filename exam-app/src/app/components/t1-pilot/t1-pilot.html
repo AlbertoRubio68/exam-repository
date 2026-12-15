@@ -234,6 +234,19 @@
                   }
                 }
 
+                @if (hasUnsavedSelection()) {
+                  <p
+                    class="feedback feedback--notice"
+                    data-testid="unsaved-selection"
+                    role="status"
+                    aria-live="polite"
+                  >
+                    <mat-icon aria-hidden="true">edit_note</mat-icon>
+                    Selecció sense desar: prem «Guardar resposta» abans de canviar de pregunta o
+                    tancar l’intent.
+                  </p>
+                }
+
                 <div class="question-actions">
                   <button
                     mat-stroked-button

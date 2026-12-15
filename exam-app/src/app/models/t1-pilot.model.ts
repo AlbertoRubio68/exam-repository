@@ -48,7 +48,7 @@ export interface T1AttemptProjection {
   questions: T1AttemptQuestion[];
 }
 
-/** Respuesta de `restore`/`submit` cuando el intento ya no es consultable. */
+/** Respuesta cuando el intento ya no es consultable (`restore`, `submit`, `view`, `save`, `check`). */
 export interface T1UnavailableProjection {
   processed: true;
   detailAvailable: false;

@@ -110,6 +110,17 @@ export class T1PilotComponent {
 
   readonly currentAnswerLocked = computed(() => this.currentQuestion()?.firstCheck != null);
 
+  readonly hasUnsavedSelection = computed(() => {
+    const question = this.currentQuestion();
+    const selected = this.selection();
+    return (
+      question !== null &&
+      !this.currentAnswerLocked() &&
+      selected !== null &&
+      selected !== question.selectedOption
+    );
+  });
+
   readonly busy = computed(
     () =>
       this.availabilityLoading() ||
@@ -173,6 +184,13 @@ export class T1PilotComponent {
 
   goToQuestion(ordinal: number): void {
     if (!this.attempt() || this.busy()) return;
+    if (this.hasUnsavedSelection()) {
+      this.errorMessage.set(null);
+      this.noticeMessage.set(
+        'Hi ha una selecció sense desar. Prem «Guardar resposta» abans de canviar de pregunta.',
+      );
+      return;
+    }
     void this.openQuestion(ordinal);
   }
 
@@ -180,6 +198,7 @@ export class T1PilotComponent {
     if (this.currentAnswerLocked() || this.busy()) return;
     if (typeof value !== 'number' || !Number.isInteger(value) || value < 0 || value > 3) return;
     this.selection.set(value);
+    this.noticeMessage.set(null);
   }
 
   async saveAnswer(): Promise<void> {
@@ -259,6 +278,13 @@ export class T1PilotComponent {
   async submitAttempt(): Promise<void> {
     const attempt = this.attempt();
     if (!attempt || this.busy()) return;
+    if (this.hasUnsavedSelection()) {
+      this.errorMessage.set(null);
+      this.noticeMessage.set(
+        'Hi ha una selecció sense desar. Prem «Guardar resposta» abans de tancar l’intent.',
+      );
+      return;
+    }
 
     this.submitting.set(true);
     this.errorMessage.set(null);
@@ -418,7 +444,7 @@ export class T1PilotComponent {
       this.selection.set(question.selectedOption);
       this.updateQuestion(question.ordinal, question);
     } catch (error) {
-      this.handleError(error);
+      await this.handleAttemptError(error);
     } finally {
       this.viewLoading.set(false);
     }
@@ -432,6 +458,7 @@ export class T1PilotComponent {
       if (this.isUnavailable(restored) || restored.status !== 'in_progress') {
         this.attempt.set(null);
         this.currentQuestion.set(null);
+        this.selection.set(null);
         this.clearStoredAttempt();
         this.noticeMessage.set('Aquest intent ja no està disponible.');
         await this.loadLatest();
