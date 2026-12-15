@@ -2,7 +2,7 @@ import {
   assertEquals,
   assertFalse,
 } from "https://deno.land/std@0.224.0/assert/mod.ts";
-import { publicContent, studyPath } from "./exam-content.ts";
+import { createSignedUrl, publicContent, studyPath } from "./exam-content.ts";
 
 Deno.test(
   "publicContent omite la clave de respuestas y las explicaciones",
@@ -51,5 +51,38 @@ Deno.test(
       studyPath({ questions: [] }, "pdf/exam-1.pdf"),
       "pdf/exam-1.pdf",
     );
+  },
+);
+
+Deno.test(
+  "createSignedUrl acepta la ruta compartida privada de la guía",
+  async () => {
+    const calls: unknown[] = [];
+    const admin = {
+      storage: {
+        from(bucket: string) {
+          calls.push({ bucket });
+          return {
+            createSignedUrl(path: string, expiresIn: number) {
+              calls.push({ path, expiresIn });
+              return Promise.resolve({
+                data: { signedUrl: `https://signed.example/${path}` },
+                error: null,
+              });
+            },
+          };
+        },
+      },
+    };
+    const url = await createSignedUrl(
+      admin as unknown as Parameters<typeof createSignedUrl>[0],
+      "guides/guia-estudi-agentrural.pdf",
+      3600,
+    );
+    assertEquals(url, "https://signed.example/guides/guia-estudi-agentrural.pdf");
+    assertEquals(calls, [
+      { bucket: "exam-content" },
+      { path: "guides/guia-estudi-agentrural.pdf", expiresIn: 3600 },
+    ]);
   },
 );
