@@ -12,7 +12,15 @@ create table exam_private.questions (
   question_id text primary key,
   topic_key text not null,
   prompt text not null,
-  options jsonb not null check (jsonb_typeof(options) = 'array' and jsonb_array_length(options) = 4),
+  options jsonb not null constraint questions_options_check check (
+    case when jsonb_typeof(options) = 'array' then
+      jsonb_array_length(options) = 4
+      and jsonb_typeof(options->0) = 'string'
+      and jsonb_typeof(options->1) = 'string'
+      and jsonb_typeof(options->2) = 'string'
+      and jsonb_typeof(options->3) = 'string'
+    else false end
+  ),
   correct_option smallint not null check (correct_option between 0 and 3),
   approved boolean not null default false
 );

@@ -14,6 +14,8 @@
 
 ## Transaction and privacy boundaries
 
+On insert or update, `exam_private.questions.options` must be a JSON array of exactly four strings in presentation order. Invalid JSON shapes or element types fail with SQLSTATE `23514` (`questions_options_check`) before selection; SQL NULL remains a NOT NULL violation (`23502`). The entire statement, including the bank generation change, rolls back. This structural check does not assess the wording of the strings.
+
 Only `service_role` among API roles may execute the RPC. `exam_private` is not an API schema. The RPC runs as `t1_executor` (no login or BYPASSRLS), with explicit grants; the constant guard columns permit row locking without permission to change eligibility. At PostgreSQL READ COMMITTED, a single `pilot_access` row locked for update serializes every operation for that learner, including latest, history across modes, revocation and retries. This is the pilot entitlement, not an official-exam purchase. Access and ownership failures return `PILOT_ACCESS_REQUIRED` / `ATTEMPT_NOT_FOUND`. One learner and operation per RPC transaction.
 
 A bank generation row locked for share during selection conflicts with the before-statement trigger on question edits. Availability binds that generation, guide reference, user, mode, size and counts (seen history is additive). Selection snapshots identity, generation, guide reference if configured, ordinal, prompt, option order and key. Scoring uses only that snapshot and the pinned `untimed-v1` policy. A generation is a local revision, not proof of publication, guide provenance or equivalence with Storage.

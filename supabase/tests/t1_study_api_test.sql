@@ -62,6 +62,29 @@ begin
   update exam_private.bank set guide_version='guide-v1';
   insert into exam_private.questions(question_id,topic_key,prompt,options,correct_option,approved)
     select 'synthetic-'||i,'tema-1-general','v1','["a","b","c","d"]',0,true from generate_series(1,50) i;
+  declare
+    bad jsonb; failed_constraint text;
+    generation uuid := (select version from exam_private.bank);
+  begin
+    for bad in select value from jsonb_array_elements('[
+      [{"text":"a","correct":true},null,"c","d"],
+      [{"correct":true},"b","c","d"], ["a",null,"c","d"],
+      ["a","b",["c"],"d"], ["a","b","c",false], [1,"b","c","d"],
+      ["a","b","c"], ["a","b","c","d","e"], {}, null, "abcd"
+    ]') loop
+      begin
+        insert into exam_private.questions(question_id,topic_key,prompt,options,correct_option,approved)
+          values ('valid-peer','tema-1-general','v1','["a","b","c","d"]',0,true),
+                 ('invalid','tema-1-general','v1',bad,0,true);
+        raise exception 'accepted invalid options: %',bad;
+      exception when check_violation then
+        get stacked diagnostics failed_constraint = constraint_name;
+        assert failed_constraint='questions_options_check';
+      end;
+      assert (select version from exam_private.bank)=generation;
+      assert not exists(select from exam_private.questions where question_id in ('valid-peer','invalid'));
+    end loop;
+  end;
   perform pg_temp.expect_error(gen_random_uuid(),latest_req,'PILOT_ACCESS_REQUIRED');
   perform pg_temp.expect_error(u,'{"action":"availability","size":40,"mode":"exam"}','INVALID_SIZE');
   perform pg_temp.expect_error(u,'{"action":"constructor"}','UNKNOWN_ACTION');
@@ -110,6 +133,16 @@ begin
   exam:=public.t1_pilot(u,pg_temp.start_request(u,'exam',50,true));
   assert (select ordinal from exam_private.attempt_questions join exam_private.seen_questions using(question_id)
     where user_id=u and attempt_id=(exam->>'attemptId')::uuid)=50;
+  -- View the already seen question so the shared history remains unchanged.
+  result:=public.t1_pilot(u,jsonb_build_object('action','view','attemptId',exam->'attemptId',
+    'presentationId',exam->'presentationId','ordinal',50));
+  assert result='{"ordinal":50,"prompt":"v1","options":["a","b","c","d"],"selectedOption":null,"firstCheck":null}';
+  result:=public.t1_pilot(u,jsonb_build_object('action','restore','attemptId',exam->'attemptId'));
+  assert jsonb_array_length(exam->'questions')=50 and jsonb_array_length(result->'questions')=50;
+  for i in 1..50 loop
+    assert exam->'questions'->(i-1)=jsonb_build_object('ordinal',i,'prompt','v1','options','["a","b","c","d"]'::jsonb);
+    assert result->'questions'->(i-1)=(exam->'questions'->(i-1))||'{"selectedOption":null,"firstCheck":null}'::jsonb;
+  end loop;
   req:=pg_temp.start_request(u,'study',10,false);
   update exam_private.bank set guide_version='guide-v2';
   update exam_private.questions set prompt='v2',options='["d","c","b","a"]',correct_option=3,approved=false;
