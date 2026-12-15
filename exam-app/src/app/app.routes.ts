@@ -126,6 +126,13 @@ export const routes: Routes = [
     loadComponent: loadAuthPage,
   },
   {
+    path: 't1-pilot',
+    title: 'Pilot privat T1-100 — Agents Rurals',
+    canActivate: [authGuard],
+    loadComponent: () =>
+      import('./components/t1-pilot/t1-pilot').then((module) => module.T1PilotComponent),
+  },
+  {
     path: 'exam/:examId',
     title: 'Examen — Agents Rurals',
     canActivate: [authGuard],

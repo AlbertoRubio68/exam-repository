@@ -153,7 +153,7 @@ select is(
 -- There is no anon grant on private exam versions.
 select throws_ok(
   $$select count(*) from public.exam_versions$$,
-  '42501',
+  '42501', null,
   'anon cannot read private exam versions'
 );
 
@@ -185,7 +185,7 @@ select is(
 );
 select throws_ok(
   $$select content_path from public.exam_versions$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot read private storage paths'
 );
 
@@ -240,36 +240,36 @@ select is(
 );
 select throws_ok(
   $$select is_correct from public.exam_attempt_answers$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot read answer correctness directly'
 );
 select throws_ok(
   $$select count(*) from public.stripe_customers$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot read Stripe customers'
 );
 select throws_ok(
   $$select count(*) from public.stripe_subscriptions$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot read Stripe subscriptions'
 );
 select throws_ok(
   $$select count(*) from public.stripe_webhook_events$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot read Stripe webhook events'
 );
 select throws_ok(
   $$insert into public.exam_attempts (user_id, exam_id, exam_version_id, status)
     values ('10000000-0000-0000-0000-000000000001', 'rls-public',
       '30000000-0000-0000-0000-000000000003', 'in_progress')$$,
-  '42501',
+  '42501', null,
   'authenticated clients cannot create server-owned attempts'
 );
 
 set local role anon;
 select throws_ok(
   $$select count(*) from public.profiles$$,
-  '42501',
+  '42501', null,
   'anon cannot read profiles'
 );
 
