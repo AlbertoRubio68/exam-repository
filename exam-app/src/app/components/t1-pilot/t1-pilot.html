@@ -231,7 +231,43 @@
                       <mat-icon aria-hidden="true">{{ check.correct ? 'check_circle' : 'cancel' }}</mat-icon>
                       {{ check.correct ? 'Correcció del servidor: correcta.' : 'Correcció del servidor: incorrecta.' }}
                     </p>
+                    <div class="solution-block" data-testid="study-solution">
+                      @if (question.explanation) {
+                        <p data-testid="check-explanation">{{ question.explanation }}</p>
+                      }
+                      @if (question.reference) {
+                        <p data-testid="check-reference">Referència: {{ question.reference }}</p>
+                      }
+                      @if (guideUrl(); as url) {
+                        <a
+                          mat-stroked-button
+                          [href]="url"
+                          target="_blank"
+                          rel="noopener"
+                          data-testid="study-guide-link"
+                        >
+                          <mat-icon aria-hidden="true">menu_book</mat-icon>
+                          Obrir la guia d'estudi
+                        </a>
+                      } @else {
+                        <button
+                          mat-stroked-button
+                          type="button"
+                          [disabled]="guideLoading()"
+                          (click)="requestGuide(active.attemptId)"
+                          data-testid="study-guide-button"
+                        >
+                          <mat-icon aria-hidden="true">menu_book</mat-icon>
+                          {{ guideLoading() ? 'Preparant la guia…' : "Obrir la guia d'estudi" }}
+                        </button>
+                      }
+                    </div>
                   }
+                } @else {
+                  <p class="hint" data-testid="exam-reveal-notice">
+                    La resposta correcta, l’explicació, la referència i la guia d’estudi es
+                    mostraran quan tanquis l’examen.
+                  </p>
                 }
 
                 @if (hasUnsavedSelection()) {
@@ -338,6 +374,64 @@
               del resultat són del servidor; no es mostra cap solució ni referència durant
               l’intent.
             </p>
+            <div class="guide-actions">
+              @if (guideUrl(); as url) {
+                <a
+                  mat-stroked-button
+                  [href]="url"
+                  target="_blank"
+                  rel="noopener"
+                  data-testid="summary-guide-link"
+                >
+                  <mat-icon aria-hidden="true">menu_book</mat-icon>
+                  Obrir la guia d'estudi
+                </a>
+              } @else {
+                <button
+                  mat-stroked-button
+                  type="button"
+                  [disabled]="guideLoading()"
+                  (click)="requestGuide(result.attemptId)"
+                  data-testid="summary-guide-button"
+                >
+                  <mat-icon aria-hidden="true">menu_book</mat-icon>
+                  {{ guideLoading() ? 'Preparant la guia…' : "Obrir la guia d'estudi" }}
+                </button>
+              }
+            </div>
+            @if (summaryReviewLoading()) {
+              <p class="view-loading" data-testid="summary-review-loading">
+                <mat-spinner diameter="20"></mat-spinner>
+                Carregant la revisió de les preguntes…
+              </p>
+            }
+            @if (summaryReview(); as review) {
+              <section class="review-section" data-testid="summary-review" aria-label="Revisió de preguntes">
+                <h3>Revisió de preguntes</h3>
+                @for (question of review.questions; track question.ordinal) {
+                  <article
+                    class="review-item"
+                    [attr.data-testid]="'summary-review-question-' + question.ordinal"
+                  >
+                    <p class="review-prompt">
+                      <strong>{{ question.ordinal }}.</strong> {{ question.prompt }}
+                    </p>
+                    @if (correctOptionText(question); as correctText) {
+                      <p data-testid="summary-correct-option">Resposta correcta: {{ correctText }}</p>
+                    }
+                    @if (question.explanation) {
+                      <p data-testid="summary-explanation">{{ question.explanation }}</p>
+                    }
+                    @if (question.reference) {
+                      <p data-testid="summary-reference">Referència: {{ question.reference }}</p>
+                    }
+                  </article>
+                }
+              </section>
+            }
+            @if (summaryReviewError(); as reviewError) {
+              <p class="hint" data-testid="summary-review-error">{{ reviewError }}</p>
+            }
           </mat-card-content>
           <mat-card-actions>
             <button

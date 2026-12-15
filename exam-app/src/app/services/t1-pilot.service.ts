@@ -8,6 +8,7 @@ import type {
   T1Availability,
   T1CheckResult,
   T1FirstCheck,
+  T1Guide,
   T1PilotErrorCode,
   T1PilotMode,
   T1PilotSize,
@@ -31,6 +32,7 @@ const ERROR_CODES = new Set<T1PilotErrorCode>([
   'PRESENTATION_MISMATCH',
   'REVISION_CONFLICT',
   'ATTEMPT_UNAVAILABLE',
+  'GUIDE_UNAVAILABLE',
   'CONSENT_REQUIRED',
   'INSUFFICIENT_QUESTIONS',
   'AVAILABILITY_CHANGED',
@@ -159,6 +161,16 @@ export class T1PilotService {
     const data = await this.invoke({ action: 'latest', mode });
     if (data === null) return null;
     return readSummary(data);
+  }
+
+  async guide(attemptId: string): Promise<T1Guide> {
+    const data = await this.invoke({ action: 'guide', attemptId });
+    if (isUnavailable(data)) throw attemptUnavailable();
+    if (!isRecord(data)) invalidResponse();
+    return {
+      url: readString(data, 'url'),
+      expiresAt: readString(data, 'expiresAt'),
+    };
   }
 
   private async invoke(body: Record<string, unknown>): Promise<unknown> {
@@ -332,6 +344,31 @@ function readFirstCheck(data: unknown): T1FirstCheck | null {
   };
 }
 
+function readOptionalSolutionFields(data: Record<string, unknown>): Partial<T1QuestionProjection> {
+  const fields: Partial<T1QuestionProjection> = {};
+  if ('correctOption' in data) {
+    const value = data['correctOption'];
+    if (
+      value !== null &&
+      (typeof value !== 'number' || !Number.isInteger(value) || value < 0 || value > 3)
+    ) {
+      invalidResponse();
+    }
+    fields.correctOption = value as number | null;
+  }
+  if ('explanation' in data) {
+    const value = data['explanation'];
+    if (value !== null && typeof value !== 'string') invalidResponse();
+    fields.explanation = value as string | null;
+  }
+  if ('reference' in data) {
+    const value = data['reference'];
+    if (value !== null && typeof value !== 'string') invalidResponse();
+    fields.reference = value as string | null;
+  }
+  return fields;
+}
+
 function readQuestion(data: unknown): T1QuestionProjection {
   if (!isRecord(data)) invalidResponse();
   const ordinal = readNumber(data, 'ordinal');
@@ -340,6 +377,7 @@ function readQuestion(data: unknown): T1QuestionProjection {
     ordinal,
     prompt: readString(data, 'prompt'),
     options: readOptions(data),
+    ...readOptionalSolutionFields(data),
   };
 }
 

@@ -81,6 +81,11 @@ export class T1PilotComponent {
 
   readonly summary = signal<T1Summary | null>(null);
   readonly summaryMode = signal<T1PilotMode | null>(null);
+  readonly summaryReview = signal<T1AttemptProjection | null>(null);
+  readonly summaryReviewLoading = signal(false);
+  readonly summaryReviewError = signal<string | null>(null);
+  readonly guideUrl = signal<string | null>(null);
+  readonly guideLoading = signal(false);
 
   readonly latestExam = signal<T1Summary | null>(null);
   readonly latestStudy = signal<T1Summary | null>(null);
@@ -268,6 +273,10 @@ export class T1PilotComponent {
       };
       this.updateRevision(result.revision);
       this.updateQuestion(question.ordinal, { selectedOption, firstCheck });
+      await this.refreshRevealedQuestion(attempt, question, selectedOption, firstCheck);
+      if (!this.guideUrl()) {
+        void this.requestGuide(attempt.attemptId);
+      }
     } catch (error) {
       await this.handleAttemptError(error);
     } finally {
@@ -305,6 +314,11 @@ export class T1PilotComponent {
       this.attempt.set(null);
       this.currentQuestion.set(null);
       this.clearStoredAttempt();
+      this.summaryReview.set(null);
+      this.summaryReviewLoading.set(false);
+      this.summaryReviewError.set(null);
+      this.guideUrl.set(null);
+      void this.loadSummaryDetails(result.attemptId);
       await this.loadLatest();
     } catch (error) {
       await this.handleAttemptError(error);
@@ -316,9 +330,33 @@ export class T1PilotComponent {
   returnToSetup(): void {
     this.summary.set(null);
     this.summaryMode.set(null);
+    this.summaryReview.set(null);
+    this.summaryReviewLoading.set(false);
+    this.summaryReviewError.set(null);
+    this.guideUrl.set(null);
     this.errorMessage.set(null);
     this.noticeMessage.set(null);
     void this.refreshAvailability();
+  }
+
+  async requestGuide(attemptId: string): Promise<void> {
+    if (this.guideLoading()) return;
+    this.guideLoading.set(true);
+    this.errorMessage.set(null);
+    try {
+      const guide = await this.pilot.guide(attemptId);
+      this.guideUrl.set(guide.url);
+    } catch (error) {
+      this.handleError(error);
+    } finally {
+      this.guideLoading.set(false);
+    }
+  }
+
+  correctOptionText(question: T1AttemptQuestion): string | null {
+    const option = question.correctOption;
+    if (option === null || option === undefined) return null;
+    return question.options[option] ?? null;
   }
 
   formatScore(score: number): string {
@@ -419,6 +457,9 @@ export class T1PilotComponent {
             ordinal: first.ordinal,
             prompt: first.prompt,
             options: first.options,
+            ...(first.correctOption !== undefined ? { correctOption: first.correctOption } : {}),
+            ...(first.explanation !== undefined ? { explanation: first.explanation } : {}),
+            ...(first.reference !== undefined ? { reference: first.reference } : {}),
             selectedOption: first.selectedOption,
             firstCheck: first.firstCheck,
           }
@@ -426,6 +467,58 @@ export class T1PilotComponent {
     );
     this.selection.set(first?.selectedOption ?? null);
     this.summary.set(null);
+    this.summaryReview.set(null);
+    this.summaryReviewError.set(null);
+    this.guideUrl.set(null);
+  }
+
+  private async refreshRevealedQuestion(
+    attempt: T1AttemptProjection,
+    question: T1QuestionView,
+    selectedOption: number,
+    firstCheck: T1FirstCheck,
+  ): Promise<void> {
+    try {
+      const revealed = await this.pilot.view(
+        attempt.attemptId,
+        question.ordinal,
+        attempt.presentationId,
+      );
+      if (this.attempt()?.attemptId !== attempt.attemptId) return;
+      const merged: T1QuestionView = { ...question, ...revealed, selectedOption, firstCheck };
+      this.currentQuestion.set(merged);
+      this.updateQuestion(merged.ordinal, merged);
+    } catch {
+      // La primera comprovació ja és ferma al servidor; la projecció es recupera en reobrir la pregunta.
+    }
+  }
+
+  private async loadSummaryDetails(attemptId: string): Promise<void> {
+    this.summaryReviewLoading.set(true);
+    this.summaryReviewError.set(null);
+    try {
+      const restored = await this.pilot.restore(attemptId);
+      if (this.summary()?.attemptId !== attemptId) return;
+      if (this.isUnavailable(restored) || restored.status !== 'submitted') {
+        this.summaryReview.set(null);
+        this.summaryReviewError.set('No s’ha pogut carregar la revisió de l’intent.');
+      } else {
+        this.summaryReview.set(restored);
+      }
+    } catch (error) {
+      this.summaryReview.set(null);
+      this.summaryReviewError.set(this.messageForError(error));
+    } finally {
+      this.summaryReviewLoading.set(false);
+    }
+    try {
+      const guide = await this.pilot.guide(attemptId);
+      if (this.summary()?.attemptId === attemptId) {
+        this.guideUrl.set(guide.url);
+      }
+    } catch {
+      // La guia és un complement del resum; no en bloqueja la visualització.
+    }
   }
 
   private async openQuestion(ordinal: number): Promise<void> {
@@ -618,6 +711,8 @@ function messageForCode(code: T1PilotErrorCode): string {
     case 'ATTEMPT_NOT_FOUND':
     case 'ATTEMPT_UNAVAILABLE':
       return 'Aquest intent ja no està disponible.';
+    case 'GUIDE_UNAVAILABLE':
+      return 'La guia d’estudi no està disponible mentre l’examen és actiu.';
     case 'QUESTION_NOT_FOUND':
       return 'No s’ha pogut localitzar la pregunta sol·licitada.';
     case 'INVALID_INPUT':

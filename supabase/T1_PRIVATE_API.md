@@ -11,6 +11,11 @@
 - `check`: study only, same fields as save except no UUID required. Null uses an existing answer or fails with `ANSWER_REQUIRED`. The first check writes answer, immutable feedback and revision together. Returns `{revision, correct}`. Same choice and original/current revision returns the first receipt, not another increment. Different choice or new save on that ordinal: `ANSWER_LOCKED`.
 - `restore`: `attemptId`. Current status/revision and ordered questions with saved choices and prior checks. Use this after a lost acknowledgement to obtain current state, not the initial start projection.
 - `submit`: `attemptId` only. Uses persisted answers; one result per attempt acts as the completion receipt. Returns `attemptId`, `completedAt`, `correct`, `incorrect`, `blank`, `checked` (during practice), `gradedAtClose` (answered but not previously checked) and `score` (null in study). No final batch. `latest`: `mode`; same summary or null.
+- `guide`: `attemptId` only. After ownership and `pilot_access` checks, returns `{path: "guides/guia-estudi-agentrural.pdf", guideVersion}` only for a `study` attempt in progress or a retained closed attempt. An active `exam` attempt fails with `GUIDE_UNAVAILABLE` (409); another user's attempt fails with `ATTEMPT_NOT_FOUND`; a superseded closed attempt keeps the retention `{processed:true, detailAvailable:false}` response. The Edge function signs `path` with `SIGNED_PDF_URL_TTL_SECONDS` and returns `{url, expiresAt}` only when the RPC succeeds; it never signs a path rejected by the RPC.
+
+Question projections always include `correctOption`, `explanation` and `reference`. They are `null` until the RC3 window opens: `a.status='submitted'` (retained detail), or `a.mode='study'` after a valid `firstCheck` (`study_checks.correct is not null`). The snapshot columns are copied by `pin_question()` alongside `bank_version`, `guide_version`, `prompt`, `options` and `correct_option`.
+
+**Hosted deployment note:** the previous migration transfers ownership of `public.t1_pilot(uuid,jsonb)` to `t1_executor`. If the hosted `postgres` role cannot replace a function it no longer owns, run `grant t1_executor to postgres;` before applying `20261216000000_t1_guide_references.sql`. Do not add that grant blindly to local clusters.
 
 ## Transaction and privacy boundaries
 
